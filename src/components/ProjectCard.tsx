@@ -60,7 +60,9 @@ export function ProjectCard({
                 alt={project.imageAlt}
                 referrerPolicy="no-referrer"
                 onError={() => setImageError(true)}
-                className="w-full h-full max-h-[380px] object-contain rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025]"
+                className={`w-full h-full object-contain rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
+                  project.bentoSlot === 'panoramic' ? 'max-h-[460px]' : 'max-h-[380px]'
+                }`}
               />
 
               {/* Top-left coordinate index overlay */}
