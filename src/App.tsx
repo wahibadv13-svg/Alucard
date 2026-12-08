@@ -57,6 +57,7 @@ export default function App() {
 
   const [activeCategory, setActiveCategory] = useState<DisciplineCategory>('all');
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
+  const [artworkViewModes, setArtworkViewModes] = useState<Record<string, 'mockup' | 'flat'>>({});
   const [selectedProjectId, setSelectedProjectId] = useState<string | null>(null);
   const [hoveredProjectId, setHoveredProjectId] = useState<string | null>(null);
   const [inquiryOpen, setInquiryOpen] = useState(false);
@@ -121,6 +122,13 @@ export default function App() {
     }
     return counts;
   }, [portfolioProjects]);
+
+  const getArtworkMode = (projectId: string): 'mockup' | 'flat' =>
+    artworkViewModes[projectId] ?? 'mockup';
+
+  const handleChangeArtworkMode = (projectId: string, mode: 'mockup' | 'flat') => {
+    setArtworkViewModes((prev) => ({ ...prev, [projectId]: mode }));
+  };
 
   const handleOpenInquiry = (disciplineId?: string) => {
     setInquiryDiscipline(disciplineId);
@@ -632,6 +640,10 @@ export default function App() {
                   lang={lang}
                   isFiltered={activeCategory !== 'all'}
                   caseStudyLabel={t.work.caseStudyAction}
+                  artworkMode={getArtworkMode(project.id)}
+                  mockupLabel={t.work.mockupView}
+                  flatLabel={t.work.flatView}
+                  onChangeArtworkMode={(mode) => handleChangeArtworkMode(project.id, mode)}
                   onSelect={handleSelectProject}
                 />
               ))}
@@ -706,30 +718,80 @@ export default function App() {
               </div>
 
               {/* Sticky Live Plate Preview */}
-              <div className="hidden lg:block lg:col-span-4 sticky top-24 rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B]">
-                <div className="aspect-[4/3] w-full overflow-hidden border-b border-slate-200 dark:border-[#1E293B] bg-slate-100 dark:bg-[#0B1019] flex items-center justify-center">
-                  {activePreviewProject.isTypographicSpecimen ? (
-                    <SwissSpecimenVisual compact lang={lang} />
-                  ) : activePreviewProject.imageUrl ? (
-                    <img
-                      src={activePreviewProject.imageUrl}
-                      alt={activePreviewProject.imageAlt}
-                      referrerPolicy="no-referrer"
-                      className={
-                        activePreviewProject.containArtwork
-                          ? 'w-full h-full object-contain p-2'
-                          : 'w-full h-full object-cover'
-                      }
-                    />
-                  ) : null}
-                </div>
-                <div className="p-5 space-y-3">
-                  <div className="flex items-center justify-between font-mono text-[11px] text-slate-500 dark:text-[#94A3B8]">
-                    <span className="text-[#0284C7] dark:text-[#06B6D4]" dir="ltr">
-                      PLATE {activePreviewProject.indexNumber}
-                    </span>
-                    <span>{activePreviewProject.year}</span>
-                  </div>
+              {(() => {
+                const previewHasMockup = Boolean(activePreviewProject.mockupUrl);
+                const previewShowingMockup =
+                  previewHasMockup && getArtworkMode(activePreviewProject.id) === 'mockup';
+                const previewSrc = previewShowingMockup
+                  ? activePreviewProject.mockupUrl
+                  : activePreviewProject.imageUrl;
+                const previewAlt =
+                  previewShowingMockup && activePreviewProject.mockupAlt
+                    ? activePreviewProject.mockupAlt
+                    : activePreviewProject.imageAlt;
+
+                return (
+                  <div className="hidden lg:block lg:col-span-4 sticky top-24 rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B]">
+                    <div className="aspect-[4/3] w-full overflow-hidden border-b border-slate-200 dark:border-[#1E293B] bg-slate-100 dark:bg-[#0B1019] flex items-center justify-center">
+                      {activePreviewProject.isTypographicSpecimen ? (
+                        <SwissSpecimenVisual compact lang={lang} />
+                      ) : previewSrc ? (
+                        <img
+                          src={previewSrc}
+                          alt={previewAlt}
+                          referrerPolicy="no-referrer"
+                          className={
+                            activePreviewProject.containArtwork
+                              ? 'w-full h-full object-contain p-2'
+                              : 'w-full h-full object-cover'
+                          }
+                        />
+                      ) : null}
+                    </div>
+                    <div className="p-5 space-y-3">
+                      <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-slate-500 dark:text-[#94A3B8]">
+                        <span className="text-[#0284C7] dark:text-[#06B6D4]" dir="ltr">
+                          PLATE {activePreviewProject.indexNumber}
+                        </span>
+                        {previewHasMockup ? (
+                          <div
+                            role="group"
+                            aria-label={`${t.work.mockupView} / ${t.work.flatView}`}
+                            className="inline-flex items-center rounded-lg border border-slate-200 dark:border-[#1E293B] bg-slate-100 dark:bg-[#07090E] p-0.5 font-sans"
+                          >
+                            <button
+                              type="button"
+                              onClick={() =>
+                                handleChangeArtworkMode(activePreviewProject.id, 'mockup')
+                              }
+                              aria-pressed={previewShowingMockup}
+                              className={`px-2 py-0.5 rounded-md text-[10px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                                previewShowingMockup
+                                  ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                                  : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                              }`}
+                            >
+                              {t.work.mockupView}
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                handleChangeArtworkMode(activePreviewProject.id, 'flat')
+                              }
+                              aria-pressed={!previewShowingMockup}
+                              className={`px-2 py-0.5 rounded-md text-[10px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                                !previewShowingMockup
+                                  ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                                  : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                              }`}
+                            >
+                              {t.work.flatView}
+                            </button>
+                          </div>
+                        ) : (
+                          <span>{activePreviewProject.year}</span>
+                        )}
+                      </div>
                   <div className="font-display text-lg font-semibold text-slate-900 dark:text-[#F1F5F9]">
                     {activePreviewProject.title}
                   </div>
@@ -745,6 +807,8 @@ export default function App() {
                   </button>
                 </div>
               </div>
+                );
+              })()}
             </div>
           )}
         </section>
@@ -1072,6 +1136,12 @@ export default function App() {
         projects={filteredProjects}
         lang={lang}
         t={t.modal}
+        artworkMode={selectedProject ? getArtworkMode(selectedProject.id) : 'mockup'}
+        mockupLabel={t.work.mockupView}
+        flatLabel={t.work.flatView}
+        onChangeArtworkMode={(mode) =>
+          selectedProject && handleChangeArtworkMode(selectedProject.id, mode)
+        }
         onClose={() => setSelectedProjectId(null)}
         onSelectProject={handleSelectProject}
         onStartInquiry={handleOpenInquiry}

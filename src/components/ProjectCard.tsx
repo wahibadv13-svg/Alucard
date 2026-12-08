@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
 import { ArrowUpRight } from 'lucide-react';
 import type { BentoLayoutSlot, ProjectCaseStudy } from '../data/portfolioData';
@@ -9,6 +9,10 @@ interface ProjectCardProps {
   project: ProjectCaseStudy;
   lang: LanguageCode;
   caseStudyLabel: string;
+  artworkMode: 'mockup' | 'flat';
+  mockupLabel: string;
+  flatLabel: string;
+  onChangeArtworkMode: (mode: 'mockup' | 'flat') => void;
   isFiltered: boolean;
   onSelect: (project: ProjectCaseStudy) => void;
 }
@@ -25,10 +29,24 @@ export function ProjectCard({
   project,
   lang,
   caseStudyLabel,
+  artworkMode,
+  mockupLabel,
+  flatLabel,
+  onChangeArtworkMode,
   isFiltered,
   onSelect,
 }: ProjectCardProps) {
   const [imageError, setImageError] = useState(false);
+
+  const hasMockup = Boolean(project.mockupUrl);
+  const showingMockup = hasMockup && artworkMode === 'mockup';
+  const displayedImageUrl = showingMockup ? project.mockupUrl : project.imageUrl;
+  const displayedImageAlt =
+    showingMockup && project.mockupAlt ? project.mockupAlt : project.imageAlt;
+
+  useEffect(() => {
+    setImageError(false);
+  }, [displayedImageUrl]);
 
   const gridSpanClass = isFiltered
     ? project.bentoSlot === 'panoramic'
@@ -46,22 +64,33 @@ export function ProjectCard({
       transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
       className={`group relative flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B] transition-all duration-200 hover:-translate-y-1 hover:border-[#0284C7] dark:hover:border-[#06B6D4]/80 ${gridSpanClass}`}
     >
-      <button
-        type="button"
+      <div
+        role="button"
+        tabIndex={0}
         onClick={() => onSelect(project)}
+        onKeyDown={(event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            onSelect(project);
+          }
+        }}
         className="relative flex flex-col h-full w-full text-start focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#06B6D4] cursor-pointer"
         aria-label={`${caseStudyLabel}: ${project.title}`}
       >
-        {project.containArtwork && project.imageUrl && !imageError ? (
+        {project.containArtwork && displayedImageUrl && !imageError ? (
           <>
             <div className="relative flex-1 w-full bg-[#ECEFF4] dark:bg-[#0B1019] pt-13 pb-3 px-3 sm:px-4 flex items-center justify-center min-h-[280px]">
               <img
-                src={project.imageUrl}
-                alt={project.imageAlt}
+                src={displayedImageUrl}
+                alt={displayedImageAlt}
                 referrerPolicy="no-referrer"
                 onError={() => setImageError(true)}
                 className={`w-full h-full object-contain rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
-                  project.bentoSlot === 'panoramic' ? 'max-h-[460px]' : 'max-h-[380px]'
+                  project.bentoSlot === 'panoramic'
+                    ? 'max-h-[460px]'
+                    : project.bentoSlot === 'tall'
+                      ? 'max-h-[460px] lg:max-h-[510px]'
+                      : 'max-h-[380px]'
                 }`}
               />
 
@@ -90,11 +119,56 @@ export function ProjectCard({
               </div>
             </div>
 
-            <div className="w-full px-5 py-4 bg-white dark:bg-[#0D121B] border-t border-slate-200 dark:border-[#1E293B] flex flex-col justify-end gap-1.5 shrink-0">
-              <div className="flex items-center gap-2 font-mono text-[11px] text-slate-600 dark:text-[#94A3B8]">
-                <span className="text-[#0284C7] dark:text-[#06B6D4]">{project.categoryLabel}</span>
-                <span aria-hidden="true">·</span>
-                <span className="truncate">{project.gridSpec.split('·')[0].trim()}</span>
+            <div className="w-full px-5 py-4 bg-white dark:bg-[#0D121B] border-t border-slate-200 dark:border-[#1E293B] flex flex-col justify-end gap-2 shrink-0">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 font-mono text-[11px] text-slate-600 dark:text-[#94A3B8] min-w-0">
+                  <span className="text-[#0284C7] dark:text-[#06B6D4] shrink-0">
+                    {project.categoryLabel}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span className="truncate">{project.gridSpec.split('·')[0].trim()}</span>
+                </div>
+
+                {hasMockup && (
+                  <div
+                    role="group"
+                    aria-label={`${mockupLabel} / ${flatLabel}`}
+                    onClick={(event) => event.stopPropagation()}
+                    onKeyDown={(event) => event.stopPropagation()}
+                    className="inline-flex items-center rounded-lg border border-slate-200 dark:border-[#1E293B] bg-slate-100 dark:bg-[#07090E] p-0.5 shrink-0"
+                  >
+                    <button
+                      type="button"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        onChangeArtworkMode('mockup');
+                      }}
+                      aria-pressed={showingMockup}
+                      className={`px-2.5 py-1 rounded-md text-[11px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                        showingMockup
+                          ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                          : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                      }`}
+                    >
+                      {mockupLabel}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        onChangeArtworkMode('flat');
+                      }}
+                      aria-pressed={!showingMockup}
+                      className={`px-2.5 py-1 rounded-md text-[11px] font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                        !showingMockup
+                          ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                          : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                      }`}
+                    >
+                      {flatLabel}
+                    </button>
+                  </div>
+                )}
               </div>
 
               <div className="flex items-end justify-between gap-4">
@@ -128,10 +202,10 @@ export function ProjectCard({
               <div className="w-full h-full transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.015]">
                 <SwissSpecimenVisual compact lang={lang} />
               </div>
-            ) : project.imageUrl && !imageError ? (
+            ) : displayedImageUrl && !imageError ? (
               <img
-                src={project.imageUrl}
-                alt={project.imageAlt}
+                src={displayedImageUrl}
+                alt={displayedImageAlt}
                 referrerPolicy="no-referrer"
                 onError={() => setImageError(true)}
                 className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]"
@@ -206,7 +280,8 @@ export function ProjectCard({
             </div>
           </div>
         )}
-      </button>
+      </div>
     </motion.article>
   );
 }
+

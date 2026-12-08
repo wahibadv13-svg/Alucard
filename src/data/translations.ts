@@ -38,6 +38,8 @@ export interface UITranslations {
     projectsLabel: string;
     galleryView: string;
     indexView: string;
+    mockupView: string;
+    flatView: string;
     caseStudyAction: string;
     openAction: string;
     openFullAction: string;
@@ -154,6 +156,8 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       projectsLabel: 'Works',
       galleryView: 'Bento',
       indexView: 'Index',
+      mockupView: 'Mockup',
+      flatView: 'Flat Print',
       caseStudyAction: 'Inspect Work',
       openAction: 'Open',
       openFullAction: 'Open Full Case Study',
@@ -271,6 +275,8 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       projectsLabel: 'أعمال',
       galleryView: 'شبكة Bento',
       indexView: 'الفهرس',
+      mockupView: 'الموك أب',
+      flatView: 'التصميم المسطح',
       caseStudyAction: 'عرض التفاصيل',
       openAction: 'فتح',
       openFullAction: 'عرض دراسة الحالة كاملة',
@@ -387,6 +393,8 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       projectsLabel: 'Работ',
       galleryView: 'Bento',
       indexView: 'Список',
+      mockupView: 'Мокап',
+      flatView: 'Макет',
       caseStudyAction: 'Открыть кейс',
       openAction: 'Открыть',
       openFullAction: 'Открыть полный кейс',

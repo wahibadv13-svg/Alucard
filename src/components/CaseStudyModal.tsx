@@ -10,6 +10,10 @@ interface CaseStudyModalProps {
   projects: ProjectCaseStudy[];
   lang: LanguageCode;
   t: UITranslations['modal'];
+  artworkMode: 'mockup' | 'flat';
+  mockupLabel: string;
+  flatLabel: string;
+  onChangeArtworkMode: (mode: 'mockup' | 'flat') => void;
   onClose: () => void;
   onSelectProject: (project: ProjectCaseStudy) => void;
   onStartInquiry: (disciplineLabel?: string) => void;
@@ -20,6 +24,10 @@ export function CaseStudyModal({
   projects,
   lang,
   t,
+  artworkMode,
+  mockupLabel,
+  flatLabel,
+  onChangeArtworkMode,
   onClose,
   onSelectProject,
   onStartInquiry,
@@ -32,10 +40,16 @@ export function CaseStudyModal({
   const hasPrev = currentIndex > 0;
   const hasNext = currentIndex >= 0 && currentIndex < projects.length - 1;
 
+  const hasMockup = Boolean(project?.mockupUrl);
+  const showingMockup = hasMockup && artworkMode === 'mockup';
+  const displayedImageUrl = showingMockup ? project?.mockupUrl : project?.imageUrl;
+  const displayedImageAlt =
+    showingMockup && project?.mockupAlt ? project.mockupAlt : project?.imageAlt;
+
   useEffect(() => {
     setImageError(false);
     setCopiedHex(null);
-  }, [project?.id]);
+  }, [project?.id, displayedImageUrl]);
 
   useEffect(() => {
     if (!project) return;
@@ -94,7 +108,7 @@ export function CaseStudyModal({
         className="relative w-full max-w-[1260px] h-full sm:h-auto sm:max-h-[92vh] sm:rounded-2xl bg-[#F8FAFC] dark:bg-[#07090E] border border-slate-200 dark:border-[#1E293B] flex flex-col overflow-hidden text-slate-900 dark:text-[#F1F5F9]"
       >
         {/* Sticky Lightbox Toolbar */}
-        <div className="flex items-center justify-between gap-4 px-5 sm:px-8 py-4 bg-white dark:bg-[#0D121B] border-b border-slate-200 dark:border-[#1E293B] shrink-0">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-8 py-3.5 sm:py-4 bg-white dark:bg-[#0D121B] border-b border-slate-200 dark:border-[#1E293B] shrink-0">
           <div className="flex items-center gap-3 font-mono text-xs text-slate-600 dark:text-[#94A3B8] min-w-0">
             <span className="text-[#0284C7] dark:text-[#06B6D4] font-medium shrink-0" dir="ltr">
               {project.indexNumber} / {String(projects.length).padStart(2, '0')}
@@ -109,7 +123,39 @@ export function CaseStudyModal({
             <span className="hidden sm:inline shrink-0">{project.year}</span>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
+            {hasMockup && (
+              <div
+                role="group"
+                aria-label={`${mockupLabel} / ${flatLabel}`}
+                className="inline-flex items-center rounded-lg border border-slate-200 dark:border-[#1E293B] bg-slate-100 dark:bg-[#131B29] p-0.5 shrink-0"
+              >
+                <button
+                  type="button"
+                  onClick={() => onChangeArtworkMode('mockup')}
+                  aria-pressed={showingMockup}
+                  className={`px-2.5 py-1.5 rounded-md text-xs font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                    showingMockup
+                      ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                      : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                  }`}
+                >
+                  {mockupLabel}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onChangeArtworkMode('flat')}
+                  aria-pressed={!showingMockup}
+                  className={`px-2.5 py-1.5 rounded-md text-xs font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                    !showingMockup
+                      ? 'bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E]'
+                      : 'text-slate-600 dark:text-[#94A3B8] hover:text-slate-900 dark:hover:text-[#F1F5F9]'
+                  }`}
+                >
+                  {flatLabel}
+                </button>
+              </div>
+            )}
             <button
               type="button"
               onClick={() => setShowGridOverlay((prev) => !prev)}
@@ -166,10 +212,10 @@ export function CaseStudyModal({
                 <div className="aspect-[16/9] max-h-[560px] w-full">
                   <SwissSpecimenVisual lang={lang} />
                 </div>
-              ) : project.imageUrl && !imageError ? (
+              ) : displayedImageUrl && !imageError ? (
                 <img
-                  src={project.imageUrl}
-                  alt={project.imageAlt}
+                  src={displayedImageUrl}
+                  alt={displayedImageAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setImageError(true)}
                   className={

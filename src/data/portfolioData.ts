@@ -36,6 +36,8 @@ export interface ProjectCaseStudy {
   palette: PaletteToken[];
   imageUrl?: string;
   imageAlt: string;
+  mockupUrl?: string;
+  mockupAlt?: string;
   containArtwork?: boolean;
   liveUrl?: string;
   isTypographicSpecimen?: boolean;
@@ -183,6 +185,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/4_9c67152b.png',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب بعنوان المستقبل قيد البناء لدورات الذكاء الاصطناعي والبرمجة للناشئين',
+        mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+        mockupAlt:
+          'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر حملة الذكاء الاصطناعي للناشئين على خلفية استوديو داكنة',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -223,6 +228,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/9_b249ceaf.png',
         imageAlt:
           'تصميم إعلان سوشيال ميديا لمركز وهيب لعرض خاص على الكروت الأوفست مع موكب كروت شخصية',
+        mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض عرض طباعة الكروت الأوفست على خلفية استوديو هادئة',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -263,6 +271,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/2_ef998940.png',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب بعنوان مش مجرد تصميم دي بصمتك مع موجة ألوان CMYK ومطبوعات طائرة',
+        mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+        mockupAlt:
+          'موك أب منشور إنستجرام لحساب مركز وهيب يعرض حملة البصمة الإبداعية وموجة ألوان CMYK',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -303,6 +314,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/3_e9949e8c.png',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب يعرض باقة مطبوعات داكنة بفويل نحاسي ومظروف مبطن برسوم هندسية',
+        mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+        mockupAlt:
+          'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر مطبوعات الفويل النحاسي والأظرف الهندسية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -343,6 +357,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/5_7e5c4878.png',
         imageAlt:
           'بوستر مركز وهيب لعرض باقة المطبوعات المؤسسية الزرقاء من مجلدات وأظرف وكروت عمل',
+        mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض باقة المطبوعات المؤسسية باللون الأزرق الملكي',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -383,6 +400,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/1_d585e56e.jpg',
         imageAlt:
           'تصميم إعلان سوشيال ميديا لمركز وهيب بعنوان قبل ما تفكر تكون خلصت بدمج صور تعبيري',
+        mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض إعلان سرعة التنفيذ والطباعة الفورية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -423,6 +443,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/8_be2bff9e.png',
         imageAlt:
           'تصميم بوستر سوشيال ميديا لمركز وهيب لكورس تصميم وتطوير المواقع بالبرمجة والذكاء الاصطناعي',
+        mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+        mockupAlt:
+          'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر كورس تصميم وتطوير المواقع بالذكاء الاصطناعي',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -463,6 +486,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/6_6c985d69.png',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب يعرض شبكة من 4 كورسات: ICDL واللغة الإنجليزية وبرمجة الأطفال ومونتاج Premiere',
+        mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض دليل الدورات التدريبية المتكاملة في شبكة رباعية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -503,6 +529,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/7_a6e9c624.png',
         imageAlt:
           'بوستر سوشيال ميديا لمركز وهيب بعنوان مش محتاج خبرة محتاج قرار تبدأ بس لتدريب البرمجة من 18 سنة فأكثر',
+        mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+        mockupAlt:
+          'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر مسار احتراف البرمجة لفئة 18 سنة فأكثر',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -543,6 +572,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
         imageAlt:
           'بوستر سوشيال ميديا لسنتر المستقبل التعليمي للأستاذة صباح سليمان مادة العلوم الشرعية',
+        mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض بوستر أ/ صباح سليمان للعلوم الشرعية',
       },
       {
         id: 'mostaqbal-tarek-dawoud-english',
@@ -582,6 +614,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/___________db816175.png',
         imageAlt:
           'بوستر سوشيال ميديا لسنتر المستقبل التعليمي للأستاذ طارق داود لغة إنجليزية وحصص مجانية للإعدادي',
+        mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض بوستر أ/ طارق داود للغة الإنجليزية',
       },
       {
         id: 'mostaqbal-faculty-quartet-senior',
@@ -621,6 +656,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/7_8883257f.png',
         imageAlt:
           'بوستر جماعي لسنتر المستقبل التعليمي يضم الأساتذة عبد الله قنديل وجمعة عبد الرحيم وسليمان الصلاحي وصلاح العوضي',
+        mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض البوستر الجماعي الأول لنخبة المدرسين',
       },
       {
         id: 'mostaqbal-faculty-quartet-team',
@@ -660,6 +698,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/6_261eb10b.png',
         imageAlt:
           'بوستر جماعي لسنتر المستقبل التعليمي يضم الأساتذة أحمد عبد الله وعبد الله النجار وكيرلس مليك ومصطفى سري',
+        mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+        mockupAlt:
+          'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض البوستر الجماعي الثاني لنخبة المدرسين',
       },
       {
         id: 'corporate-brand-print-system',
@@ -736,6 +777,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
         imageAlt:
           'بانر خارجي لصالة ONE GYM للرجال والسيدات باللونين الأحمر والفحمي مع كابتن عبدالله حمدي ورقم التواصل',
+        mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+        mockupAlt:
+          'موك أب واقعي لبانر ONE GYM مثبتاً على واجهة صالة ألعاب رياضية حديثة ذات واجهة زجاجية داكنة',
         liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
       },
       {
@@ -776,6 +820,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
         imageAlt:
           'بانر فعالية Soul Flow Wellness Day بألوان مائية خضراء وكريمية وأزهار بابونج ورمز QR',
+        mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+        mockupAlt:
+          'موك أب واقعي لبانر فعالية Soul Flow Wellness Day على مسرح حديقة مفتوحة محاط بأحواض الزيتون والإضاءة الصباحية',
         liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
       },
       {
@@ -816,11 +863,143 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
         imageAlt:
           'لوحة عرض معمارية بتصميم إسلامي حديث تضم قطاعات A-A وB-B ومساقط أفقية ولوحة ألوان ومقالة الخطاط عثمان طه',
+        mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+        mockupAlt:
+          'موك أب واقعي للوحة العرض المعمارية Modern Islamic Style موضوعة على حامل عرض خشبي داخل معرض معماري مضاء',
         liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
       },
       {
-        id: 'orbital-exhibition-posters',
+        id: 'almohandes-engineering-banner',
         indexNumber: '18',
+        title: 'المهندس — للاستشارات الهندسية والمقاولات العمومية',
+        subtitle: 'بانر واجهة خارجي عريض بمقاس 300 × 100 سم لإدارة م/ مدحت عاطف وم/ رامي عاطف',
+        client: 'مكتب المهندس للاستشارات الهندسية والمقاولات',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'تصميم واجهة ولافتة خارجية عريضة بمقاس 300 × 100 سم لمكتب المهندس للاستشارات الهندسية والمقاولات العمومية، تبرز خدمات التشطيبات والديكور وتراخيص المنازل والمصانع والتصالحات وتدعيم المباني القديمة.',
+        challenge:
+          'دمج كم كبير من البيانات الهندسية وأسماء الإدارة وثلاثة أرقام تواصل داخل واجهة بانر أفقية عريضة دون ازدحام بصري.',
+        solution:
+          'بناء تقسيم موجي ديناميكي باللون البنفسجي البرقوقي العميق يفصل الكتلة النصية البيضاء المقروءة بوضوح عن صورة ناطحة سحاب زجاجية تعكس الطابع المعماري والإنشائي.',
+        outcome:
+          'تسليم ملف طباعة أوت دور جاهز بدقة 1:1 مع تباين خطي ممتاز يسهل قراءته من مسافة الشارع الرئيسية.',
+        role: 'مصمم واجهات إعلانية ومطبوعات خارجية',
+        tools: 'Adobe Illustrator · Photoshop · تجهيز طباعة أوت دور PDF',
+        deliverables: [
+          'بانر واجهة أوت دور 300 × 100 سم',
+          'تنسيق الهوية الهندسية والكتل النصية',
+          'فصل ألوان الطباعة الخارجية CMYK',
+          'ملف PDF/X جاهز للتنفيذ الفوري',
+        ],
+        typographySpec: 'خط عربي هندسي ثقيل للعنوان الرئيسي والتفاصيل',
+        gridSpec: '300 × 100 سم · طباعة أوت دور 3:1',
+        palette: [
+          { name: 'برقوقي داكن', hex: '#4B0E36' },
+          { name: 'أرجواني هندسي', hex: '#741958' },
+          { name: 'زجاج سماوي', hex: '#5893B0' },
+          { name: 'أبيض معماري', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+        imageAlt:
+          'بانر خارجي عريض لمكتب المهندس للاستشارات الهندسية والمقاولات العمومية بتصميم موجي بنفسجي وصورة برج زجاجي',
+        mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+        mockupAlt:
+          'موك أب واقعي للافتة مكتب المهندس للاستشارات الهندسية مثبتة فوق واجهة حجرية لمبنى مكاتب على شارع رئيسي',
+        liveUrl: 'assets/aistudio/______________0e113b37.pdf',
+      },
+      {
+        id: 'tama-language-day-banner',
+        indexNumber: '19',
+        title: 'الاحتفال السنوي باليوم العالمي للغة التاما',
+        subtitle: 'بانر احتفالي ثقافي بمقاس 100 × 150 سم — مدينة العاشر من رمضان',
+        client: 'مبادرة التراث والثقافة · مدينة العاشر من رمضان',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'tall',
+        containArtwork: true,
+        summary:
+          'تصميم بوستر وبانر احتفالي رأسي بمقاس 100 × 150 سم للاحتفال السنوي باليوم العالمي للغة التاما في مصر تحت شعار «لغتنا هويتنا ..... وتراثنا يجمعنا» بتاريخ 28 أكتوبر 2026.',
+        challenge:
+          'إبراز علم التاما وهويته البصرية جنباً إلى جنب مع الطابع الثقافي والتراثي المصري في تكوين احتفالي مبهج وواضح.',
+        solution:
+          'توظيف علم التاما بالأصفر والأبيض والأخضر في قمة التكوين مع ضربات فرشاة خضراء وذهبية للعناوين، وخلفية لأفق القاهرة والنخيل وكتب ومَحبرة الريشة.',
+        outcome:
+          'تقديم بانر فعاليات ثقافية متكامل ومبهج جاهز للطباعة الرأسية والاستخدام في القاعات والمعارض.',
+        role: 'مصمم جرافيك وملصقات فعاليات ثقافية',
+        tools: 'Adobe Photoshop · Illustrator · Prepress CMYK',
+        deliverables: [
+          'بانر احتفالي رأسي 100 × 150 سم',
+          'معالجة علم التاما وعناصر التراث',
+          'تنسيق شارات التاريخ والموقع والشعار',
+          'ملف طباعة أوت دور عالي الدقة PDF',
+        ],
+        typographySpec: 'تيبوجرافي احتفالي جريء بحدود تباين',
+        gridSpec: '100 × 150 سم · بانر فعاليات رأسي 2:3',
+        palette: [
+          { name: 'أخضر التاما', hex: '#0E5A27' },
+          { name: 'ذهبي شمس', hex: '#FACC15' },
+          { name: 'أسود خطي', hex: '#111827' },
+          { name: 'كريمي دافئ', hex: '#FFFDF5' },
+        ],
+        imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+        imageAlt:
+          'بانر الاحتفال السنوي باليوم العالمي للغة التاما بمدينة العاشر من رمضان بتاريخ 28 أكتوبر 2026 مع علم التاما وكتب ومئذنة ونخيل',
+        mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+        mockupAlt:
+          'موك أب واقعي لبوستر الاحتفال باليوم العالمي للغة التاما معروضاً على ستاند معدني في ساحة ثقافية مفتوحة',
+        liveUrl: 'assets/aistudio/_______42141a9c.pdf',
+      },
+      {
+        id: 'morgana-seafood-banner',
+        indexNumber: '20',
+        title: 'مرجانة بحرية — لافتة واجهة مطعم وأسماك 2.5 × 3.5 م',
+        subtitle: 'هوية خطية بشكل سمكة وبانر واجهة عملاق لمطعم ومشويات أسماك',
+        client: 'مطعم وأسماك مرجانة بحرية · إدارة أبو معتز',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'tall',
+        containArtwork: true,
+        summary:
+          'تصميم واجهة وبانر تجاري عملاق بمقاس 2.5 × 3.5 متر لمطعم وأسماك «مرجانة بحرية»، يضم شعاراً مبتكراً على هيئة سمكة بالخط العربي وعرضاً شهياً لأصناف المشوي والمقلي والسنجاري والجمبري.',
+        challenge:
+          'تحويل واجهة مطعم ضخمة إلى نقطة جذب بصرية فورية تبرز تنوع الأطباق البحرية وقسم العزومات المنزلية وأرقام التوصيل بوضوح تام.',
+        solution:
+          'دمج خلفية رخامية بحرية عميقة بعروق ذهبية مع لوجو «مرجانة بحرية» المصمم على شكل سمكة داخل مساحة بيضاء ناصعة وتوزيع دائري متوازن لصور الأطباق.',
+        outcome:
+          'طباعة واجهة المحل الرئيسية بمقاس 2.5 × 3.5 متر بنجاح مع وضوح ممتاز للشعار والقائمة وأرقام خدمة التوصيل ليلاً ونهاراً.',
+        role: 'مصمم شعارات ولافتات مطاعم ومطبوعات كبرى',
+        tools: 'Adobe Illustrator · Photoshop · Retouching CMYK',
+        deliverables: [
+          'شعار تايبوجرافي مرسوم بشكل سمكة',
+          'بانر واجهة عملاق 250 × 350 سم',
+          'تجهيز صور الأطباق والرتوش الغذائية',
+          'ملف PDF طباعي بمقياس 1:1',
+        ],
+        typographySpec: 'تايبوجرافي مرجانة بحرية + قائمة أطباق عالية التباين',
+        gridSpec: '250 × 350 سم · واجهة عملاقة 2.5 × 3.5 م',
+        palette: [
+          { name: 'أزرق أعماق البحار', hex: '#063B59' },
+          { name: 'فيروزي مرجاني', hex: '#0A6A80' },
+          { name: 'ذهب بحري', hex: '#D4AF37' },
+          { name: 'أبيض لؤلؤي', hex: '#F8FAFC' },
+        ],
+        imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+        imageAlt:
+          'بانر واجهة مطعم مرجانة بحرية مقاس 2.5 في 3.5 متر باللون الأزرق البحري والذهب مع شعار السمكة وصور أطباق الأسماك',
+        mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+        mockupAlt:
+          'موك أب واقعي لبنر واجهة مطعم مرجانة بحرية العملاق مثبتاً فوق مدخل المطعم المضاء بشارع حيوي في المساء',
+        liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
+      },
+      {
+        id: 'orbital-exhibition-posters',
+        indexNumber: '21',
         title: 'سلسلة بوسترات "النظام المداري"',
         subtitle: 'بوسترات معارض جرافيكية مطبوعة بحبر فضي وسيان',
         client: 'معارض التصميم والفنون البصرية',
@@ -857,7 +1036,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'tactile-textile-print-suite',
-        indexNumber: '19',
+        indexNumber: '22',
         title: 'هندسة النسيج والمطبوعات الملموسة',
         subtitle: 'برمجة تصميمات السجاد التناظرية وكتيبات المواصفات المعدنية',
         client: 'مصنع سندس للسجاد واستوديوهات إبداعية',
@@ -894,14 +1073,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'editorial-catalog-monograph',
-        indexNumber: '20',
+        indexNumber: '23',
         title: 'كتاب ومونوجراف العمارة الفضائية',
         subtitle: 'تنسيق صفحات الكتب والكتالوجات التحريرية',
         client: 'دور نشر ومؤسسات هندسية',
         year: '2025',
         category: 'editorial-print',
         categoryLabel: catLabel('editorial-print'),
-        bentoSlot: 'standard',
+        bentoSlot: 'wide',
         summary:
           'تصميم كتاب ومونوجراف بغلاف صلب يجمع بين الرسوم الهندسية المقطعية والصور المونوكروم بتنسيق InDesign احترافي.',
         challenge:
@@ -931,14 +1110,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'product-packaging-artwork',
-        indexNumber: '21',
+        indexNumber: '24',
         title: 'التغليف الفاخر واللافتات المضيئة',
         subtitle: 'عبوات الأكريليك المصنفر وخطوط القص واللافتات الضوئية',
         client: 'عملاء التجزئة والتقنية',
         year: '2026',
         category: 'packaging',
         categoryLabel: catLabel('packaging'),
-        bentoSlot: 'standard',
+        bentoSlot: 'wide',
         summary:
           'تصميم علب تغليف صلبة بالأسود المطفي والأكريليك المحفور بالليزر مع لافتة إعلانية مضيئة مطابقة للهوية.',
         challenge:
@@ -967,8 +1146,696 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageAlt: 'عبوة تغليف سوداء وأكريليك بجانب لافتة مضيئة بإضاءة سيان',
       },
       {
+        id: 'baby-vit-pro-pharma-packaging',
+        indexNumber: '25',
+        title: 'عبوة دواء Baby vit Pro — التصميم والداي لاين وموك أب 3D',
+        subtitle: 'تصميم علبة مكمل غذائي (10 مللي) ثنائية اللغة + عرض مجسم مغلق ثنائي الزوايا',
+        client: 'النهار فارما للصناعات الدوائية · تصنيع أورجانكس',
+        year: '2026',
+        category: 'packaging',
+        categoryLabel: catLabel('packaging'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'تصميم عبوة دوائية متكاملة لمكمل الأطفال الغذائي «بيبي فيت برو — Baby vit Pro (10 مللي)» شاملة خطوط القص والطي (Die-Line) وإخراج موك أب ثلاثي الأبعاد للعلبة وهي مغلقة من الواجهتين العربية والإنجليزية.',
+        challenge:
+          'تنظيم كافة المتطلبات الدوائية والرقابية (جدول القيم الغذائية، التحذيرات، طريقة الاستخدام، الباركود، وأرقام تسجيل هيئة سلامة الغذاء) داخل عبوة صغيرة مقاس 6.5 × 4 × 10 سم مع الحفاظ على طابع حنون يناسب منتجات الأطفال.',
+        solution:
+          'اعتماد هوية وردية هادئة بسحابات بيضاء ناعمة وصورة طفل دافئة، وتقسيم الأوجه الأربعة وغطاء الفتح بدقة طباعية 1:1 مع تحويل الداي لاين إلى موك أب مغلق يبرز الواقعية قبل الطباعة.',
+        outcome:
+          'ملف طباعة صناعي جاهز للتقطيع والطي (CMYK + خطوط الـ Die-Line) مع عرض تجاري مجسم يظهر الواجهة العربية والإنجليزية وجداول البيانات بوضوح تام.',
+        role: 'مصمم تغليف دوائي وموك أب ثلاثي الأبعاد',
+        tools: 'Adobe Illustrator · Photoshop · 3D Packaging Mockup',
+        deliverables: [
+          'تصميم عبوة دوائية ثنائية اللغة (عربي / إنجليزي)',
+          'مخطط قص وطي Die-Line بمقاس 6.5 × 4 × 10 سم',
+          'موك أب 3D واقعي للعلبة وهي مغلقة',
+          'فصل الألوان والباركود وجدول Supplement Facts',
+        ],
+        typographySpec: 'تايبوجرافي دوائي واضح + خط طفولي دافئ',
+        gridSpec: '6.5 × 4.0 × 10.0 سم · داي لاين 27 × 27 سم',
+        palette: [
+          { name: 'وردي ناعم', hex: '#D981A6' },
+          { name: 'عنابي دوائي', hex: '#9E2A58' },
+          { name: 'كحلي بيانات', hex: '#1E293B' },
+          { name: 'أبيض سحابي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+        imageAlt:
+          'مخطط الداي لاين المسطح الكامل لعبوة دواء Baby vit Pro بمقاس 27 × 27 سم يوضح خطوط القص والطي والواجهات العربية والإنجليزية',
+        mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+        mockupAlt:
+          'موك أب 3D واقعي لعلب دواء Baby vit Pro وهي مغلقة بالواجهتين العربية والإنجليزية موضوعة على كونتر صيدلية رخامي',
+        liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
+      },
+      {
+        id: 'protrac-brochure-dark-edition',
+        indexNumber: '26',
+        title: 'بروشور PROTRAC Engineering — النسخة الصناعية الداكنة',
+        subtitle: 'بروشور مطبوع بصفحتين (الواجهتان الداخلية والخارجية) لصيانة المعدات الثقيلة والضواغط',
+        client: 'PROTRAC Engineering · مدينة نصر، القاهرة',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'تصميم بروشور تعريفي من صفحتين متقابلتين (A4 Landscape Spread) لشركة PROTRAC الهندسية بأسلوب صناعي فخم يجمع النحاسي المتوهج بالخلفية السوداء الحادة لإبراز قوة الخدمة الميدانية.',
+        challenge:
+          'تنظيم قائمة طويلة من خدمات الصيانة (المعدات الثقيلة، ضواغط الهواء، الهيدروليك، الأوناش الشوكية، والتوريدات العامة) ومميزات الشركة وتفاصيل التواصل دون تكدس بصري.',
+        solution:
+          'تخصيص الغلاف الأمامي لرسم ضاغط هواء صناعي بإضاءة نحاسية شعاعية، وتقسيم الصفحتين إلى أعمدة متوازنة بأيقونات تروس ذهبية ورسوم أوناش HYUNDAI وLONKING على خلفية سوداء عالية التباين.',
+        outcome:
+          'بروشور شركات جاهز للطباعة الأوفست يرسّخ هوية الشركة الصناعية في المعارض الهندسية واجتماعات المصانع.',
+        role: 'مصمم مطبوعات تحريرية وهوية شركات',
+        tools: 'Adobe Illustrator · Photoshop · Print Spread Grid',
+        deliverables: [
+          'بروشور صفحتين متقابلتين A4 (غلاف + محتوى داخلي)',
+          'تجهيز ملف PDF طباعي عالي الدقة CMYK',
+          'تنسيق أيقونات الخدمات والرسوم الصناعية',
+          'إعداد بيانات التواصل والعنوان والشعار',
+        ],
+        typographySpec: 'عناوين ثقيلة عريضة + خطوط عرض نظيفة للبيانات',
+        gridSpec: '29.7 × 21 سم (صفحتان متقابلتان × 2 = 4 لوحات)',
+        palette: [
+          { name: 'أسود صناعي', hex: '#09090B' },
+          { name: 'نحاسي هندسي', hex: '#D97706' },
+          { name: 'صدأ متوهج', hex: '#9A3412' },
+          { name: 'أبيض تقني', hex: '#F8FAFC' },
+        ],
+        imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+        imageAlt:
+          'صفحتا بروشور شركة PROTRAC Engineering النسخة الداكنة النحاسية لعرض خدمات المعدات الثقيلة وضواغط الهواء والأوناش',
+        mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد بزاوية منظورية لبروشور PROTRAC النسخة الداكنة مفتوحاً ومطوياً فوق مكتب أردوازي داكن يُظهر الغلاف والصفحات الداخلية',
+        liveUrl: 'assets/aistudio/broch______6d592288.pdf',
+      },
+      {
+        id: 'protrac-brochure-light-edition',
+        indexNumber: '27',
+        title: 'بروشور PROTRAC Engineering — النسخة الفاتحة التحريرية',
+        subtitle: 'معالجة بصرية بديلة بخلفية بيضاء وصورة موقع عمل غروب الشمس لإبراز القراءة السريعة',
+        client: 'PROTRAC Engineering · مدينة نصر، القاهرة',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'نسخة تحريرية فاتحة من بروشور شركة PROTRAC الهندسية (صفحتان A4 أفقيتان) تمنح العميل خياراً ناصع البياض موفراً للأحبار وعالي الوضوح للاجتماعات المكتبية والعروض الرسمية.',
+        challenge:
+          'تقديم نفس المحتوى الهندسي والمعدات الثقيلة بطابع مشرق ونظيف يحافظ على روح العلامة دون الاعتماد على المساحات السوداء الكاملة.',
+        solution:
+          'دمج لقطة فوتوغرافية لحفارات ومعدات في موقع إنشاء وقت الغروب بتدرج ناعم إلى الأبيض النقي مع إطار كهرماني جانبي وونش شوكي أحمر بارز في الصفحة الثانية.',
+        outcome:
+          'توفير بديلين متكاملين للعميل (النسخة الداكنة الفخمة والنسخة الفاتحة التحريرية) بنفس الهوية والأرقام الدقيقة.',
+        role: 'مصمم مطبوعات وبروشورات شركات',
+        tools: 'Adobe Illustrator · Photoshop · Editorial Layout',
+        deliverables: [
+          'بروشور صفحتين كاملتين بخلفية بيضاء نظيفة',
+          'معالجة ودمج صور مواقع الإنشاء والأوناش',
+          'نسخة PDF جاهزة للطباعة التجارية والسريعة',
+          'اتساق كامل مع شعار التروس الأصلي للشركة',
+        ],
+        typographySpec: 'أسود كربوني ثقيل على خلفية بيضاء ناصعة',
+        gridSpec: '29.7 × 21 سم (صفحتان A4 Landscape)',
+        palette: [
+          { name: 'أبيض تحريري', hex: '#FFFFFF' },
+          { name: 'أصفر صناعي', hex: '#F59E0B' },
+          { name: 'أحمر معدات', hex: '#DC2626' },
+          { name: 'أسود حبر', hex: '#111827' },
+        ],
+        imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+        imageAlt:
+          'صفحتا بروشور شركة PROTRAC Engineering النسخة البيضاء الفاتحة مع صورة حفارات غروب الشمس وونش شوكي أحمر',
+        mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد لبروشور PROTRAC النسخة الفاتحة مفتوحاً ومطوياً فوق مكتب خشب بلوط طبيعي يُظهر الغلاف والداخل معاً',
+        liveUrl: 'assets/aistudio/broch______618859be.pdf',
+      },
+      {
+        id: 'red-sea-medical-brochure',
+        indexNumber: '28',
+        title: 'بروشور شركة البحر الأحمر — توريد وصيانة الأجهزة الطبية',
+        subtitle: 'بروشور وكتالوج أجهزة غرف العمليات والعناية المركزة بصفحتين متكاملتين',
+        client: 'شركة البحر الأحمر لتوريد وصيانة الأجهزة الطبية · العاشر من رمضان',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بروشور طبي متكامل من صفحتين أفقيتين لشركة البحر الأحمر يضم ملف المستشفيات المتعاقدة و16 علامة طبية عالمية، مع فهرس مصنف لأجهزة غرف العمليات والحضانات والمناظير.',
+        challenge:
+          'عرض عدد ضخم من شعارات المستشفيات الكبرى والشركات العالمية وأكثر من 40 جهازاً طبياً مصنفاً داخل بروشور مطوي بسلاسة دون ازدحام أو صعوبة قراءة.',
+        solution:
+          'بناء موجة طبية زرقاء داكنة وسماوية تربط الصفحتين بانسيابية، مع تقسيم كتالوج الأجهزة إلى 10 كبسولات مصنفة (Orthopedic, Open Heart, NICU, Ventilators, Ultrasound) وإطار منظم للشركاء.',
+        outcome:
+          'كتيب مبيعات رسمي موثوق تستخدمه الشركة في مناقصات المستشفيات والمعارض الطبية الكبرى.',
+        role: 'مصمم كتالوجات وبروشورات طبية',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+        deliverables: [
+          'غلاف خارجي بصورة غرفة عمليات وشعار البحر الأحمر',
+          'شبكة شعارات المستشفيات و16 ماركة طبية عالمية',
+          'فهرس أجهزة طبية من 10 أقسام مصورة',
+          'ملف طباعة A4 Landscape PDF جاهز للتنفيذ',
+        ],
+        typographySpec: 'عربي حديث نظيف + English Technical Sans',
+        gridSpec: '29.7 × 21 سم (كتالوج مزدوج 10 أقسام طبية)',
+        palette: [
+          { name: 'كحلي طبي', hex: '#0F3D6E' },
+          { name: 'أزرق سماوي', hex: '#28A8DF' },
+          { name: 'أبيض معقم', hex: '#FFFFFF' },
+          { name: 'رمادي تقني', hex: '#334155' },
+        ],
+        imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+        imageAlt:
+          'صفحتا بروشور شركة البحر الأحمر لتوريد وصيانة الأجهزة الطبية شامل شعارات المستشفيات و10 أقسام للأجهزة الطبية',
+        mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد لبروشور شركة البحر الأحمر الطبية معروضاً بصورة مطوية ومفتوحة فوق سطح معماري فاتح يُظهر الغلاف والكتالوج الداخلي',
+        liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
+      },
+      {
+        id: 'ucan-academy-brochure',
+        indexNumber: '29',
+        title: 'بروشور أكاديمية UCAN وUCMAS — كتالوج المسارات التعليمية',
+        subtitle: 'بروشور تعليمي من صفحتين بتبويب أشرطة ملونة وأكواد QR لكل مسار تدريبي',
+        client: 'U CAN Academy / UCMAS Egypt · العاشر من رمضان',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بروشور تعريفي مزدوج الصفحات (A4 Portrait Spread) لأكاديمية UCAN فرع العاشر من رمضان يعرض 11 مساراً تعليمياً للأطفال والناشئين من UCMAS واللغات حتى الروبوتكس والذكاء الاصطناعي مع خريطة QR تفاعلية للتسجيل السريع.',
+        challenge:
+          'ترتيب محتوى كثيف ومتنوع الفئات العمرية (4–16 سنة) يجمع الحساب الذهني، الإنجليزية CEFR، الفرنسية، STEAM، الليجو، الأردوينو، البرمجة، العلوم، الرسم، والتخاطب دون تشتيت أولياء الأمور.',
+        solution:
+          'تقسيم الواجهة الأولى إلى أشرطة مائلة مرمزة بالألوان (ماجنتا للغات والحساب الذهني، أزرق للتقنية والروبوتكس، ومرجاني للعلوم والمهارات والمخيم الصيفي)، مع تخصيص الصفحة الثانية لبطاقات QR موحدة والخط الساخن 16145.',
+        outcome:
+          'مطبوعة ترويجية جاذبة للعائلات في المعارض المدرسية والحملات الميدانية تتيح لأولياء الأمور مسح كود كل برنامج فوراً.',
+        role: 'مصمم مطبوعات تعليمية وبروشورات',
+        tools: 'Adobe Illustrator · Photoshop · Print Spread Layout',
+        deliverables: [
+          'بروشور صفحتين A4 عموديتين جاهز للطباعة',
+          'ترميز لوني وأيقونات لـ 11 مساراً تعليمياً',
+          'تصميم 7 بطاقات QR تفاعلية والغلاف الخلفي',
+          'تصدير ملف PDF طباعي عالي الدقة CMYK',
+        ],
+        typographySpec: 'عربي مستدير ودود للأطفال + خطوط إنجليزية تعليمية واضحة',
+        gridSpec: '21 × 29.7 سم (صفحتان عموديتان · 11 مساراً + QR)',
+        palette: [
+          { name: 'ماجنتا UCAN', hex: '#C83E6B' },
+          { name: 'أزرق روبوتكس', hex: '#4B729E' },
+          { name: 'مرجاني STEAM', hex: '#E76F51' },
+          { name: 'أبيض ورق ناصع', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+        imageAlt:
+          'صفحتا بروشور أكاديمية UCAN وUCMAS فرع العاشر من رمضان شامل البرامج التعليمية وبطاقات QR والخط الساخن 16145',
+        mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد لبروشور أكاديمية UCAN مفتوحاً ومستنداً بزاوية منظورية على طاولة خشبية دافئة يُظهر الواجهتين وخريطة QR',
+        liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
+      },
+      {
+        id: 'electric-fast-brochure',
+        indexNumber: '30',
+        title: 'بروشور شركة Electric Fast — أنظمة الكهرباء والتيار الخفيف',
+        subtitle: 'ملف تعريفي هندسي من صفحتين للمشروعات الصناعية والحكومية والجهد المنخفض',
+        client: 'Electric Fast Engineering · العاشر من رمضان والجيزة',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بروشور شركات ثنائي الصفحات (A4 Portrait Spread) لشركة إلكتريك فاست لتوريد وتركيب أنظمة الكهرباء والتيار الخفيف، يستعرض الهيكل الخدمي، القطاعات المخدومة، سجل المشروعات الحكومية والصناعية الكبرى، وبيانات القيد التجاري.',
+        challenge:
+          'تقديم سجل أعمال هندسي تقيل (مجمع الكليات العسكرية، بتروجيت، سوميتومو، المنيري، صن كيميكال) وشركاء النجاح وشروط الجودة والسلامة في صفحتين منظمتين تبنيان الثقة الفورية لدى مديري المشروعات.',
+        solution:
+          'افتتاحية فوتوغرافية بمهندس كهرباء أمام لوحة التوزيع مع شارة العلامة التجارية وشريط ركائز الجودة الخمس، تليها أعمدة مقارنة لأعمال الكهرباء والتيار الخفيف ثم خريطة زمنية رأسية تفصل مشروعات القطاع الحكومي عن الصناعي.',
+        outcome:
+          'بروشور رسمي موثق بالسجل التجاري والبطاقة الضريبية يُعتمد في التقديم للمناقصات الهندسية وتعاقدات المصانع.',
+        role: 'مصمم ملفات شركات ومطبوعات هندسية',
+        tools: 'Adobe Illustrator · Photoshop · Corporate Print Grid',
+        deliverables: [
+          'غلاف مهندس لوحات التوزيع وشريط الركائز الخمس',
+          'هيكل ثنائي للخدمات الكهربائية والتيار الخفيف',
+          'عرض سجل مشروعات بتروجيت وسوميتومو وشركاء النجاح',
+          'إخراج PDF طباعي A4 جاهز للتوزيع الرسمي',
+        ],
+        typographySpec: 'عناوين كحلية هندسية جريئة + تفاصيل برتقالية تحذيرية',
+        gridSpec: '21 × 29.7 سم (صفحتان متقابلتان · قطاعان رئيسيان)',
+        palette: [
+          { name: 'كحلي صناعي', hex: '#13263E' },
+          { name: 'برتقالي أمان', hex: '#E86320' },
+          { name: 'أزرق تيار', hex: '#0EA5E9' },
+          { name: 'أبيض تقني', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+        imageAlt:
+          'صفحتا بروشور شركة إلكتريك فاست الهندسية لأعمال الكهرباء والتيار الخفيف وسجل المشروعات الحكومية والصناعية',
+        mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد لبروشور Electric Fast الهندسي في عرض منظوري مائل على سطح خرساني داكن يبرز الغلاف وجداول المشروعات',
+        liveUrl: 'assets/aistudio/______________9661c80d.pdf',
+      },
+      {
+        id: 'requir-med-brochure',
+        indexNumber: '31',
+        title: 'بروشور ريكوير ميد Requir Med — كارت الرعاية الطبية ثلاثي الطي',
+        subtitle: 'دليل شبكات المستشفيات والمعامل والصيدليات بالعاشر من رمضان في 6 لوحات',
+        client: 'Requir Med Healthcare Card · مول الحجاز الدولي',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بروشور ثلاثي الطي من صفحتين أفقيتين (A4 Landscape Tri-fold × 2) لبطاقة الخصومات الطبية العائلية Requir Med، يعرض نسب الخصم حتى 50% عبر 7 مستشفيات كبرى، 10 عيادات متخصصة، 9 معامل تحاليل، و10 صيدليات.',
+        challenge:
+          'تنسيق 36 جهة طبية متعاقدة بأسمائها وعناوينها ونسب الخصم المزدوجة (الكشف/العمليات/التحاليل/الأدوية) إضافة إلى نموذج البطاقة العائلية وكود QR دون أي صعوبة في القراءة عند الطي.',
+        solution:
+          'تخصيص الواجهة الخارجية للغلاف العائلي ونموذج الكارت (SN: RM-0000) وجدول المستشفيات السبع وبيانات التواصل، وتنظيم الوجه الداخلي في 3 أعمدة طولية مرمزة بألوان كحلية وسماوية مع خطوط فصل دقيقة.',
+        outcome:
+          'دليل ميداني متكامل سهل الحمل والتصفح عزز اشتراكات البطاقة العائلية في مدينة العاشر من رمضان.',
+        role: 'مصمم مطبوعات طبية وأدلة معلوماتية',
+        tools: 'Adobe Illustrator · Photoshop · Tri-fold Prepress',
+        deliverables: [
+          'تخطيط ثلاثي الطي 6 لوحات (غلاف + جداول + فهرس داخلي)',
+          'تصميم نموذج بطاقة العضوية العائلية والهوية البصرية',
+          'جدولة 36 مستشفى ومركزاً ومعمل تحاليل وصيدلية',
+          'ملف A4 Landscape PDF جاهز للطي والطباعة الأوفست',
+        ],
+        typographySpec: 'عربي حديث مضغوط لجداول الخصومات عالية الكثافة',
+        gridSpec: '29.7 × 21 سم (ثلاثي الطي · 6 لوحات · 36 جهة طبية)',
+        palette: [
+          { name: 'كحلي طبي', hex: '#162C4E' },
+          { name: 'أزرق سماوي هادئ', hex: '#DCEEFF' },
+          { name: 'قرمزي قلب الرعاية', hex: '#E11D48' },
+          { name: 'أبيض سريري', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+        imageAlt:
+          'صفحتا بروشور ريكوير ميد ثلاثي الطي لكارت الرعاية الصحية شامل جدول المستشفيات وفهرس المراكز والمعامل والصيدليات',
+        mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+        mockupAlt:
+          'موك أب ثلاثي الأبعاد لبروشور Requir Med ثلاثي الطي بزاوية منظورية تُظهر الغلاف الخارجي المطوي واللوحات الثلاث الداخلية معاً',
+        liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
+      },
+      {
+        id: 'algawda-transport-business-card',
+        indexNumber: '32',
+        title: 'كارت شركة الجودة للنقل ALGAWDA — وجه وظهر وموك أب 3D',
+        subtitle: 'تصميم بطاقة أعمال تنفيذية لخدمات النقل والشحن (منذ 1984) بباركود QR وشعار النسر',
+        client: 'ALGAWDA Transportation Services · د. أحمد عبد الحميد العطاء',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'تصميم كارت بيزنس شخصي مزدوج الوجهين لرئيس مجلس الإدارة والعضو المنتدب لشركة الجودة لخدمات النقل (ALGAWDA Since 1984)، يجمع شعار النسر القرمزي بالرمز الحرفي G وباركود QR ملوّن وتنسيق بيانات المقر الإداري بالعاشر من رمضان.',
+        challenge:
+          'إبراز هيبة علامة تجارية راسخة منذ عام 1984 مع فصل البيانات الشخصية للرئيس التنفيذي (د. أحمد عبد الحميد العطاء) في وجه، وبيانات المركز الرئيسي والخطوط الساخنة وكود المسح السريع في الوجه المقابل دون ازدحام.',
+        solution:
+          'تخصيص الوجه الأول لرأس النسر القرمزي الكبير المتماهي مع اليمين وتيبوجرافي نظيف للبيانات الشخصية، وبناء شبكة متزنة باللون الكحلي الداكن والأحمر في الوجه الثاني تفصل العنوان، الهواتف، حسابات السوشيال، وباركود QR مطبوع بدقة CMYK.',
+        outcome:
+          'بطاقة أعمال مؤسسية جاهزة لطباعة الأوفست على ورق 400 جم مع موك أب ثلاثي الأبعاد على سطح أردواز داكن ومعدن مصقول يعكس طابع قطاع النقل واللوجستيات.',
+        role: 'مصمم هوية بصرية ومطبوعات تجارية',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+        deliverables: [
+          'تصميم كارت بيزنس ثنائي الوجهين 9 × 5.5 سم',
+          'رسم وتطبيق شعار النسر وحرف G وأكواد QR الملونة',
+          'إخراج ملف طباعة أوفست PDF بصفحتين',
+          'موك أب 3D استوديو على خلفية أردواز ومعدن',
+        ],
+        typographySpec: 'عربي هندسي نظيف + عرض لاتيني متباين',
+        gridSpec: '90 × 55 مم · وجه وظهر CMYK · منذ 1984',
+        palette: [
+          { name: 'أحمر الجودة', hex: '#C41E28' },
+          { name: 'كحلي ليلي', hex: '#1D2537' },
+          { name: 'أردوازي داكن', hex: '#4B5563' },
+          { name: 'ورق كوشيه أبيض', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/algawda_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت شركة الجودة للنقل ALGAWDA مع بيانات د. أحمد العطاء وباركود QR ومقر العاشر من رمضان',
+        mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D واقعي لكارت الجودة للنقل ALGAWDA يعرض الوجه والظهر فوق سطح أردواز ومعدن مصقول يعكس قطاع اللوجستيات',
+        liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
+      },
+      {
+        id: 'wall-street-egypt-business-card',
+        indexNumber: '33',
+        title: 'كارت أشرف جمال — شركة Wall Street Egypt للشحن البحري',
+        subtitle: 'تصميم بطاقة أعمال للمدير العام بشعار المرساة البحرية WSE 2021',
+        client: 'Wall Street Egypt Freight Forwarder Co. · الإسكندرية',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال ثنائية الوجهين للأستاذ أشرف جمال الحداد (المدير العام لشركة Wall Street Egypt Freight Forwarder Co.) بفرع الجمرك القديم بالإسكندرية، مبنية على أقواس فرشاة باللونين الأزرق البحري والكهرماني مع شعار المرساة والحبل.',
+        challenge:
+          'الجمع بين الطابع البحري الكلاسيكي لوكلاء الشحن بميناء الإسكندرية وخطوط تيبوجرافي أنيقة وسهلة القراءة لخمسة خطوط تواصل وعنوان تفصيلي.',
+        solution:
+          'تصميم قوس فرشاة حيوي يقسم الواجهة الأولى بين الاسم والمسمى الوظيفي يساراً وأيقونات الاتصال المرتبة يميناً، مع توسيط شعار المرساة الدائري (WSE 2021) بين قوسين متقابلين في الظهر.',
+        outcome:
+          'كارت تعريفي متكامل لخدمات الشحن والتخليص الجمركي، معروض بموك أب خشب بلوط دافئ وحجر جيري إلى جانب لوحة الوجه والظهر المسطحة.',
+        role: 'مصمم جرافيك ومطبوعات شركات',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Print PDF',
+        deliverables: [
+          'تصميم كارت بيزنس ثنائي الوجهين 9 × 5.5 سم',
+          'تنسيق شعار المرساة WSE 2021 والأقواس الهندسية',
+          'أيقونات تواصل مخصصة وتجهيز PDF أوفست',
+          'موك أب 3D على مكتب خشب بلوط وحجر إسكندري',
+        ],
+        typographySpec: 'سيريف كلاسيكي متدرج + تيبوجرافي مائل متوازن',
+        gridSpec: '90 × 55 مم · وجه وظهر CMYK · WSE 2021',
+        palette: [
+          { name: 'أزرق بحري', hex: '#1F4E78' },
+          { name: 'كهرماني دافئ', hex: '#E59C47' },
+          { name: 'كحلي الشعار', hex: '#1C2434' },
+          { name: 'ورق أبيض نقي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت أشرف جمال الحداد مدير عام شركة Wall Street Egypt للشحن البحري وشعار المرساة',
+        mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت Wall Street Egypt يعرض الوجه والظهر فوق سطح خشب البلوط والحجر الجيري بإضاءة طبيعية',
+        liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
+      },
+      {
+        id: 'bahayatex-carpet-business-card',
+        indexNumber: '34',
+        title: 'كارت مصنع بهايا تكس BAHAYATEX — صناعة السجاد والموكيت',
+        subtitle: 'تصميم ثنائي اللغة لفرعي سوريا (حلب) ومصر (العاشر من رمضان)',
+        client: 'شركة بهايا تكس لصناعة السجاد والموكيت',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال صناعية وتجارية مزدوجة الوجهين لمصنع بهايا تكس (BAHAYATEX) لصناعة السجاد والموكيت، توثق خطوط التواصل وعناوين الفرعين في المدينة الصناعية الشيخ النجار بحلب والعاشر من رمضان بمصر في الوجه العربي، وتبرز لفائف السجاد المنسوج في الوجه الإنجليزي.',
+        challenge:
+          'تنظيم عنوانين دوليين، أربعة أرقام هواتف، بريد إلكتروني، موقع إلكتروني، وأعلام الدولتين في مساحة كارت قياسية مع الحفاظ على جاذبية المنتج النسيجي في الخلفية.',
+        solution:
+          'تقسيم الوجه العربي إلى عمودين متوازيين يفصل بينهما شريط كحلي رأسي مع قوس برتقالي ديناميكي أسفل الكارت، بينما يتألق الوجه الثاني بخلفية زرقاء ملكية ولفائف سجاد ثلاثية الأبعاد وإطار شعار BAHAYATEX الواضح.',
+        outcome:
+          'كارت أعمال رسمي معتمد للمعارض الصناعية والتجارية بين مصر وسوريا، يظهر في الموك أب فوق طاولة حجر ترافرتين مع عينة نسيج صوفي كحلي.',
+        role: 'مصمم هوية صناعية وطباعة تجارية',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت ثنائي اللغة 9 × 5.5 سم (سوريا ومصر)',
+          'تنسيق أعلام الدول وأيقونات العناوين والهواتف',
+          'دمج بصري للفائف السجاد مع الغلاف الأزرق الملكي',
+          'موك أب 3D على حجر ترافرتين مع خامة نسيج',
+        ],
+        typographySpec: 'عربي صناعي عريض + Sans هندسي واضح',
+        gridSpec: '90 × 55 مم · فرع سوريا + فرع مصر · CMYK',
+        palette: [
+          { name: 'أزرق نسيج ملكي', hex: '#183482' },
+          { name: 'برتقالي سطوع', hex: '#F38B15' },
+          { name: 'أحمر الأعلام', hex: '#D9222A' },
+          { name: 'أبيض صافي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت بهايا تكس للسجاد والموكيت شامل بيانات فرعي حلب والعاشر من رمضان ولفائف السجاد',
+        mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت بهايا تكس يعرض الوجهين العربي والإنجليزي فوق طاولة ترافرتين مع قماش صوفي كحلي في الاستوديو',
+        liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
+      },
+      {
+        id: 'elsewedy-cables-business-card',
+        indexNumber: '35',
+        title: 'كارت السويدي للكابلات ELSEWEDY CABLES — عصام صالح منصور',
+        subtitle: 'بطاقة أعمال تنفيذية لقسم المشتريات المحلية بمدينة العاشر من رمضان',
+        client: 'شركة السويدي للكابلات · السويدي إلكتريك',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال مؤسسية مزدوجة الوجهين لقطاع المشتريات المحلية بشركة السويدي للكابلات، تجمع بين الوضوح الهندسي والانضباط الشبكي لشعار Elsewedy Cables وبيانات التواصل المباشرة مع مصنع المنطقة الصناعية A3 بالعاشر من رمضان، وظهر بسيط يبرز الموقع الرسمي ورمز QR.',
+        challenge:
+          'توظيف المساحة البيضاء الواسعة للوجه الأمامي بما يحقق أقصى تباين لقراءة الأرقام والفاكس وعنوان المصنع دون أي تشويش بصري، مع ربط الوجهين عبر الشريط الرمادي والأحمر المميز.',
+        solution:
+          'تقسيم الواجهة إلى عمودين متوازنين: شعار السويدي للكابلات على اليسار يقابله الاسم والمنصب وتفاصيل الاتصال على اليمين فوق الشريط الخطي الثنائي، بينما يمتد الشريط نفسه إلى ظهر الكارت مع الموقع الإلكتروني وباركود المسح الفوري.',
+        outcome:
+          'كارت أعمال تنفيذي نظيف ومعتمد للتعاملات الصناعية وسلاسل الإمداد، معروض في موك أب 3D فوق لوح بازلت داكن بتطعيم نحاسي يليق بقطاع الكابلات والطاقة.',
+        role: 'مصمم هوية مؤسسية ومطبوعات',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت وجهين قياس 9 × 5.5 سم',
+          'تنسيق الشبكة الخطية وبيانات المشتريات والمصنع',
+          'إعداد باركود الموقع الرسمي على الوجه الخلفي',
+          'موك أب 3D على رخام بازلت داكن مع تفصيلة نحاسية',
+        ],
+        typographySpec: 'Swiss Sans هندسي عالي الوضوح',
+        gridSpec: '90 × 55 مم · CMYK Offset · 350gsm',
+        palette: [
+          { name: 'أحمر السويدي', hex: '#C82333' },
+          { name: 'فحمي صناعي', hex: '#231F20' },
+          { name: 'فضي معدني', hex: '#A6A8AB' },
+          { name: 'أبيض مطفي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت السويدي للكابلات متضمناً بيانات عصام صالح منصور وباركود الموقع الإلكتروني',
+        mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت السويدي للكابلات يعرض الوجهين على سطح بازلت داكن بتطعيم نحاسي في إضاءة استوديو احترافية',
+        liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
+      },
+      {
+        id: 'kandil-egypt-business-card',
+        indexNumber: '36',
+        title: 'كارت قنديل مصر KANDIL EGYPT — الأعمال الصناعية والهندسية',
+        subtitle: 'تصميم جريء بوجه أمامي وظيفي وظهر قرمزي كامل بعلامة المونوجرام',
+        client: 'شركة قنديل مصر للأعمال الصناعية والهندسية',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال مزدوجة الوجهين لممثلي المبيعات في شركة قنديل مصر للأعمال الصناعية والهندسية بالمنطقة الصناعية الثالثة بالعاشر من رمضان، تجمع بين واجهة بيضاء منظمة تضم رمز QR وعنوان البلوك الهندسي، وظهر قرمزي مشبع يرسخ حضور العلامة.',
+        challenge:
+          'الجمع بين الوضوح السريع لبيانات المبيعات والموقع الصناعي في الوجه الأول، مع قوة التذكر البصري للون الأحمر الصناعي المميز للشركة في الوجه الخلفي.',
+        solution:
+          'تصميم وجه أمامي بشبكة دقيقة تفصل الهوية الهندسية والخط القرمزي العلوي عن بيانات الممثل التجاري وباركود الموقع، مقابل ظهر مغمور بالكامل بلون قنديل الأحمر مع المونوجرام الأبيض والخط الفاصل السفلي.',
+        outcome:
+          'كارت أعمال صناعي عالي التباين يعكس ثقة المنشأة الهندسية، معروض في موك أب 3D فوق سطح خرسانة معمارية رمادية بإضاءة استوديو حادة.',
+        role: 'مصمم هوية صناعية ومطبوعات',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت مبيعات 9 × 5.5 سم وجهين',
+          'بناء التوازن بين الوجه الأبيض والظهر القرمزي الكامل',
+          'تنسيق باركود المبيعات وبيانات المنطقة الصناعية الثالثة',
+          'موك أب 3D فوق خرسانة معمارية داكنة',
+        ],
+        typographySpec: 'Display هندسي صلب + Sans نظيف',
+        gridSpec: '90 × 55 مم · طباعة تغطية كاملة · CMYK',
+        palette: [
+          { name: 'قرمزي قنديل', hex: '#ED1C24' },
+          { name: 'أسود هندسي', hex: '#231F20' },
+          { name: 'رمادي فولاذي', hex: '#6B7280' },
+          { name: 'أبيض صافي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/kandil_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت قنديل مصر يظهر بيانات المبيعات إسلام محمد والظهر القرمزي بالشعار الأبيض',
+        mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت قنديل مصر يبرز الوجه الأبيض والظهر القرمزي على لوح خرسانة معمارية رمادية',
+        liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
+      },
+      {
+        id: 'mac-carpet-business-card',
+        indexNumber: '37',
+        title: 'كارت شركة ماك MAC Carpet — معرض المدينة (النساجون الشرقيون)',
+        subtitle: 'بطاقة معرض العاشر من رمضان بالموجة ثلاثية الألوان وباركود فيسبوك',
+        client: 'شركة ماك للسجاد (عضو مجموعة النساجون الشرقيون) — معرض المدينة',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال لفرع معرض المدينة التابع لشركة ماك (عضو مجموعة النساجون الشرقيون) في مركز الحي الأول بالعاشر من رمضان، تستلهم ديناميكية شعار ماك رباعي الألوان عبر موجة انسيابية زرقاء وحمراء وصفراء في الوجهين مع باركود مباشر لصفحة فيسبوك.',
+        challenge:
+          'تقديم اسم المعرض وعنوان المركز التجاري وأرقام خدمة العملاء بوضوح فوري للعملاء الأفراد وتجار الموكيت مع الحفاظ على هوية مجموعة النساجون الشرقيون الحيوية.',
+        solution:
+          'توظيف موجة جانبية منحنية على يسار الوجه الأمامي تمنح الكتلة النصية العربية مساحة مريحة ومتمركزة أسفل شعار MAC ماك، بينما يستكمل الوجه الخلفي الموجة أسفل باركود فيسبوك يتوسطه شعار المنصة.',
+        outcome:
+          'بطاقة تواصل مبهجة وواضحة جاهزة لتسليمها لعملاء المعرض وتوجيههم الرقمي عبر المسح المباشر، مخرجة في موك أب 3D على طاولة خشب بلوط دافئة.',
+        role: 'مصمم هوية تجارية ومطبوعات معارض',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت معرض وجهين 9 × 5.5 سم',
+          'ابتكار الموجة المنحنية المتصلة بهوية ماك',
+          'دمج باركود فيسبوك وسط التصميم الخلفي',
+          'موك أب 3D على طاولة عرض خشب بلوط فاتح',
+        ],
+        typographySpec: 'عربي إعلاني عريض واضح + شعار MAC ثنائي اللغة',
+        gridSpec: '90 × 55 مم · ألوان المجموعة الأربعة · CMYK',
+        palette: [
+          { name: 'كحلي ماك الملكي', hex: '#004B87' },
+          { name: 'أحمر سيجنال', hex: '#E31E24' },
+          { name: 'أصفر المعرض', hex: '#F8D210' },
+          { name: 'أخضر المروج', hex: '#007A3D' },
+        ],
+        imageUrl: 'assets/aistudio/mac_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت شركة ماك معرض المدينة مع بيانات العاشر من رمضان وباركود صفحة فيسبوك',
+        mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت شركة ماك معرض المدينة يعرض الوجهين على طاولة عرض خشب بلوط دافئة في الاستوديو',
+        liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
+      },
+      {
+        id: 'pure-cosmetics-business-card',
+        indexNumber: '38',
+        title: 'كارت بيور مصر PURE — مستحضرات التجميل الطبيعية',
+        subtitle: 'تصميم أوريغامي هندسي لمدير المشتريات — محمد الشافعي',
+        client: 'شركة بيور مصر لمستحضرات التجميل (PURE Nature’s Purity)',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال عصرية مزدوجة الوجهين لشركة بيور مصر لمستحضرات التجميل (PURE — Nature’s Purity)، تعتمد على طيّات ورقية هندسية خضراء متدرجة تفصل بين الكتلة البيضاء النظيفة الحاملة للشعار واللوحة الداكنة الحاملة لبيانات مدير المشتريات.',
+        challenge:
+          'عكس نقاء المنتجات الطبيعية مع الحفاظ على الطابع الجاد والاحترافي لبطاقة مدير المشتريات في المفاوضات التجارية مع الموردين.',
+        solution:
+          'ابتكار فاصل مائل متعدد الطبقات بدرجات الأخضر الحيوي مع ظل ناعم يعطي عمقاً ثلاثي الأبعاد للوجهين، حيث تتبادل الكتلة البيضاء والداكنة مواقعها بين الأمام والخلف في اتزان بصري متكامل.',
+        outcome:
+          'بطاقة أعمال ملموسة عالية التباين تبرز هوية مستحضرات التجميل الطبيعية، مخرجة في موك أب 3D فوق سطح رخام كارارا أبيض مع عارضة حجرية زيتية.',
+        role: 'مصمم هوية بصرية ومطبوعات',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت وجهين قياس 9 × 5.5 سم',
+          'تدرجات طيّة هندسية خضراء بعمق ضوئي ناعم',
+          'تنسيق بيانات مدير المشتريات وأيقونات التواصل البيضاء',
+          'موك أب 3D فوق لوح رخام كارارا أبيض مطفي',
+        ],
+        typographySpec: 'Sans حديث ثنائي الوزن + شعار PURE الإيطالي',
+        gridSpec: '90 × 55 مم · قص قطري متناظر · CMYK',
+        palette: [
+          { name: 'أخضر نقاء زمردي', hex: '#2D9B45' },
+          { name: 'أخضر ورقي مشرق', hex: '#49A942' },
+          { name: 'فحمي مطفي', hex: '#1C1E1F' },
+          { name: 'أبيض رخامي', hex: '#F5F6F7' },
+        ],
+        imageUrl: 'assets/aistudio/pure_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت بيور مصر لمستحضرات التجميل شاملاً بيانات محمد الشافعي والطيّات الخضراء الهندسية',
+        mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت بيور مصر PURE يعرض الوجهين على سطح رخام كارارا أبيض في إضاءة استوديو ناعمة',
+        liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
+      },
+      {
+        id: 'sn-hire-hr-business-card',
+        indexNumber: '39',
+        title: 'كارت إس إن هاير SN HIRE — حلول التوظيف والموارد البشرية',
+        subtitle: 'تصميم مينيمالي أحادي اللون للشريك المؤسس — نيفين ياسر سعد',
+        client: 'SN HIRE — Recruitment & HR Solutions',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال استشارية أحادية اللون (Monochrome) لشركة SN HIRE المتخصصة في التوظيف وحلول الموارد البشرية بالقاهرة، ترتكز على المونوجرام المعماري المفرّغ بحرفي S وN، مع توازن دقيق بين بيانات الاتصال ورابط لينكدإن وشعار «People. Talent. Growth.» ورمز QR في الظهر.',
+        challenge:
+          'تحقيق حضور فخم وموثوق لشركة استشارات موارد بشرية باستخدام الأسود والأبيض فقط دون أي عناصر لونية مشتتة.',
+        solution:
+          'اعتماد شبكة تقسيم رأسية رشيقة تفصل بيانات الشريك المؤسس وقائدة حلول الموارد البشرية (يساراً) عن المونوجرام الهندسي والخط الرفيع (يميناً)، مع توظيف التوقيع الخطي لشعار الشركة وإبراز الهوية الكاملة مع باركود فيسبوك على الوجه الخلفي.',
+        outcome:
+          'كارت أعمال تنفيذي عالي الرصانة يبرز نقاء الورق الفاخر، مخرج في موك أب 3D فوق مكتب حجر أنثراسيت داكن بتطعيم معدني مصقول.',
+        role: 'مصمم هوية مؤسسية ومطبوعات',
+        tools: 'Adobe Illustrator · Typography Grid · Prepress PDF',
+        deliverables: [
+          'تصميم كارت أحادي اللون 9 × 5.5 سم وجهين',
+          'بناء التوازن المعماري مع مونوجرام SN المفرّغ',
+          'تنسيق بيانات لينكدإن والهاتف وباركود فيسبوك',
+          'موك أب 3D على مكتب حجر داكن بإضاءة استوديو',
+        ],
+        typographySpec: 'Geometric Grotesk نظيف + Script خطي خفيف',
+        gridSpec: '90 × 55 مم · طباعة أحادية اللون · ورق 400gsm',
+        palette: [
+          { name: 'أسود حبري عميق', hex: '#1A1A1A' },
+          { name: 'رمادي جرافيتي', hex: '#4B5563' },
+          { name: 'رمادي خطي ناعم', hex: '#D1D5DB' },
+          { name: 'أبيض قطني صافي', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/snhire_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت SN HIRE لنيفين ياسر سعد شاملاً المونوجرام المعماري وباركود فيسبوك',
+        mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت SN HIRE يعرض الوجهين على مكتب حجر أنثراسيت داكن في مكتب استشارات موارد بشرية',
+        liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
+      },
+      {
+        id: 'elshams-plastic-business-card',
+        indexNumber: '40',
+        title: 'كارت الشمس الدولية Elshams — صناعة البلاستيك والاستيراد',
+        subtitle: 'تصميم صناعي بشعار خطي عربي ذهبي وبيانات المدير التجاري — م. مصطفى محمد',
+        client: 'الشمس الدولية للبلاستيك والاستيراد (Elshams International)',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال صناعية مزدوجة الوجهين لشركة الشمس الدولية للبلاستيك والاستيراد بالمركز الصناعي بمدينة العاشر من رمضان، تجمع بين خلفية عاجية دافئة وعلامة «شمس» المستلهمة من الخط العربي الأصيل باللون الذهبي العنبري مع كحلي رسمي وباركود التواصل.',
+        challenge:
+          'صياغة توازن بصري بين الرمز الخطي العربي الغني بالتفاصيل وبين العنوان الإنجليزي الطويل للمؤسسة وبيانات المركز الصناعي ورمز QR في واجهة واحدة واضحة.',
+        solution:
+          'تثبيت شعار الشمس الكامل أعلى اليسار وتوجيه البصر إلى الاسم الرئيسي للمدير التجاري في المنتصف فوق خط ذهبي فاصل ينظم الهواتف والبريد الإلكتروني والموقع، مع إفراد الظهر بالكامل لعلامة شمس الخطية.',
+        outcome:
+          'بطاقة أعمال صناعية دافئة ومميزة للهوية المصرية في قطاع البلاستيك والاستيراد، معروضة في موك أب 3D فوق طاولة حجر كحلي داكن بتطعيم نحاسي ذهبي.',
+        role: 'مصمم هوية صناعية وطباعة تجارية',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت صناعي 9 × 5.5 سم وجهين',
+          'توظيف العلامة الخطية لشمس في الواجهة والغلاف الخلفي',
+          'تنسيق بيانات المركز الصناعي وباركود الموقع',
+          'موك أب 3D على لوح حجر كحلي مع شريط نحاسي ذهبي',
+        ],
+        typographySpec: 'خط عربي زخرفي للشعار + Heavy Sans للعناوين',
+        gridSpec: '90 × 55 مم · خلفية عاجية دافئة · CMYK',
+        palette: [
+          { name: 'ذهبي شمس عَنبري', hex: '#FDB913' },
+          { name: 'كحلي مؤسسي', hex: '#181B43' },
+          { name: 'عاجي دافئ', hex: '#F7F3EA' },
+          { name: 'أوكريه داكن', hex: '#C98A00' },
+        ],
+        imageUrl: 'assets/aistudio/elshams_card_flat.png',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت الشمس الدولية للبلاستيك والاستيراد للمدير التجاري م. مصطفى محمد والظهر بالشعار الخطي',
+        mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+        mockupAlt:
+          'موك أب 3D لكارت الشمس الدولية للبلاستيك والاستيراد يعرض الوجهين على طاولة حجر كحلي داكن بتطعيم نحاسي',
+        liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
+      },
+      {
         id: 'wahib-sundus-ui-web-design',
-        indexNumber: '22',
+        indexNumber: '41',
         title: 'واجهات UI/UX وأنظمة العرض الرقمية',
         subtitle: 'موقع مركز وهيب 2026 ونظام تقارير الإنتاج لمصنع سندس',
         client: 'مركز وهيب · مصنع سندس للسجاد',
@@ -1006,7 +1873,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'youssef-vector-grid-specimen',
-        indexNumber: '23',
+        indexNumber: '42',
         title: 'لوحة المعايرة الهندسية — استوديو يوسف',
         subtitle: 'نموذج فيكتور تفاعلي مستلهم من المدارات الفضائية والشبكات التصميمية',
         client: 'النظام الشخصي · يوسف السيد',
@@ -1084,6 +1951,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/4_9c67152b.png',
         imageAlt:
           'Постер для соцсетей Wahib Center о курсах программирования и ИИ для подростков 8-16 лет',
+        mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+        mockupAlt:
+          'Мокап поста Instagram аккаунта Wahib Center с кампанией курсов ИИ для подростков на тёмном студийном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1124,6 +1994,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/9_b249ceaf.png',
         imageAlt:
           'Рекламный постер Wahib Center со спецпредложением на офсетные визитки и мокапом карточек',
+        mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+        mockupAlt:
+          'Мокап публикации Facebook страницы Wahib Center с промо-акцией на офсетные визитки на светлом студийном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1164,6 +2037,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/2_ef998940.png',
         imageAlt:
           'Рекламный постер Wahib Center со всплеском красок CMYK и летящей полиграфией',
+        mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+        mockupAlt:
+          'Мокап поста Instagram для Wahib Center с визуалом CMYK-печати и дизайна на тёмном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1204,6 +2080,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/3_e9949e8c.png',
         imageAlt:
           'Постер Wahib Center с тёмной полиграфией, медным тиснением и геометрическими конвертами',
+        mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+        mockupAlt:
+          'Мокап поста Instagram аккаунта Wahib Center с премиальной полиграфией и медным тиснением',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1244,6 +2123,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/5_7e5c4878.png',
         imageAlt:
           'Постер Wahib Center с комплектом синей деловой полиграфии, папок и визиток',
+        mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+        mockupAlt:
+          'Мокап поста Facebook для Wahib Center с корпоративным пакетом синей деловой полиграфии',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1284,6 +2166,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/1_d585e56e.jpg',
         imageAlt:
           'Рекламный постер Wahib Center с выразительным фотомонтажом о скорости печати',
+        mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+        mockupAlt:
+          'Мокап публикации Facebook страницы Wahib Center с креативом о скорости полиграфии',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1324,6 +2209,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/8_be2bff9e.png',
         imageAlt:
           'Постер Wahib Center для курса веб-дизайна и разработки с ноутбуком и интерфейсом дашборда',
+        mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+        mockupAlt:
+          'Мокап поста Instagram аккаунта Wahib Center для курса веб-разработки и ИИ',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1364,6 +2252,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/6_6c985d69.png',
         imageAlt:
           'Постер Wahib Center с сеткой из 4 курсов: ICDL, английский, программирование для детей и монтаж Premiere',
+        mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+        mockupAlt:
+          'Мокап публикации Facebook страницы Wahib Center с комплексной сеткой учебных курсов',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1404,6 +2295,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/7_a6e9c624.png',
         imageAlt:
           'Рекламный постер Wahib Center с диагональным сплитом для курсов программирования 18+',
+        mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+        mockupAlt:
+          'Мокап поста Instagram аккаунта Wahib Center с кампанией программирования для взрослых 18+',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
@@ -1444,6 +2338,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
         imageAlt:
           'Рекламный постер образовательного центра Al-Mostaqbal для преподавателя Сабах Солиман',
+        mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+        mockupAlt:
+          'Мокап поста Facebook образовательного центра Al-Mostaqbal для преподавателя Сабах Солиман',
       },
       {
         id: 'mostaqbal-tarek-dawoud-english',
@@ -1483,6 +2380,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/___________db816175.png',
         imageAlt:
           'Рекламный постер центра Al-Mostaqbal для преподавателя английского языка Тарека Дауда',
+        mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+        mockupAlt:
+          'Мокап поста Facebook центра Al-Mostaqbal для преподавателя английского Тарека Дауда',
       },
       {
         id: 'mostaqbal-faculty-quartet-senior',
@@ -1522,6 +2422,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/7_8883257f.png',
         imageAlt:
           'Групповой постер центра Al-Mostaqbal с четырьмя преподавателями физики, арабского, шариата и философии',
+        mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+        mockupAlt:
+          'Мокап публикации Facebook центра Al-Mostaqbal с первым групповым постером преподавателей',
       },
       {
         id: 'mostaqbal-faculty-quartet-team',
@@ -1561,6 +2464,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/6_261eb10b.png',
         imageAlt:
           'Второй групповой постер центра Al-Mostaqbal с преподавателями арабского, физики, психологии и биологии',
+        mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+        mockupAlt:
+          'Мокап публикации Facebook центра Al-Mostaqbal со вторым групповым постером преподавателей',
       },
       {
         id: 'corporate-brand-print-system',
@@ -1637,6 +2543,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
         imageAlt:
           'Широкоформатный наружный баннер ONE GYM в красно-чёрной палитре с двумя атлетами и телефоном тренера',
+        mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+        mockupAlt:
+          'Реалистичный фасадный мокап баннера ONE GYM, закреплённого над входом в современный фитнес-клуб',
         liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
       },
       {
@@ -1677,6 +2586,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
         imageAlt:
           'Баннер мероприятия Soul Flow Wellness Day с акварельными цветами, символикой йоги и QR-кодом Instagram',
+        mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+        mockupAlt:
+          'Реалистичный мокап пресс-волла Soul Flow Wellness Day на уличной ферменной сцене среди оливковых деревьев',
         liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
       },
       {
@@ -1717,11 +2629,143 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
         imageAlt:
           'Архитектурный презентационный планшет Modern Islamic Style с разрезами, планами и цветовой палитрой',
+        mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+        mockupAlt:
+          'Реалистичный мокап архитектурного планшета Modern Islamic Style на деревянном мольберте в освещённой галерее',
         liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
       },
       {
-        id: 'orbital-exhibition-posters',
+        id: 'almohandes-engineering-banner',
         indexNumber: '18',
+        title: 'Al-Mohandes — Фасадный баннер инжиниринга и подряда',
+        subtitle: 'Широкоформатный уличный баннер 300 × 100 см для инженерного бюро',
+        client: 'Бюро Al-Mohandes Engineering & Contracting',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Широкоформатная уличная вывеска 300 × 100 см для инженерно-строительного бюро «Al-Mohandes»: отделка, лицензирование домов и заводов, легализация и усиление конструкций.',
+        challenge:
+          'Разместить развёрнутый перечень строительных услуг, имена руководителей и три телефона связи на длинном горизонтальном формате без визуальной перегрузки.',
+        solution:
+          'Построена волновая архитектурная композиция в глубоком сливовом цвете, отделяющая чистый белый текстовый блок от стеклянного небоскрёба.',
+        outcome:
+          'Готовый к уличной широкоформатной печати макет 1:1 с высокой читаемостью с противоположной стороны улицы.',
+        role: 'Дизайнер наружной рекламы и препресса',
+        tools: 'Adobe Illustrator · Photoshop · Outdoor Print PDF',
+        deliverables: [
+          'Фасадный баннер 300 × 100 см',
+          'Компоновка услуг и контактов',
+          'Цветоделение CMYK для наружной печати',
+          'Печатный файл PDF 1:1',
+        ],
+        typographySpec: 'Мощный арабский акцидентный гротеск',
+        gridSpec: '300 × 100 см · Уличный баннер 3:1',
+        palette: [
+          { name: 'Глубокий сливовый', hex: '#4B0E36' },
+          { name: 'Инженерный бордо', hex: '#741958' },
+          { name: 'Стеклянный голубой', hex: '#5893B0' },
+          { name: 'Архитектурный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+        imageAlt:
+          'Широкоформатный баннер Al-Mohandes Engineering с волновой сливовой графикой и стеклянным небоскрёбом',
+        mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+        mockupAlt:
+          'Реалистичный уличный мокап фасадной вывески Al-Mohandes Engineering над входом в современное офисное здание',
+        liveUrl: 'assets/aistudio/______________0e113b37.pdf',
+      },
+      {
+        id: 'tama-language-day-banner',
+        indexNumber: '19',
+        title: 'Международный день языка тама — Фестивальный баннер',
+        subtitle: 'Вертикальный культурный постер 100 × 150 см · 10th of Ramadan City',
+        client: 'Культурная инициатива · 10th of Ramadan City',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'tall',
+        containArtwork: true,
+        summary:
+          'Торжественный вертикальный баннер 100 × 150 см к ежегодному Международному дню языка тама в Египте (28 октября 2026) под девизом «Наш язык — наша идентичность, наследие объединяет нас».',
+        challenge:
+          'Объединить флаг народа тама, египетский городской силуэт и символы письменности в ярком праздничном макете для печати.',
+        solution:
+          'Венчающий композицию флаг тама дополнен динамичными зелёными и жёлтыми мазками кисти, силуэтом города, пальмами, книгами и чернильницей с пером.',
+        outcome:
+          'Яркий культурный баннер с безупречной типографической иерархией, подготовленный к вертикальной широкоформатной печати.',
+        role: 'Дизайнер событийной полиграфии',
+        tools: 'Adobe Photoshop · Illustrator · CMYK Prepress',
+        deliverables: [
+          'Фестивальный баннер 100 × 150 см',
+          'Композиция флага и наследия',
+          'Иерархия даты и слогана события',
+          'Печатный файл PDF 1:1',
+        ],
+        typographySpec: 'Крупная праздничная арабская типографика',
+        gridSpec: '100 × 150 см · Вертикальный баннер 2:3',
+        palette: [
+          { name: 'Зелёный тама', hex: '#0E5A27' },
+          { name: 'Солнечный жёлтый', hex: '#FACC15' },
+          { name: 'Графитовый текст', hex: '#111827' },
+          { name: 'Тёплый кремовый', hex: '#FFFDF5' },
+        ],
+        imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+        imageAlt:
+          'Вертикальный баннер Международного дня языка тама 28 октября 2026 с флагом, книгами и городским пейзажем',
+        mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+        mockupAlt:
+          'Реалистичный мокап вертикального баннера Дня языка тама на уличной стойке на солнечной городской площади',
+        liveUrl: 'assets/aistudio/_______42141a9c.pdf',
+      },
+      {
+        id: 'morgana-seafood-banner',
+        indexNumber: '20',
+        title: 'Morgana Bahariya — Фасадный баннер рыбного ресторана 2.5 × 3.5 м',
+        subtitle: 'Каллиграфический логотип-рыба и гигантская вывеска морепродуктов',
+        client: 'Ресторан морепродуктов Morgana Bahariya',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'tall',
+        containArtwork: true,
+        summary:
+          'Крупноформатный фасадный баннер 2.5 × 3.5 метра для рыбного ресторана «Morgana Bahariya» с авторским логотипом-силуэтом рыбы и витриной блюд на гриле, жареной рыбы и креветок.',
+        challenge:
+          'Сделать фасадную вывеску высотой 3.5 метра максимально аппетитной и информативной, выделив меню, банкетный отдел и номера доставки.',
+        solution:
+          'Сочетание глубокого морского мраморного фона с золотыми прожилками, каллиграфического логотипа на белом поле и симметричных медальонов блюд.',
+        outcome:
+          'Вывеска 250 × 350 см успешно отпечатана и смонтирована на фасаде с отличной видимостью днём и при ночной подсветке.',
+        role: 'Дизайнер логотипов и крупноформатных вывесок',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+        deliverables: [
+          'Фирменный каллиграфический логотип-рыба',
+          'Гигантский фасадный баннер 250 × 350 см',
+          'Цветокоррекция фуд-фотографии',
+          'Печатный файл PDF 1:1',
+        ],
+        typographySpec: 'Кастомный леттеринг Morgana + чистое меню',
+        gridSpec: '250 × 350 см · Фасадный гигант 2.5 × 3.5 м',
+        palette: [
+          { name: 'Глубокий океан', hex: '#063B59' },
+          { name: 'Морская бирюза', hex: '#0A6A80' },
+          { name: 'Морское золото', hex: '#D4AF37' },
+          { name: 'Жемчужный белый', hex: '#F8FAFC' },
+        ],
+        imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+        imageAlt:
+          'Фасадный баннер 2.5 на 3.5 м ресторана Morgana Bahariya с логотипом-рыбой, золотым мрамором и блюдами из морепродуктов',
+        mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+        mockupAlt:
+          'Реалистичный вечерний фасадный мокап гигантского баннера ресторана Morgana Bahariya над входом с подсветкой',
+        liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
+      },
+      {
+        id: 'orbital-exhibition-posters',
+        indexNumber: '21',
         title: 'Серия постеров «Орбитальный порядок»',
         subtitle: 'Выставочная швейцарская графика и типографика',
         client: 'Выставки дизайна и искусства',
@@ -1758,7 +2802,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'tactile-textile-print-suite',
-        indexNumber: '19',
+        indexNumber: '22',
         title: 'Текстильная геометрия и буклеты',
         subtitle: 'Программирование ковровых узоров и титановые спецификации',
         client: 'Sundus Carpet Factory и дизайн-студии',
@@ -1795,14 +2839,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'editorial-catalog-monograph',
-        indexNumber: '20',
+        indexNumber: '23',
         title: 'Монография по космической архитектуре',
         subtitle: 'Многоколоночная вёрстка книг и препресс',
         client: 'Издательские и инженерные проекты',
         year: '2025',
         category: 'editorial-print',
         categoryLabel: catLabel('editorial-print'),
-        bentoSlot: 'standard',
+        bentoSlot: 'wide',
         summary:
           'Твёрдый переплёт и книжные развороты в Adobe InDesign с техническими чертежами и монохромной фотографией.',
         challenge:
@@ -1832,14 +2876,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'product-packaging-artwork',
-        indexNumber: '21',
+        indexNumber: '24',
         title: 'Акриловая упаковка и лайтбоксы',
         subtitle: 'Жёсткие коробки, лазерная гравировка и световые вывески',
         client: 'Розничные и технологические бренды',
         year: '2026',
         category: 'packaging',
         categoryLabel: catLabel('packaging'),
-        bentoSlot: 'standard',
+        bentoSlot: 'wide',
         summary:
           'Матовая упаковка из чёрного и матового акрила с лазерной гравировкой в паре со световым коробом бренда.',
         challenge:
@@ -1868,8 +2912,696 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         imageAlt: 'Чёрная и акриловая упаковка рядом со световым коробом с циановой подсветкой',
       },
       {
+        id: 'baby-vit-pro-pharma-packaging',
+        indexNumber: '25',
+        title: 'Фарм-упаковка Baby vit Pro — Развёртка и 3D-мокап',
+        subtitle: 'Двуязычная коробка 10 мл с 3D-визуализацией в закрытом виде',
+        client: 'Al-Nahar Pharma · Производство Organix',
+        year: '2026',
+        category: 'packaging',
+        categoryLabel: catLabel('packaging'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Разработка фармацевтической картонной упаковки для детских капель Baby vit Pro (10 мл): точный крой Die-Line и фотореалистичный 3D-мокап закрытых коробок с арабской и английской сторон.',
+        challenge:
+          'Уместить обязательную фармацевтическую информацию (таблицу Supplement Facts, дозировку, штрих-код и реквизиты NFSA) на компактной коробке 6.5 × 4 × 10 см в нежном детском стиле.',
+        solution:
+          'Выстроена мягкая пастельно-розовая композиция с облачными вырезами, точными линиями биговки и резки 1:1 и объёмной 3D-сборкой закрытой упаковки.',
+        outcome:
+          'Готовый к вырубке и офсетной печати макет в сопровождении наглядного 3D-мокапа для презентации клиенту.',
+        role: 'Дизайнер фармацевтической упаковки',
+        tools: 'Adobe Illustrator · Photoshop · 3D Packaging Mockup',
+        deliverables: [
+          'Двуязычный дизайн коробки (AR / EN)',
+          'Крой и биговка 6.5 × 4 × 10 см (Die-Line)',
+          '3D-мокап закрытых коробок с двух ракурсов',
+          'Штрих-код и препресс CMYK PDF',
+        ],
+        typographySpec: 'Читаемая медицинская типографика',
+        gridSpec: '6.5 × 4.0 × 10.0 см · Развёртка 27 × 27 см',
+        palette: [
+          { name: 'Пудровый розовый', hex: '#D981A6' },
+          { name: 'Бордовый акцент', hex: '#9E2A58' },
+          { name: 'Фарм-графит', hex: '#1E293B' },
+          { name: 'Облачный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+        imageAlt:
+          'Плоская развёртка Die-Line упаковки Baby vit Pro 27 × 27 см с линиями резки, биговки и макетом на двух языках',
+        mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+        mockupAlt:
+          'Реалистичный 3D-мокап закрытых коробок Baby vit Pro с арабской и английской сторон на мраморной стойке аптеки',
+        liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
+      },
+      {
+        id: 'protrac-brochure-dark-edition',
+        indexNumber: '26',
+        title: 'Брошюра PROTRAC Engineering — Тёмная медная серия',
+        subtitle: 'Двухстраничный буклет формата A4 о ремонте спецтехники, компрессоров и гидравлики',
+        client: 'PROTRAC Engineering · Каир, Наср-Сити',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Разработка фирменной двухстраничной брошюры A4 Landscape для инженерной компании PROTRAC в индустриальной тёмно-медной эстетике, подчёркивающей надёжность и тяжёлый промышленный профиль.',
+        challenge:
+          'Структурировать пять направлений сервиса (тяжёлая техника, воздушные компрессоры, гидравлика, погрузчики, снабжение), блок преимуществ и контакты в лаконичном развороте.',
+        solution:
+          'На обложке размещена иллюстрация промышленного компрессора в медных лучах, а внутренние полосы выстроены на контрасте глубокого чёрного фона, золотых шестерёнок и погрузчиков HYUNDAI / LONKING.',
+        outcome:
+          'Готовый к офсетной печати корпоративный буклет, формирующий уверенный B2B-образ компании.',
+        role: 'Дизайнер полиграфии и корпоративных буклетов',
+        tools: 'Adobe Illustrator · Photoshop · Print Spread Grid',
+        deliverables: [
+          'Двухстраничный разворот A4 Landscape (4 полосы)',
+          'Препресс PDF в стандарте CMYK',
+          'Иллюстрации техники и иконографика сервиса',
+          'Вёрстка контактов и фирменной символики',
+        ],
+        typographySpec: 'Тяжёлый индустриальный дисплей + чистый гротеск',
+        gridSpec: '29.7 × 21 см (2 двусторонних листа A4)',
+        palette: [
+          { name: 'Промышленный чёрный', hex: '#09090B' },
+          { name: 'Инженерная медь', hex: '#D97706' },
+          { name: 'Янтарный отлив', hex: '#9A3412' },
+          { name: 'Технический белый', hex: '#F8FAFC' },
+        ],
+        imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+        imageAlt:
+          'Обе страницы тёмной индустриальной брошюры PROTRAC Engineering с компрессором, списком услуг и погрузчиком',
+        mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+        mockupAlt:
+          '3D-мокап в перспективе тёмной брошюры PROTRAC на сланцевом столе с согнутой обложкой и раскрытым разворотом',
+        liveUrl: 'assets/aistudio/broch______6d592288.pdf',
+      },
+      {
+        id: 'protrac-brochure-light-edition',
+        indexNumber: '27',
+        title: 'Брошюра PROTRAC Engineering — Светлая редакционная версия',
+        subtitle: 'Альтернативный белый макет с закатной стройплощадкой для максимальной читаемости',
+        client: 'PROTRAC Engineering · Каир, Наср-Сити',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Светлая редакционная версия двухстраничной брошюры PROTRAC Engineering на чистом белом фоне — практичное решение для офисных презентаций и экономичной тиражной печати.',
+        challenge:
+          'Сохранить масштаб и энергию строительной техники в светлой композиции без сплошной чёрной заливки.',
+        solution:
+          'Фотография экскаваторов и бульдозера на закате мягко переходит в белый лист с янтарной кромкой, дополненный ярким красным погрузчиком на второй странице.',
+        outcome:
+          'Заказчик получил две полноценные концепции (премиальную тёмную и деловую светлую) в едином брендовом стиле.',
+        role: 'Дизайнер полиграфии и бренд-буклетов',
+        tools: 'Adobe Illustrator · Photoshop · Editorial Layout',
+        deliverables: [
+          'Двухстраничная брошюра на чистом белом фоне',
+          'Ретушь и мягкий градиентный переход фото',
+          'Типографский макет PDF для печати',
+          'Синхронизация иконок и шестерёнок бренда',
+        ],
+        typographySpec: 'Ультрачёткий чёрный гротеск на белом',
+        gridSpec: '29.7 × 21 см (2 страницы A4 Landscape)',
+        palette: [
+          { name: 'Чистый белый', hex: '#FFFFFF' },
+          { name: 'Индустриальный жёлтый', hex: '#F59E0B' },
+          { name: 'Красный погрузчик', hex: '#DC2626' },
+          { name: 'Графитовый чёрный', hex: '#111827' },
+        ],
+        imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+        imageAlt:
+          'Обе страницы светлой белой брошюры PROTRAC Engineering с техникой на закате и красным вилочным погрузчиком',
+        mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+        mockupAlt:
+          '3D-мокап светлой брошюры PROTRAC на дубовом столе, показывающий одновременно согнутую обложку и внутренний разворот',
+        liveUrl: 'assets/aistudio/broch______618859be.pdf',
+      },
+      {
+        id: 'red-sea-medical-brochure',
+        indexNumber: '28',
+        title: 'Брошюра Red Sea Medical — Медицинское оборудование',
+        subtitle: 'Двухстраничный каталог техники для операционных, реанимации и неонатологии',
+        client: 'Red Sea Medical Equipment · 10th of Ramadan City',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Официальная двухстраничная брошюра-каталог компании Red Sea для поставки и обслуживания медоборудования: блок клиник-партнёров, 16 мировых брендов и каталог аппаратуры по 10 направлениям.',
+        challenge:
+          'Систематизировать десятки логотипов больниц, мировых производителей (Dräger, Philips, Storz, Medtronic, Olympus) и более 40 позиций сложной техники на одном аккуратном развороте.',
+        solution:
+          'Единая сине-голубая медицинская волна объединяет обложку с операционной и структурированный 10-секционный каталог (Orthopedic, Open Heart, NICU, Ventilators, Ultrasound, Diathermy).',
+        outcome:
+          'Представительный коммерческий буклет для участия в госпитальных тендерах и медицинских выставках.',
+        role: 'Дизайнер медицинских каталогов и полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+        deliverables: [
+          'Обложка с фото операционной и эмблемой бренда',
+          'Сетка логотипов больниц и 16 мировых марок',
+          'Каталог оборудования из 10 модульных секций',
+          'Готовый к печати PDF A4 Landscape',
+        ],
+        typographySpec: 'Медицинская типографика AR / EN Sans',
+        gridSpec: '29.7 × 21 см (10-секционный каталог)',
+        palette: [
+          { name: 'Глубокий медицинский синий', hex: '#0F3D6E' },
+          { name: 'Светлый циан', hex: '#28A8DF' },
+          { name: 'Стерильный белый', hex: '#FFFFFF' },
+          { name: 'Технический сланец', hex: '#334155' },
+        ],
+        imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+        imageAlt:
+          'Обе страницы брошюры Red Sea Medical со списком больниц, мировых брендов и 10 категориями медицинского оборудования',
+        mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+        mockupAlt:
+          '3D-мокап брошюры Red Sea Medical на светлой каменной столешнице со стоящей обложкой и раскрытым каталогом техники',
+        liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
+      },
+      {
+        id: 'ucan-academy-brochure',
+        indexNumber: '29',
+        title: 'Брошюра UCAN Academy и UCMAS — Каталог курсов',
+        subtitle: 'Двухстраничная учебная брошюра с цветными лентами и QR-навигацией по программам',
+        client: 'U CAN Academy / UCMAS Egypt · 10th of Ramadan City',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двухстраничная печатная брошюра A4 для академии UCAN: 11 образовательных программ для детей 4–16 лет — от ментальной арифметики UCMAS и английского CEFR до робототехники Arduino, LEGO, программирования и ИИ — с отдельной QR-матрицей на обороте.',
+        challenge:
+          'Структурировать плотную сетку из 11 разновозрастных направлений так, чтобы родители за секунды находили нужный курс и могли сразу отсканировать его QR-ссылку.',
+        solution:
+          'Первая полоса организована наклонными лентами по цветовым блокам (маджента — языки и UCMAS, синий — программирование и STEAM, коралловый — наука, логопедия и летний лагерь), а оборот объединяет 7 QR-карточек и горячую линию 16145.',
+        outcome:
+          'Выразительный раздаточный буклет для школьных ярмарок и приёмной кампании филиала.',
+        role: 'Дизайнер образовательной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Print Spread Layout',
+        deliverables: [
+          'Двухполосная брошюра A4 Portrait под офсет',
+          'Цветовое кодирование и иконографика 11 курсов',
+          'Оборотная полоса с 7 QR-карточками и контактами',
+          'Готовый к печати PDF CMYK высокого разрешения',
+        ],
+        typographySpec: 'Дружелюбный округлый AR + чёткий учебный EN Sans',
+        gridSpec: '21 × 29.7 см (2 полосы · 11 программ + QR)',
+        palette: [
+          { name: 'Маджента UCAN', hex: '#C83E6B' },
+          { name: 'Синий робототехники', hex: '#4B729E' },
+          { name: 'Коралловый STEAM', hex: '#E76F51' },
+          { name: 'Бумажный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+        imageAlt:
+          'Обе полосы брошюры UCAN Academy и UCMAS с описанием 11 учебных курсов, сеткой QR-кодов и номером 16145',
+        mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+        mockupAlt:
+          '3D-мокап брошюры UCAN Academy в перспективе на тёплом дубовом столе с одновременным видом лицевой и оборотной полос',
+        liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
+      },
+      {
+        id: 'electric-fast-brochure',
+        indexNumber: '30',
+        title: 'Брошюра Electric Fast — Электромонтаж и слаботочные системы',
+        subtitle: 'Двухстраничный корпоративный профиль для промышленных и госпроектов',
+        client: 'Electric Fast Engineering · 10th of Ramadan & Giza',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Корпоративная двухстраничная брошюра A4 компании Electric Fast (поставка и монтаж электросетей низкого напряжения и слаботочных систем) с перечнем услуг, отраслей, портфелем объектов (Petrojet, Sumitomo, Sun Chemical, Военный комплекс) и реквизитами.',
+        challenge:
+          'Представить серьёзный инженерный бэкграунд, две ветки услуг, партнёров и стандарты безопасности в лаконичном развороте для директоров предприятий и госзаказчиков.',
+        solution:
+          'Фотообложка с инженером у распределительного щита и полосой из 5 принципов качества задаёт промышленный тон; внутри — сравнительные колонки услуг и центральная ось проектов госсектора и заводов.',
+        outcome:
+          'Официальный тендерный и презентационный буклет с коммерческой и налоговой регистрацией компании.',
+        role: 'Дизайнер корпоративной и инженерной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Corporate Print Grid',
+        deliverables: [
+          'Фотообложка у электрощита и панель 5 стандартов',
+          'Разделённая сетка электромонтажа и слаботочки',
+          'Блок ключевых объектов (Petrojet, Sumitomo) и партнёров',
+          'Печатный PDF A4 Portrait со всеми реквизитами',
+        ],
+        typographySpec: 'Тяжёлые индустриальные заголовки + чистый технический набор',
+        gridSpec: '21 × 29.7 см (2 полосы · Гос- и промсектор)',
+        palette: [
+          { name: 'Индустриальный тёмно-синий', hex: '#13263E' },
+          { name: 'Сигнальный оранжевый', hex: '#E86320' },
+          { name: 'Электрический голубой', hex: '#0EA5E9' },
+          { name: 'Технический белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+        imageAlt:
+          'Две полосы брошюры инженерной компании Electric Fast с перечнем электроработ, слаботочных систем и портфелем заводов',
+        mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+        mockupAlt:
+          '3D-мокап брошюры Electric Fast в ракурсе на тёмной бетонной поверхности с видом обложки и списка проектов',
+        liveUrl: 'assets/aistudio/______________9661c80d.pdf',
+      },
+      {
+        id: 'requir-med-brochure',
+        indexNumber: '31',
+        title: 'Брошюра Requir Med — Лифлет медицинской дисконтной карты',
+        subtitle: 'Трёхстворчатый лифлет (6 панелей) со скидками до 50% в клиниках и аптеках',
+        client: 'Requir Med Healthcare Card · Al-Hegaz Mall',
+        year: '2026',
+        category: 'editorial-print',
+        categoryLabel: catLabel('editorial-print'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двухсторонний трёхстворчатый лифлет A4 Landscape для семейной медицинской карты Requir Med: таблица 7 партнёрских госпиталей, макет карты участника (SN: RM-0000), QR-связь и 3-колоночный справочник из 29 клиник, лабораторий и аптек.',
+        challenge:
+          'Разместить 36 медицинских учреждений с адресами и двойными процентами скидок вместе с обложкой и макетом карты на складном буклете без визуального шума.',
+        solution:
+          'Внешняя сторона объединяет обложку, макет карты, QR-панель и таблицу госпиталей; внутренний разворот чётко разделён на 3 колонки («Клиники», «Лаборатории», «Аптеки») с цветными разделителями.',
+        outcome:
+          'Удобный карманный справочник для держателей карт и промо-раздачи в 10th of Ramadan City.',
+        role: 'Дизайнер медицинских справочников и трифолдов',
+        tools: 'Adobe Illustrator · Photoshop · Tri-fold Prepress',
+        deliverables: [
+          'Трёхстворчатый макет на 6 панелей A4 Landscape',
+          'Макет семейной карты и QR-блок связи',
+          'Верстка 36 контрагентов в таблично-колоночной сетке',
+          'Готовый к фальцовке и печати PDF',
+        ],
+        typographySpec: 'Компактная справочная типографика высокой читаемости',
+        gridSpec: '29.7 × 21 см (Трифолд · 6 панелей · 36 центров)',
+        palette: [
+          { name: 'Медицинский нэви', hex: '#162C4E' },
+          { name: 'Небесно-голубой', hex: '#DCEEFF' },
+          { name: 'Кардио-кармин', hex: '#E11D48' },
+          { name: 'Клинический белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+        imageAlt:
+          'Разворот трёхстворчатой брошюры Requir Med со списком 7 больниц, макетом карты и каталогом клиник, лабораторий и аптек',
+        mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+        mockupAlt:
+          '3D-мокап трёхстворчатого лифлета Requir Med, демонстрирующий сложенную обложку и раскрытый 3-колоночный разворот',
+        liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
+      },
+      {
+        id: 'algawda-transport-business-card',
+        indexNumber: '32',
+        title: 'Визитка ALGAWDA Transport — Двусторонняя и 3D-мокап',
+        subtitle: 'Представительская визитная карточка логистической компании (с 1984 г.) с QR-кодом',
+        client: 'ALGAWDA Transportation Services · Д-р Ахмед Эль-Атаа',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя корпоративная визитка для генерального директора транспортно-логистической компании ALGAWDA (основана в 1984 году), объединяющая фирменную эмблему орла и литеры G, красный брендированный QR-код и реквизиты штаб-квартиры в 10th of Ramadan City.',
+        challenge:
+          'Подчеркнуть статус компании с 40-летней историей, чётко разделив персональные контакты руководителя (Dr. Ahmed Abdel Hamed Elataa, CEO) и общие каналы связи с QR-навигацией.',
+        solution:
+          'На лицевой стороне размещён крупный силуэт красного орла и лаконичная контактная строка генерального директора, а оборотная выстроена в строгой модульной сетке с адресом, двумя телефонами, соцсетями и кастомным QR-кодом.',
+        outcome:
+          'Готовый к офсетной печати макет CMYK 400 г/м², представленный в 3D-мокапе на тёмном сланце со шлифованным металлом.',
+        role: 'Графический и полиграфический дизайнер',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+        deliverables: [
+          'Двусторонняя визитка 90 × 55 мм',
+          'Векторная эмблема орла и стилизованный QR-код',
+          'Двухстраничный PDF-макет для офсетной печати',
+          '3D-мокап на поверхности сланца и стали',
+        ],
+        typographySpec: 'Арабский геометрический шрифт + Строгий гротеск',
+        gridSpec: '90 × 55 мм · Двусторонняя CMYK · С 1984 г.',
+        palette: [
+          { name: 'Красный ALGAWDA', hex: '#C41E28' },
+          { name: 'Тёмный индиго', hex: '#1D2537' },
+          { name: 'Логистический серый', hex: '#4B5563' },
+          { name: 'Белый картон', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/algawda_card_flat.png',
+        imageAlt:
+          'Плоская развёртка лицевой и оборотной сторон визитки ALGAWDA Transportation Services с контактами CEO и QR-кодом',
+        mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+        mockupAlt:
+          'Реалистичный 3D-мокап двусторонней визитки ALGAWDA на тёмном сланце и шлифованном металле',
+        liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
+      },
+      {
+        id: 'wall-street-egypt-business-card',
+        indexNumber: '33',
+        title: 'Визитка Wall Street Egypt — Ашраф Гамаль Эль-Хаддад',
+        subtitle: 'Корпоративная визитка морского экспедитора с эмблемой якоря WSE 2021',
+        client: 'Wall Street Egypt Freight Forwarder Co. · Александрия',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя деловая визитка генерального директора транспортно-экспедиторской компании Wall Street Egypt в Александрии с классической морской эмблемой якоря и живым кистевым кольцом в сине-охристой палитре.',
+        challenge:
+          'Совместить солидную морскую символику портового экспедитора с компактной и легко читаемой типографикой для пяти каналов связи и адреса.',
+        solution:
+          'Асимметричная дуга с эффектом мазка разделяет имя и должность слева от аккуратного столбца контактных иконок справа, а на обороте по центру сияет герб WSE 2021 с якорем и канатом.',
+        outcome:
+          'Представительская полиграфия для портовых переговоров, оформленная в 3D-мокапе на тёплом дубовом столе у светлого камня.',
+        role: 'Графический и бренд-дизайнер',
+        tools: 'Adobe Illustrator · Photoshop · CMYK Print PDF',
+        deliverables: [
+          'Двусторонняя визитка 90 × 55 мм',
+          'Морская эмблема якоря WSE 2021',
+          'Векторные иконки связи и препресс PDF',
+          '3D-мокап на дубовом столе',
+        ],
+        typographySpec: 'Антиквенная типографика + Элегантный курсив',
+        gridSpec: '90 × 55 мм · Двусторонняя CMYK · WSE 2021',
+        palette: [
+          { name: 'Морской синий', hex: '#1F4E78' },
+          { name: 'Охра янтарная', hex: '#E59C47' },
+          { name: 'Тёмный флот', hex: '#1C2434' },
+          { name: 'Чистый белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+        imageAlt:
+          'Плоская развёртка двух сторон визитки Wall Street Egypt для Ашрафа Гамаля Эль-Хаддада с морским якорем WSE',
+        mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+        mockupAlt:
+          'Реалистичный 3D-мокап визитки Wall Street Egypt с обеих сторон на тёплой дубовой поверхности',
+        liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
+      },
+      {
+        id: 'bahayatex-carpet-business-card',
+        indexNumber: '34',
+        title: 'Визитка BAHAYATEX — Производство ковров и ковролина',
+        subtitle: 'Двуязычная визитка для филиалов в Сирии (Алеппо) и Египте (10th of Ramadan)',
+        client: 'BAHAYATEX Carpet & Area Rug Industry',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя промышленная визитка ковровой фабрики BAHAYATEX: арабская сторона разделена на два равных блока для филиалов в Алеппо и городе 10th of Ramadan с государственными флагами, а английская украшена фотографией узорных ковровых рулонов.',
+        challenge:
+          'Уместить два международных адреса, четыре номера телефонов, сайт и почту на одной стороне без потери воздушности и читаемости.',
+        solution:
+          'Симметричная двухколоночная сетка с вертикальным разделителем и динамичной оранжево-синей волной снизу дополнена насыщенной кобальтовой обложкой с текстурой тканых ковров.',
+        outcome:
+          'Универсальная визитка для международных текстильных выставок, поданная в 3D-мокапе на столе из травертина рядом с синей шерстяной тканью.',
+        role: 'Дизайнер корпоративной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двуязычная визитка 90 × 55 мм (Сирия и Египет)',
+          'Вёрстка контактов и флагов двух филиалов',
+          'Композиция с ковровыми рулонами на обороте',
+          '3D-мокап на травертине с текстильным образцом',
+        ],
+        typographySpec: 'Крупный арабский гротеск + Латинский без засечек',
+        gridSpec: '90 × 55 мм · Филиалы Сирия и Египет · CMYK',
+        palette: [
+          { name: 'Королевский синий', hex: '#183482' },
+          { name: 'Яркий оранжевый', hex: '#F38B15' },
+          { name: 'Акцент флага', hex: '#D9222A' },
+          { name: 'Белый матовый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки BAHAYATEX с адресами фабрик в Сирии и Египте и рулонами ковров',
+        mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки BAHAYATEX на травертиновом столе шоурума рядом со сложенной синей тканью',
+        liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
+      },
+      {
+        id: 'elsewedy-cables-business-card',
+        indexNumber: '35',
+        title: 'Визитка ELSEWEDY CABLES — Эссам Салех Мансур',
+        subtitle: 'Корпоративная карта руководителя отдела локальных закупок (10th of Ramadan)',
+        client: 'Elsewedy Cables · Elsewedy Electric',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя деловая визитка для отдела локальных закупок Elsewedy Cables в промышленной зоне A3 (10th of Ramadan City): чистая инженерная вёрстка с контактным блоком, фирменной серо-красной разделительной полосой и лаконичным оборотом с QR-кодом.',
+        challenge:
+          'Обеспечить максимальную читаемость плотного блока контактов (мобильный, городской, факс, e-mail и адрес завода) на чистом белом поле, сохранив связь с оборотом.',
+        solution:
+          'Асимметричная модульная композиция с логотипом ELSEWEDY CABLES слева и контактной таблицей справа, объединяемая сквозной серо-алой линией на обеих сторонах.',
+        outcome:
+          'Строгая индустриальная визитка для переговоров с поставщиками, представленная в 3D-мокапе на тёмном базальтовом камне с медной вставкой.',
+        role: 'Дизайнер корпоративной айдентики и полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка 90 × 55 мм',
+          'Модульная вёрстка контактов и логотипа',
+          'QR-код официального сайта на обороте',
+          '3D-мокап на тёмном базальте с медным акцентом',
+        ],
+        typographySpec: 'Чёткий инженерный гротеск (Swiss Sans)',
+        gridSpec: '90 × 55 мм · CMYK Offset · 350 г/м²',
+        palette: [
+          { name: 'Алый Elsewedy', hex: '#C82333' },
+          { name: 'Промышленный графит', hex: '#231F20' },
+          { name: 'Серебристая сталь', hex: '#A6A8AB' },
+          { name: 'Мелованный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки Elsewedy Cables с контактами Эссама Салеха Мансура и QR-кодом сайта',
+        mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки Elsewedy Cables на тёмной базальтовой поверхности с медным акцентом',
+        liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
+      },
+      {
+        id: 'kandil-egypt-business-card',
+        indexNumber: '36',
+        title: 'Визитка KANDIL EGYPT — Industrial & Engineering Works',
+        subtitle: 'Контрастный дизайн: функциональный светлый фасад и сплошной алый оборот',
+        client: 'Kandil Egypt — Industrial & Engineering Works',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя корпоративная визитка отдела продаж Kandil Egypt (3-я промышленная зона, 10th of Ramadan City): структурированная белая лицевая сторона с QR-кодом и адресом завода, дополненная эффектным полностью запечатанным карминным оборотом.',
+        challenge:
+          'Соединить деловую практичность контактной стороны с ярким промышленным имиджем инженерного предприятия.',
+        solution:
+          'Жёсткая сетка на лицевой стороне с красной акцентной линейкой под заголовком и контрастный оборот со сплошной красной заливкой #ED1C24 и белой ромбовидной эмблемой.',
+        outcome:
+          'Выразительная инженерная визитка с высоким контрастом, поданная в 3D-мокапе на плите из архитектурного бетона.',
+        role: 'Дизайнер промышленной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка отдела продаж 90 × 55 мм',
+          'Контрастная система «белый фасад / алый оборот»',
+          'Вёрстка QR-кода и координат промзоны A4',
+          '3D-мокап на архитектурном бетоне',
+        ],
+        typographySpec: 'Инженерный Display + чистый гротеск',
+        gridSpec: '90 × 55 мм · Сплошная плашка · CMYK',
+        palette: [
+          { name: 'Алый Kandil', hex: '#ED1C24' },
+          { name: 'Инженерный чёрный', hex: '#231F20' },
+          { name: 'Стальной серый', hex: '#6B7280' },
+          { name: 'Чистый белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/kandil_card_flat.png',
+        imageAlt:
+          'Развёртка визитки Kandil Egypt: лицевая сторона с данными Ислама Мохамеда и сплошной алый оборот с логотипом',
+        mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки Kandil Egypt с белой лицевой и алой оборотной сторонами на архитектурном бетоне',
+        liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
+      },
+      {
+        id: 'mac-carpet-business-card',
+        indexNumber: '37',
+        title: 'Визитка MAC Carpet — Шоурум Al-Madina (Oriental Weavers)',
+        subtitle: 'Визитка шоурума с трёхцветной волной бренда и Facebook QR-кодом',
+        client: 'MAC Carpet (Oriental Weavers Group) — Al-Madina Showroom',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя визитка шоурума MAC Carpet (входящего в группу Oriental Weavers) в городе 10th of Ramadan: динамичная сине-красно-жёлтая волна, перекликающаяся с фирменной эмблемой MAC, и крупный QR-код со значком Facebook на обороте.',
+        challenge:
+          'Выделить локацию шоурума и телефоны клиентского сервиса для розничных и оптовых покупателей в живой фирменной палитре группы.',
+        solution:
+          'Плавная боковая волна на лицевой стороне обрамляет крупный арабский заголовок «معرض المدينة» и пиктограммы связи, а на обороте волна поддерживает центрированный QR-код.',
+        outcome:
+          'Дружелюбная и заметная визитка шоурума, представленная в 3D-мокапе на светлом дубовом столе выставочного зала.',
+        role: 'Дизайнер коммерческой полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка шоурума 90 × 55 мм',
+          'Пластичная трёхцветная волна бренда MAC',
+          'Интеграция Facebook QR-кода на обороте',
+          '3D-мокап на светлом дубовом столе шоурума',
+        ],
+        typographySpec: 'Крупный арабский акцидентный + двуязычный знак MAC',
+        gridSpec: '90 × 55 мм · Четырёхцветная палитра · CMYK',
+        palette: [
+          { name: 'Королевский синий MAC', hex: '#004B87' },
+          { name: 'Сигнальный красный', hex: '#E31E24' },
+          { name: 'Золотой акцент', hex: '#F8D210' },
+          { name: 'Изумрудный штрих', hex: '#007A3D' },
+        ],
+        imageUrl: 'assets/aistudio/mac_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки MAC Carpet с адресом шоурума в 10th of Ramadan и QR-кодом Facebook',
+        mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки шоурума MAC Carpet на светлой дубовой столешнице шоурума',
+        liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
+      },
+      {
+        id: 'pure-cosmetics-business-card',
+        indexNumber: '38',
+        title: 'Визитка PURE Masr — Натуральная косметика',
+        subtitle: 'Геометрический оригами-дизайн для менеджера по закупкам (Мохамед Эль-Шафаей)',
+        client: 'Pure Masr for Cosmetics (PURE Nature’s Purity)',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя визитка косметического бренда PURE — Nature’s Purity (Pure Masr for Cosmetics): объёмные изумрудно-зелёные геометрические складки рассекают композицию на светлую зону с логотипом и тёмный графитовый блок контактов менеджера по закупкам.',
+        challenge:
+          'Передать природную чистоту косметического бренда, сохранив деловую строгость карточки менеджера по закупкам.',
+        solution:
+          'Многослойный диагональный сгиб с мягкими тенями создаёт эффект бумажного рельефа, а лицевая и оборотная стороны зеркально сбалансированы по светлому и тёмному полям.',
+        outcome:
+          'Контрастная имиджевая визитка для переговоров с поставщиками сырья и упаковки, представленная в 3D-мокапе на белом матовом мраморе Каррара.',
+        role: 'Дизайнер айдентики и полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка 90 × 55 мм',
+          'Изумрудная геометрическая пластика с объёмным светом',
+          'Вёрстка контактов закупок на тёмном графитовом фоне',
+          '3D-мокап на белом мраморе с оливковой каменной планкой',
+        ],
+        typographySpec: 'Двухконтрастный гротеск + фирменный знак PURE',
+        gridSpec: '90 × 55 мм · Диагональное деление · CMYK',
+        palette: [
+          { name: 'Изумрудный PURE', hex: '#2D9B45' },
+          { name: 'Светлый шалфей', hex: '#49A942' },
+          { name: 'Матовый уголь', hex: '#1C1E1F' },
+          { name: 'Белый мрамор', hex: '#F5F6F7' },
+        ],
+        imageUrl: 'assets/aistudio/pure_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки PURE Masr Cosmetics с контактами Мохамеда Эль-Шафаея и зелёными гранями',
+        mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки PURE Masr Cosmetics на матовом белом мраморе Каррара в мягком студийном свете',
+        liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
+      },
+      {
+        id: 'sn-hire-hr-business-card',
+        indexNumber: '39',
+        title: 'Визитка SN HIRE — Рекрутинг и HR-решения',
+        subtitle: 'Монохромный минимализм для сооснователя компании (Невен Яссер Саад)',
+        client: 'SN HIRE — Recruitment & HR Solutions',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Элегантная монохромная визитка каирского агентства SN HIRE (Recruitment & HR Solutions): архитектурная двойная монограмма S/N, тонкий вертикальный разделитель, деловые контакты сооснователя с LinkedIn и каллиграфическим слоганом «People. Talent. Growth.» plus QR-код на обороте.',
+        challenge:
+          'Сформировать премиальный консалтинговый образ исключительно средствами чёрно-белой типографики без единого цветового акцента.',
+        solution:
+          'Строгая двухмодульная сетка с воздушными полями на лицевой стороне и центральная монументальная композиция логотипа с Facebook QR-кодом на обороте.',
+        outcome:
+          'Лаконичная и статусная деловая карта для встреч с HR-директорами, поданная в 3D-мокапе на тёмном антрацитовом сланце со стальной вставкой.',
+        role: 'Дизайнер корпоративной айдентики',
+        tools: 'Adobe Illustrator · Typography Grid · Prepress PDF',
+        deliverables: [
+          'Монохромная двусторонняя визитка 90 × 55 мм',
+          'Архитектурная вёрстка с контурной монограммой SN',
+          'Интеграция LinkedIn и Facebook QR-кода',
+          '3D-мокап на тёмном сланцевом столе руководителя',
+        ],
+        typographySpec: 'Тонкий геометрический гротеск + рукописный скрипт',
+        gridSpec: '90 × 55 мм · Монохром · Бумага 400 г/м²',
+        palette: [
+          { name: 'Глубокий чёрный', hex: '#1A1A1A' },
+          { name: 'Графитовый тон', hex: '#4B5563' },
+          { name: 'Хромовая линия', hex: '#D1D5DB' },
+          { name: 'Чистый белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/aistudio/snhire_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки SN HIRE для Невен Яссер Саад с монограммой и QR-кодом',
+        mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки SN HIRE на тёмном антрацитовом сланцевом столе консалтингового офиса',
+        liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
+      },
+      {
+        id: 'elshams-plastic-business-card',
+        indexNumber: '40',
+        title: 'Визитка Elshams International — Пластик и импорт',
+        subtitle: 'Промышленная карта с арабской каллиграфией и контактами коммерческого директора',
+        client: 'Elshams International for Plastic and Import',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя промышленная визитка компании Elshams International for Plastic and Import (промзона 10th of Ramadan City, Шаркия): тёплая кремовая бумага, золотисто-янтарная каллиграфическая эмблема «Шамс» и глубокий тёмно-синий цвет шрифта для контактов коммерческого директора с QR-кодом.',
+        challenge:
+          'Сочетать утончённую арабскую каллиграфию товарного знака с плотной деловой информацией, адресом промзоны и крупным QR-кодом.',
+        solution:
+          'Крупный заголовочный блок сверху и акцентированная золотой линейкой должность по центру упорядочивают нижний блок пиктограмм и QR-кода, а оборот полностью отдан знаку SHAMS.',
+        outcome:
+          'Запоминающаяся промышленная визитка с тёплой золотисто-синей палитрой, поданная в 3D-мокапе на тёмно-синем камне с латунной инкрустацией.',
+        role: 'Дизайнер промышленной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка 90 × 55 мм для промсектора',
+          'Сочетание каллиграфического знака с деловой сеткой',
+          'Вёрстка контактов промцентра и QR-кода сайта',
+          '3D-мокап на тёмно-синем камне с латунным акцентом',
+        ],
+        typographySpec: 'Арабская каллиграфия + жирный гротеск',
+        gridSpec: '90 × 55 мм · Кремовый фон · CMYK',
+        palette: [
+          { name: 'Янтарный золото', hex: '#FDB913' },
+          { name: 'Индиго корпоративный', hex: '#181B43' },
+          { name: 'Тёплый кремовый', hex: '#F7F3EA' },
+          { name: 'Тёмная охра', hex: '#C98A00' },
+        ],
+        imageUrl: 'assets/aistudio/elshams_card_flat.png',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки Elshams International для инж. Мостафы Мохамеда и каллиграфическим оборотом',
+        mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+        mockupAlt:
+          '3D-мокап визитки Elshams International for Plastic and Import на тёмно-синем камне с латунной планкой',
+        liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
+      },
+      {
         id: 'wahib-sundus-ui-web-design',
-        indexNumber: '22',
+        indexNumber: '41',
         title: 'UI/UX и цифровые системы бренда',
         subtitle: 'Профиль Wahib 2026 и система отчётности Sundus',
         client: 'Wahib Center · Sundus Carpet Factory',
@@ -1907,7 +3639,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       },
       {
         id: 'youssef-vector-grid-specimen',
-        indexNumber: '23',
+        indexNumber: '42',
         title: 'Студия Юссефа — Векторная сетка',
         subtitle: 'Интерактивный чертёж в эстетике космоса и инженерии',
         client: 'Авторская система · Юссеф Эль-Сайед',
@@ -1984,6 +3716,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/4_9c67152b.png',
       imageAlt:
         'Social media poster designed for Wahib Computer Center promoting Juniors AI and Programming courses',
+      mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+      mockupAlt:
+        'Instagram feed post mockup for @wahib.center showcasing the Juniors AI & Programming poster on a matte slate surface',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2024,6 +3759,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/9_b249ceaf.png',
       imageAlt:
         'Social media promotional poster for Wahib Computer Center featuring offset business card print mockups',
+      mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Wahib Computer Center showcasing the offset business card promo on a calm limestone surface',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2064,6 +3802,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/2_ef998940.png',
       imageAlt:
         'Social media campaign poster for Wahib Computer Center with explosive CMYK ink splashes and flying print collateral',
+      mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+      mockupAlt:
+        'Instagram feed post mockup for @wahib.center presenting the CMYK brand vision poster in a realistic social card',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2104,6 +3845,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/3_e9949e8c.png',
       imageAlt:
         'Wahib Computer Center social poster showcasing matte-black copper-foil business cards, lined envelopes, and printed folders',
+      mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+      mockupAlt:
+        'Instagram feed post mockup for @wahib.center displaying the copper-foil luxury stationery poster on a dark studio backdrop',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2144,6 +3888,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/5_7e5c4878.png',
       imageAlt:
         'Wahib Computer Center social media poster displaying royal blue corporate stationery, hardcover folder, and envelopes',
+      mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Wahib Computer Center presenting the royal blue corporate stationery suite',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2184,6 +3931,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/1_d585e56e.jpg',
       imageAlt:
         'Expressive photo-manipulation social media ad for Wahib Computer Center highlighting fast turnaround service',
+      mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Wahib Computer Center showcasing the express turnaround print campaign',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2224,6 +3974,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/8_be2bff9e.png',
       imageAlt:
         'Social media poster for Wahib Computer Center promoting web design and AI development courses with a glowing UI laptop',
+      mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+      mockupAlt:
+        'Instagram feed post mockup for @wahib.center showcasing the web & AI development course campaign',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2264,6 +4017,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/6_6c985d69.png',
       imageAlt:
         'Wahib Computer Center 4-card course grid poster featuring ICDL, English fluency, kids coding, and Adobe Premiere editing',
+      mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Wahib Computer Center featuring the 4-track integrated courses grid',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2304,6 +4060,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/7_a6e9c624.png',
       imageAlt:
         'Diagonal split-screen social campaign ad for Wahib Computer Center encouraging 18+ learners to start programming',
+      mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+      mockupAlt:
+        'Instagram feed post mockup for @wahib.center showcasing the 18+ adult coding transformation creative',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
@@ -2344,6 +4103,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
       imageAlt:
         'Social media poster for Al-Mostaqbal Educational Center featuring Sharia studies instructor Sabah Soliman',
+      mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center presenting Sharia studies instructor Sabah Soliman',
     },
     {
       id: 'mostaqbal-tarek-dawoud-english',
@@ -2383,6 +4145,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/___________db816175.png',
       imageAlt:
         'Social media poster for Al-Mostaqbal Educational Center featuring English teacher Tarek Dawoud and free prep classes',
+      mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center featuring English instructor Tarek Dawoud',
     },
     {
       id: 'mostaqbal-faculty-quartet-senior',
@@ -2422,6 +4187,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/7_8883257f.png',
       imageAlt:
         'Group social poster for Al-Mostaqbal Educational Center presenting four instructors in Physics, Arabic, Sharia, and Philosophy',
+      mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center displaying the first senior faculty quartet poster',
     },
     {
       id: 'mostaqbal-faculty-quartet-team',
@@ -2461,6 +4229,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/6_261eb10b.png',
       imageAlt:
         'Second group faculty social media poster for Al-Mostaqbal Educational Center covering Arabic, Physics, Psychology, and Biology',
+      mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+      mockupAlt:
+        'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center displaying the second faculty quartet poster',
     },
     {
       id: 'corporate-brand-print-system',
@@ -2538,6 +4309,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
       imageAlt:
         'ONE GYM wide outdoor banner in crimson red and charcoal featuring athletes, stencil lettering, and coach phone number',
+      mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+      mockupAlt:
+        'Realistic outdoor storefront mockup of the ONE GYM banner mounted above a dark glass fitness studio entrance',
       liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
     },
     {
@@ -2578,6 +4352,9 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
       imageAlt:
         'Soul Flow Wellness Day 300x200 cm banner with sage watercolor washes, daisy florals, yoga emblem, and QR code',
+      mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+      mockupAlt:
+        'Realistic outdoor wellness event stage mockup showing the Soul Flow backdrop rigged on aluminum trussing with olive planters',
       liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
     },
     {
@@ -2618,11 +4395,143 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
       imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
       imageAlt:
         'Modern Islamic Style 140x100 cm architectural presentation board showing Section A-A, B-B, plans, and color palette',
+      mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+      mockupAlt:
+        'Realistic architectural gallery easel mockup displaying the Modern Islamic Style board under museum track lighting',
       liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
     },
     {
-      id: 'orbital-exhibition-posters',
+      id: 'almohandes-engineering-banner',
       indexNumber: '18',
+      title: 'Al-Mohandes — Engineering & Contracting Facade Banner',
+      subtitle: '300 × 100 cm Wide-Format Outdoor Signage (Eng. Medhat & Ramy Atef)',
+      client: 'Al-Mohandes Engineering Consultancy & Contracting',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Wide-format 300 × 100 cm architectural outdoor banner for Al-Mohandes Engineering Consultancy & General Contracting covering interior finishing, residential/factory permits, building reconciliations, and structural reinforcement.',
+      challenge:
+        'Organize an extensive engineering service list, executive leadership credits, and three contact numbers onto an ultra-wide 3:1 facade without crowding.',
+      solution:
+        'Built a sweeping deep-plum and burgundy wave system separating high-contrast white copy space from modern glass high-rise photography.',
+      outcome:
+        'Delivered 1:1 outdoor press-ready PDF artwork engineered for instant roadside legibility.',
+      role: 'Outdoor Signage & Prepress Designer',
+      tools: 'Adobe Illustrator · Photoshop · Outdoor Print PDF',
+      deliverables: [
+        '300 × 100 cm Outdoor Facade Banner',
+        'Engineering Brand Typography & Hierarchy',
+        'CMYK Wide-Format Color Calibration',
+        '1:1 Print-Ready PDF File',
+      ],
+      typographySpec: 'Bold Architectural Arabic Sans',
+      gridSpec: '300 × 100 cm · 3:1 Outdoor Vinyl Banner',
+      palette: [
+        { name: 'Deep Plum', hex: '#4B0E36' },
+        { name: 'Royal Burgundy', hex: '#741958' },
+        { name: 'Curtain-Wall Blue', hex: '#5893B0' },
+        { name: 'Architectural White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+      imageAlt:
+        'Al-Mohandes Engineering Consultancy & Contracting 300x100 cm wide-format outdoor banner with plum waves and glass tower',
+      mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+      mockupAlt:
+        'Realistic commercial street fascia mockup showing the Al-Mohandes Engineering banner mounted over a limestone office storefront',
+      liveUrl: 'assets/aistudio/______________0e113b37.pdf',
+    },
+    {
+      id: 'tama-language-day-banner',
+      indexNumber: '19',
+      title: 'International Tama Language Day — Cultural Banner',
+      subtitle: '100 × 150 cm Portrait Event Banner · 10th of Ramadan City',
+      client: 'Tama Cultural Heritage Celebration · Egypt',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'tall',
+      containArtwork: true,
+      summary:
+        'Portrait 100 × 150 cm cultural festival banner celebrating the Annual International Tama Language Day in 10th of Ramadan City (October 28, 2026) under the theme “Our Language Is Our Identity… Heritage Unites Us.”',
+      challenge:
+        'Unite the Tama heritage flag and emblem with Egyptian cultural landmarks and literary symbolism in a vibrant outdoor vertical banner.',
+      solution:
+        'Anchored the yellow-white-green Tama flag up top over green brushstroke ribbons, golden highlights, Cairo skyline architecture, palm trees, books, and an inkwell quill.',
+      outcome:
+        'Produced bright, celebratory 2:3 print artwork ready for outdoor stands, halls, and community stage backdrops.',
+      role: 'Cultural Event & Poster Designer',
+      tools: 'Adobe Photoshop · Illustrator · CMYK Prepress',
+      deliverables: [
+        '100 × 150 cm Portrait Event Banner',
+        'Flag & Heritage Visual Composition',
+        'Date Badge & Slogan Lockup',
+        '1:1 High-Res Print PDF',
+      ],
+      typographySpec: 'High-Contrast Brush & Bold Arabic Display',
+      gridSpec: '100 × 150 cm · 2:3 Portrait Event Banner',
+      palette: [
+        { name: 'Tama Emerald', hex: '#0E5A27' },
+        { name: 'Heritage Gold', hex: '#FACC15' },
+        { name: 'Display Ink', hex: '#111827' },
+        { name: 'Warm Cream', hex: '#FFFDF5' },
+      ],
+      imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+      imageAlt:
+        'International Tama Language Day portrait banner for October 28, 2026 featuring Tama flag, books, quill, and city skyline',
+      mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+      mockupAlt:
+        'Realistic outdoor cultural plaza standee mockup showcasing the vertical Tama Language Day event banner',
+      liveUrl: 'assets/aistudio/_______42141a9c.pdf',
+    },
+    {
+      id: 'morgana-seafood-banner',
+      indexNumber: '20',
+      title: 'Morgana Bahariya — 2.5 × 3.5 m Seafood Facade Banner',
+      subtitle: 'Custom Fish Calligraphy Logomark & Giant Restaurant Storefront',
+      client: 'Morgana Bahariya Seafood Grill · Abu Moataz Management',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'tall',
+      containArtwork: true,
+      summary:
+        'Massive 2.5 × 3.5 meter restaurant facade banner for “Morgana Bahariya” featuring a custom fish-shaped Arabic calligraphic logo and appetizing circular seafood showcases (grilled, fried, singari, shrimp, and family catering).',
+      challenge:
+        'Command attention across a busy street while cleanly organizing menu categories, private home banquet services, and three ordering phone lines.',
+      solution:
+        'Paired a deep ocean-blue marble texture with gold coral veining, centered the crisp white fish-emblem crest, and balanced circular dish photography around clear pricing copy.',
+      outcome:
+        'Executed at 250 × 350 cm storefront scale with sharp color vibrancy and fast menu/delivery legibility day and night.',
+      role: 'Logotype & Large-Format Storefront Designer',
+      tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+      deliverables: [
+        'Fish-Silhouette Arabic Calligraphy Logo',
+        '250 × 350 cm Giant Storefront Banner',
+        'Food Photography Color Grading & Cutouts',
+        '1:1 Print-Ready Production PDF',
+      ],
+      typographySpec: 'Custom Morgana Logotype + High-Legibility Menu',
+      gridSpec: '250 × 350 cm · 2.5 × 3.5 m Facade Banner',
+      palette: [
+        { name: 'Deep Ocean Blue', hex: '#063B59' },
+        { name: 'Coral Teal', hex: '#0A6A80' },
+        { name: 'Marine Gold', hex: '#D4AF37' },
+        { name: 'Pearl White', hex: '#F8FAFC' },
+      ],
+      imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+      imageAlt:
+        'Morgana Bahariya 2.5x3.5 m seafood restaurant facade banner with custom fish calligraphy logo, ocean marble, and grilled fish plates',
+      mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+      mockupAlt:
+        'Realistic twilight storefront facade mockup showing the giant Morgana Bahariya banner illuminated above the restaurant entrance',
+      liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
+    },
+    {
+      id: 'orbital-exhibition-posters',
+      indexNumber: '21',
       title: 'Kosmos Orbital Exhibition Posters',
       subtitle: 'Archival Concrete-Mounted Print & Brutalist Typography',
       client: 'Visual Arts & Architecture Exhibitions',
@@ -2660,7 +4569,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
     },
     {
       id: 'tactile-textile-print-suite',
-      indexNumber: '19',
+      indexNumber: '22',
       title: 'Geometric Textile Weave & Spec Book',
       subtitle: 'Industrial Loom Pattern Programming & Titanium Sample Swatches',
       client: 'Sundus Carpet Factory & Craft Studios',
@@ -2698,14 +4607,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
     },
     {
       id: 'editorial-catalog-monograph',
-      indexNumber: '20',
+      indexNumber: '23',
       title: 'Space Architecture Monograph',
       subtitle: 'Hardcover Editorial Book Spreads & Prepress Calibration',
       client: 'Publishing & Engineering Institutions',
       year: '2025',
       category: 'editorial-print',
       categoryLabel: catLabel('editorial-print'),
-      bentoSlot: 'standard',
+      bentoSlot: 'wide',
       summary:
         'Hardcover editorial monograph combining aerospace axonometric schematics, monochrome plates, and clean multi-column InDesign typography.',
       challenge:
@@ -2736,14 +4645,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
     },
     {
       id: 'product-packaging-artwork',
-      indexNumber: '21',
+      indexNumber: '24',
       title: 'Frosted Acrylic Packaging & Lightbox',
       subtitle: 'Laser-Etched Hardware Packaging & Illuminated Signage',
       client: 'Tech Hardware & Retail Launches',
       year: '2026',
       category: 'packaging',
       categoryLabel: catLabel('packaging'),
-      bentoSlot: 'standard',
+      bentoSlot: 'wide',
       summary:
         'Rigid matte-black and frosted acrylic packaging engineered with laser-etched schematics, paired with a matching cyan LED acrylic lightbox sign.',
       challenge:
@@ -2773,8 +4682,696 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         'Matte-black and frosted acrylic rigid packaging box beside an illuminated cyan lightbox sign',
     },
     {
+      id: 'baby-vit-pro-pharma-packaging',
+      indexNumber: '25',
+      title: 'Baby vit Pro — Pharma Packaging Die-Line & 3D Mockup',
+      subtitle: 'Bilingual 10 ML Supplement Carton + Closed 3D Folded Studio Showcase',
+      client: 'Al-Nahar Pharma Industries · Manufactured by Organix',
+      year: '2026',
+      category: 'packaging',
+      categoryLabel: catLabel('packaging'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Complete pharmaceutical carton packaging and 3D closed-box mockup for Baby vit Pro (10 ML pediatric Vitamin D3 & probiotic drops), uniting press-ready die-lines with a realistic folded box presentation.',
+      challenge:
+        'Fit dense regulatory copy, Supplement Facts table, bilingual dosage instructions, barcode, and NFSA registration cleanly onto a compact 6.5 × 4 × 10 cm box while preserving warm baby-care appeal.',
+      solution:
+        'Designed a gentle pastel-rose cloud layout across all four faces and top flap at 1:1 die-cut precision, then projected the exact panels into a closed standing 3D studio mockup.',
+      outcome:
+        'Delivered both press-ready die-cut PDF artwork and an accurate closed-carton 3D visual showing Arabic and English faces side by side.',
+      role: 'Pharmaceutical Packaging & 3D Mockup Designer',
+      tools: 'Adobe Illustrator · Photoshop · 3D Carton Projection',
+      deliverables: [
+        'Bilingual Pharma Carton Design (AR / EN)',
+        'Precision Die-Line & Crease Spec (6.5 × 4 × 10 cm)',
+        'Closed 3D Folded Box Studio Mockup',
+        'Supplement Facts, Barcode & CMYK PDF',
+      ],
+      typographySpec: 'High-Legibility Pharma Sans + Warm Display Script',
+      gridSpec: '6.5 × 4.0 × 10.0 cm · 27 × 27 cm Die-Line Sheet',
+      palette: [
+        { name: 'Soft Pastel Rose', hex: '#D981A6' },
+        { name: 'Pharma Berry', hex: '#9E2A58' },
+        { name: 'Regulatory Navy', hex: '#1E293B' },
+        { name: 'Cloud White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+      imageAlt:
+        'Flat 27 × 27 cm press-ready packaging die-line for Baby vit Pro showing cut marks, crease lines, and bilingual panels',
+      mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+      mockupAlt:
+        'Photorealistic 3D closed-carton mockup of Baby vit Pro Arabic and English fronts standing on a marble pharmacy countertop',
+      liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
+    },
+    {
+      id: 'protrac-brochure-dark-edition',
+      indexNumber: '26',
+      title: 'PROTRAC Engineering — Dark Copper Industrial Brochure',
+      subtitle: '2-Page A4 Landscape Print Brochure for Heavy Equipment & Air Compressor Services',
+      client: 'PROTRAC Engineering · Nasr City, Cairo',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Two-page A4 landscape corporate brochure crafted for PROTRAC Engineering, pairing glowing copper sunburst illustration with a stark obsidian grid to communicate industrial authority.',
+      challenge:
+        'Organize five core technical divisions (Heavy Equipment, Air Compressors, Hydraulics, Forklifts, General Supplies), differentiators, and Cairo contact info clearly within a concise fold-out spread.',
+      solution:
+        'Anchored the cover with a custom copper-toned industrial air compressor illustration, balanced against a jet-black interior featuring gear iconography and HYUNDAI & LONKING forklift visuals.',
+      outcome:
+        'Print-ready B2B brochure tailored for industrial trade expos, factory procurement meetings, and technical tenders.',
+      role: 'Print & Editorial Brochure Designer',
+      tools: 'Adobe Illustrator · Photoshop · Print Spread Grid',
+      deliverables: [
+        '2-Page A4 Landscape Brochure Spread',
+        'Press-Ready CMYK Print PDF',
+        'Custom Equipment Illustrations & Service Icons',
+        'Corporate Contact & Brand Lockup Grid',
+      ],
+      typographySpec: 'Heavy Industrial Display + Clean Technical Sans',
+      gridSpec: '29.7 × 21 cm (2-Page Landscape Spread)',
+      palette: [
+        { name: 'Industrial Black', hex: '#09090B' },
+        { name: 'Engineering Copper', hex: '#D97706' },
+        { name: 'Radial Ember', hex: '#9A3412' },
+        { name: 'Signal White', hex: '#F8FAFC' },
+      ],
+      imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+      imageAlt:
+        'Both pages of the PROTRAC Engineering dark copper brochure displaying air compressor cover, services list, and forklift spread',
+      mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+      mockupAlt:
+        '3D perspective tabletop mockup on dark slate showing the standing folded cover and curved open spread of the dark PROTRAC brochure',
+      liveUrl: 'assets/aistudio/broch______6d592288.pdf',
+    },
+    {
+      id: 'protrac-brochure-light-edition',
+      indexNumber: '27',
+      title: 'PROTRAC Engineering — Light Editorial Brochure Edition',
+      subtitle: 'Clean White Alternative Concept with Golden-Hour Construction Site Visuals',
+      client: 'PROTRAC Engineering · Nasr City, Cairo',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Crisp light editorial companion concept for the PROTRAC Engineering 2-page brochure, engineered on bright #FFFFFF paper for effortless readability and ink-efficient commercial runs.',
+      challenge:
+        'Preserve heavy-machinery authority and warm engineering character without relying on full-bleed black ink coverage.',
+      solution:
+        'Blended sunset excavator site photography seamlessly into a clean white service directory edged with amber trim, accented by a high-contrast red Lonking forklift on page two.',
+      outcome:
+        'Equipped the client with two cohesive print directions—luxury dark obsidian and clean corporate light—under one consistent visual system.',
+      role: 'Corporate Brochure & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Editorial Layout',
+      deliverables: [
+        'Clean White 2-Page A4 Brochure Layout',
+        'Photo Compositing & Soft Feathered Masking',
+        'Press-Ready Print PDF',
+        'Aligned Brand Gear Ornamentation',
+      ],
+      typographySpec: 'Heavy Carbon Black Display on Crisp White',
+      gridSpec: '29.7 × 21 cm (2-Page Landscape Spread)',
+      palette: [
+        { name: 'Editorial White', hex: '#FFFFFF' },
+        { name: 'Industrial Amber', hex: '#F59E0B' },
+        { name: 'Machinery Red', hex: '#DC2626' },
+        { name: 'Ink Charcoal', hex: '#111827' },
+      ],
+      imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+      imageAlt:
+        'Both pages of the PROTRAC Engineering white light brochure featuring sunset construction machinery and red forklift',
+      mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+      mockupAlt:
+        '3D perspective tabletop mockup on warm oak displaying both the standing folded cover and open spread of the light PROTRAC brochure',
+      liveUrl: 'assets/aistudio/broch______618859be.pdf',
+    },
+    {
+      id: 'red-sea-medical-brochure',
+      indexNumber: '28',
+      title: 'Red Sea Medical — Equipment Supply & Maintenance Brochure',
+      subtitle: 'Bilingual 2-Page Hospital Partner Showcase & 10-Category OR/ICU Catalog',
+      client: 'Red Sea Medical Equipment · 10th of Ramadan City',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Complete 2-page medical brochure and equipment catalog for Red Sea Medical Supply & Maintenance, presenting premier hospital clients, 16 global OEM brands, and a categorized surgical equipment showcase.',
+      challenge:
+        'Arrange major hospital credentials, 16 international manufacturer logos (Dräger, Philips, Storz, Medtronic, Olympus), and 40+ medical devices into a clutter-free two-page foldout.',
+      solution:
+        'Unified the cover and interior with sweeping navy-and-cyan medical wave geometry, framing hospital trust badges alongside 10 color-coded equipment capsules (Orthopedic, Open Heart, NICU, Ventilators, Ultrasound, Diathermy).',
+      outcome:
+        'Turnkey corporate sales brochure deployed in hospital procurement tenders and medical trade exhibitions.',
+      role: 'Medical Catalog & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+      deliverables: [
+        'OR Cover Spread & Red Sea Emblem Lockup',
+        'Hospital Clients & 16 Global Brand Grid',
+        '10-Section Categorized Equipment Catalog',
+        'Press-Ready A4 Landscape CMYK PDF',
+      ],
+      typographySpec: 'Bilingual Arabic & Clean Medical Sans',
+      gridSpec: '29.7 × 21 cm (10-Category Modular Catalog)',
+      palette: [
+        { name: 'Clinical Navy', hex: '#0F3D6E' },
+        { name: 'Medical Cyan', hex: '#28A8DF' },
+        { name: 'Sterile White', hex: '#FFFFFF' },
+        { name: 'Technical Slate', hex: '#334155' },
+      ],
+      imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+      imageAlt:
+        'Both pages of the Red Sea Medical bilingual brochure showing hospital clients, 16 global brands, and 10 medical device categories',
+      mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+      mockupAlt:
+        '3D angled tabletop mockup on light architectural stone showing the folded Red Sea Medical cover and 10-section interior catalog',
+      liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
+    },
+    {
+      id: 'ucan-academy-brochure',
+      indexNumber: '29',
+      title: 'UCAN Academy & UCMAS — Educational Tracks Brochure',
+      subtitle: '2-Page Color-Coded Program Catalog & Interactive QR Enrollment Matrix',
+      client: 'U CAN Academy / UCMAS Egypt · 10th of Ramadan City',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Two-page A4 portrait educational brochure for UCAN Academy showcasing 11 youth learning tracks—spanning UCMAS abacus arithmetic, CEFR English, French (TV5 Monde), STEAM, LEGO/Arduino robotics, programming, AI, sciences, drawing, and summer camp—paired with a structured QR code hub on the reverse.',
+      challenge:
+        'Organize high-density bilingual curriculum details for ages 4–16 without overwhelming parents, while providing instant digital lookup for each individual course.',
+      solution:
+        'Segmented the front sheet into angled color-coded track ribbons (magenta for UCMAS & languages, cobalt blue for coding & robotics, coral for sciences, soft skills & camp), reserving the back spread for 7 track-specific QR cards and the 16145 hotline.',
+      outcome:
+        'Engaging print brochure distributed across local schools and branch open days, turning print handouts directly into digital registrations.',
+      role: 'Educational Print & Publication Designer',
+      tools: 'Adobe Illustrator · Photoshop · Print Spread Layout',
+      deliverables: [
+        '2-Page A4 Portrait Curriculum Brochure',
+        'Color-Coded Iconography Across 11 Programs',
+        'Back Cover 7-Tile QR Matrix & Hotline Banner',
+        'Press-Ready CMYK PDF Artwork',
+      ],
+      typographySpec: 'Playful Rounded Arabic + Clear Academic Sans',
+      gridSpec: '21 × 29.7 cm (2-Page Vertical · 11 Tracks + QR Hub)',
+      palette: [
+        { name: 'UCAN Magenta', hex: '#C83E6B' },
+        { name: 'Robotics Blue', hex: '#4B729E' },
+        { name: 'STEAM Coral', hex: '#E76F51' },
+        { name: 'Crisp Paper White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+      imageAlt:
+        'Two-page spread of the UCAN Academy and UCMAS brochure showing 11 curriculum tracks, course QR codes, and hotline 16145',
+      mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+      mockupAlt:
+        '3D perspective tabletop mockup on warm oak desk displaying both stacked sheets and QR hub of the UCAN Academy brochure',
+      liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
+    },
+    {
+      id: 'electric-fast-brochure',
+      indexNumber: '30',
+      title: 'Electric Fast — Low-Voltage & Light-Current Engineering Brochure',
+      subtitle: '2-Page Corporate Profile Covering Industrial, Government & Turnkey MEP Track Records',
+      client: 'Electric Fast Engineering · 10th of Ramadan & Giza',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Corporate two-page A4 portrait brochure for Electric Fast, detailing low-voltage electrical installations, light-current systems (CCTV, fire alarm, access control, data), served sectors, and completed projects across military, hospitality, Petrojet, Sumitomo, and industrial plants.',
+      challenge:
+        'Present heavy industrial credentials, dual-discipline engineering services, partner logos, and commercial registry details with executive clarity on two portrait sheets.',
+      solution:
+        'Anchored Page 1 with a switchgear-room engineer hero photo and a 5-pillar trust strip above parallel service columns; structured Page 2 around a central timeline splitting Government and Industrial track records above safety guarantees and CR/Tax credentials.',
+      outcome:
+        'Authoritative corporate profile used in industrial factory tenders, contracting bids, and engineering procurement meetings.',
+      role: 'Corporate Print & Engineering Profile Designer',
+      tools: 'Adobe Illustrator · Photoshop · Corporate Print Grid',
+      deliverables: [
+        'Switchgear Hero Cover & 5-Pillar Trust Bar',
+        'Bilateral Electrical vs. Light-Current Service Grid',
+        'Government & Industrial Portfolio + Partner Strip',
+        'Press-Ready A4 Portrait Corporate PDF',
+      ],
+      typographySpec: 'Heavy Industrial Navy Headers + High-Visibility Orange Accents',
+      gridSpec: '21 × 29.7 cm (2-Page Profile · Gov & Industrial)',
+      palette: [
+        { name: 'Switchgear Navy', hex: '#13263E' },
+        { name: 'Safety Orange', hex: '#E86320' },
+        { name: 'Current Sky', hex: '#0EA5E9' },
+        { name: 'Blueprint White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+      imageAlt:
+        'Two-page corporate brochure for Electric Fast Engineering showcasing LV electrical services, light-current systems, and industrial projects',
+      mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+      mockupAlt:
+        '3D perspective studio mockup on dark concrete displaying both cover and industrial track-record sheets of the Electric Fast brochure',
+      liveUrl: 'assets/aistudio/______________9661c80d.pdf',
+    },
+    {
+      id: 'requir-med-brochure',
+      indexNumber: '31',
+      title: 'Requir Med — Family Healthcare Card Tri-Fold Brochure',
+      subtitle: '6-Panel Tri-Fold Directory Covering Hospitals, Clinics, Labs & Pharmacies Up to 50% Off',
+      client: 'Requir Med Healthcare Card · Al-Hegaz International Mall',
+      year: '2026',
+      category: 'editorial-print',
+      categoryLabel: catLabel('editorial-print'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided A4 landscape tri-fold brochure (6 panels) for the Requir Med family medical discount card in 10th of Ramadan City, mapping tiered 10%–50% discounts across 7 major hospitals, 10 specialized clinics, 9 diagnostic labs, and 10 pharmacies.',
+      challenge:
+        'Fit 36 contracted healthcare providers with exact addresses and dual discount tiers alongside a membership card preview and QR contact block while maintaining crisp fold legibility.',
+      solution:
+        'Dedicated the outer tri-fold to the family cover, live card mockup (SN: RM-0000), QR access, and the 7-hospital comparison table, while arranging the interior spread into 3 color-banded columns (Clinics, Labs, Pharmacies) with crisp hairline dividers.',
+      outcome:
+        'Pocket-ready healthcare directory accelerating family card enrollments and local clinic network awareness.',
+      role: 'Healthcare Directory & Tri-Fold Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Tri-Fold Prepress',
+      deliverables: [
+        '6-Panel A4 Landscape Tri-Fold Architecture',
+        'Membership Card Mockup & QR Access Panel',
+        '36-Provider Discount Directory & Hospital Matrix',
+        'Press-Ready Tri-Fold Offset PDF',
+      ],
+      typographySpec: 'Compact Modern Arabic Sans Tuned for Dense Tables',
+      gridSpec: '29.7 × 21 cm (Tri-Fold · 6 Panels · 36 Providers)',
+      palette: [
+        { name: 'Medical Navy', hex: '#162C4E' },
+        { name: 'Calm Sky Tint', hex: '#DCEEFF' },
+        { name: 'Care Heart Crimson', hex: '#E11D48' },
+        { name: 'Clinical White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+      imageAlt:
+        'Tri-fold brochure spread for Requir Med Healthcare Card showing hospital discount table, card preview, and 29 clinics, labs, and pharmacies',
+      mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+      mockupAlt:
+        '3D perspective tri-fold tabletop mockup displaying the standing folded cover alongside the open 3-column healthcare directory',
+      liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
+    },
+    {
+      id: 'algawda-transport-business-card',
+      indexNumber: '32',
+      title: 'ALGAWDA Transportation — Executive Business Card',
+      subtitle: 'Double-Sided CEO Card (Since 1984) with Eagle Mark, QR Matrix & 3D Mockup',
+      client: 'ALGAWDA Transportation Services · Dr. Ahmed Abdel Hamed Elataa',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided corporate business card crafted for Dr. Ahmed Abdel Hamed Elataa, CEO of ALGAWDA Transportation Services (Est. 1984), uniting the crimson eagle silhouette, geometric G emblem, branded red QR code, and 10th of Ramadan HQ details.',
+      challenge:
+        'Project the institutional weight of a four-decade logistics company while cleanly separating executive contact details on Side A from multi-channel headquarters links and a scannable QR code on Side B.',
+      solution:
+        'Anchored Side A with a bold cropped crimson eagle profile and direct CEO line, while Side B structures Arabic headquarters copy, dual phone numbers, social handles, and a custom red-accented QR code beside the main wordmark.',
+      outcome:
+        'Press-ready CMYK offset artwork backed by an architectural dark-slate and brushed steel 3D studio mockup aligned with commercial transport and fleet identity.',
+      role: 'Brand Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · CMYK Prepress',
+      deliverables: [
+        '90 × 55 mm Double-Sided Business Card',
+        'Crimson Eagle Crest & Branded QR Artwork',
+        'Two-Page Press-Ready Offset PDF',
+        'Dark Slate & Brushed Steel 3D Studio Mockup',
+      ],
+      typographySpec: 'Geometric Arabic Sans + Clean Latin Grotesque',
+      gridSpec: '90 × 55 mm · Front & Back CMYK · Since 1984',
+      palette: [
+        { name: 'ALGAWDA Crimson', hex: '#C41E28' },
+        { name: 'Executive Navy', hex: '#1D2537' },
+        { name: 'Logistics Slate', hex: '#4B5563' },
+        { name: 'Coated White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/algawda_card_flat.png',
+      imageAlt:
+        'Flat front and back offset press proof of the ALGAWDA Transportation business card for CEO Dr. Ahmed Abdel Hamed Elataa',
+      mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup showcasing stacked front and fanned back faces of the ALGAWDA Transportation business card on dark slate and steel',
+      liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
+    },
+    {
+      id: 'wall-street-egypt-business-card',
+      indexNumber: '33',
+      title: 'Wall Street Egypt — Ashraf Gamal Business Card',
+      subtitle: 'Maritime Freight Forwarder Executive Card featuring WSE 2021 Anchor Crest',
+      client: 'Wall Street Egypt Freight Forwarder Co. · Alexandria',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided executive business card designed for Ashraf Gamal El-Haddad, General Manager at Wall Street Egypt Freight Forwarder Co. in Alexandria, combining dynamic amber/navy brush arcs with the custom WSE 2021 maritime anchor crest.',
+      challenge:
+        'Present five contact endpoints and an Alexandria port street address with crisp legibility while preserving classic maritime shipping heritage.',
+      solution:
+        'Used a sweeping amber-and-navy brush arc to separate the serif executive nameplate on the left from structured circular contact icons on the right, mirrored by the centered anchor-and-rope seal on the back face.',
+      outcome:
+        'Delivered production offset files showcased in a warm smoked-oak and limestone studio setting highlighting maritime executive character.',
+      role: 'Corporate Print & Identity Designer',
+      tools: 'Adobe Illustrator · Photoshop · CMYK Print PDF',
+      deliverables: [
+        '90 × 55 mm Two-Sided Executive Card',
+        'WSE 2021 Maritime Anchor & Rope Seal',
+        'Aligned Contact Icon Column & Print PDF',
+        'Smoked Oak & Limestone 3D Studio Mockup',
+      ],
+      typographySpec: 'Classic Display Serif + Balanced Contact Script',
+      gridSpec: '90 × 55 mm · Front & Back CMYK · WSE 2021',
+      palette: [
+        { name: 'Maritime Blue', hex: '#1F4E78' },
+        { name: 'Warm Ochre', hex: '#E59C47' },
+        { name: 'Deep Navy Ink', hex: '#1C2434' },
+        { name: 'Matte Stock White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+      imageAlt:
+        'Flat front and back offset proof of the Wall Street Egypt Freight Forwarder business card for Ashraf Gamal El-Haddad',
+      mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup displaying front and back of the Wall Street Egypt Freight Forwarder business card resting on smoked oak wood',
+      liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
+    },
+    {
+      id: 'bahayatex-carpet-business-card',
+      indexNumber: '34',
+      title: 'BAHAYATEX — Carpet & Area Rug Business Card',
+      subtitle: 'Bilingual Egypt & Syria Industrial Card with Woven Carpet Cover Visual',
+      client: 'BAHAYATEX Carpet & Area Rug Industry',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided bilingual industrial business card for BAHAYATEX Carpet & Area Rug Industry, mapping factory branches in Aleppo (Sheikh Najjar Industrial City) and Egypt (10th of Ramadan City) with national flags on the Arabic face and woven rug rolls on royal cobalt blue on the reverse.',
+      challenge:
+        'Keep two international branch addresses, four phone numbers, email, website, and flag markers balanced and scannable on compact business card stock.',
+      solution:
+        'Split the Arabic side into mirrored two-column branch blocks grounded by a sweeping navy-and-orange curve, contrasted against a bold royal-blue photographic showcase cover with patterned carpet rolls.',
+      outcome:
+        'Trade-ready industrial card deployed across Syrian and Egyptian textile markets, staged on warm honed travertine beside folded navy textile.',
+      role: 'Industrial Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Bilingual Card (Syria & Egypt)',
+        'Flag Badges & Symmetrical Branch Directory',
+        'Royal Cobalt Carpet Roll Cover Composite',
+        'Honed Travertine & Wool Swatch 3D Mockup',
+      ],
+      typographySpec: 'Bold Industrial Arabic + Geometric Sans',
+      gridSpec: '90 × 55 mm · Syria & Egypt Branches · CMYK',
+      palette: [
+        { name: 'Royal Carpet Blue', hex: '#183482' },
+        { name: 'Signal Amber', hex: '#F38B15' },
+        { name: 'Flag Crimson', hex: '#D9222A' },
+        { name: 'Clean White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+      imageAlt:
+        'Flat front and back offset proof of the BAHAYATEX Carpet & Area Rug Industry card displaying Syria and Egypt branch directories',
+      mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+      mockupAlt:
+        '3D showroom studio mockup displaying front and back faces of the BAHAYATEX carpet business card on travertine stone beside folded navy fabric',
+      liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
+    },
+    {
+      id: 'elsewedy-cables-business-card',
+      indexNumber: '35',
+      title: 'ELSEWEDY CABLES — Executive Business Card',
+      subtitle: 'Corporate Purchasing Department Card with Dual-Tone Architectural Bar & QR Reverse',
+      client: 'Elsewedy Cables · Elsewedy Electric',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided corporate business card for the Local Purchasing Department at Elsewedy Cables (10th of Ramadan City Industrial Zone A3), pairing the crisp Elsewedy Cables wordmark with structured executive contact lines and a continuous gray-and-crimson divider linking front and back.',
+      challenge:
+        'Organize mobile, factory extension, fax, email, and industrial zone address on open white stock while preserving executive restraint and cross-face visual continuity.',
+      solution:
+        'Built an asymmetric Swiss-inspired grid placing the wordmark on the left and tabular contact fields beneath the gray-crimson bar on the right, mirrored cleanly into the back face alongside the corporate URL and QR code.',
+      outcome:
+        'Production-ready executive stationery for industrial procurement teams, staged in a 3D studio mockup on matte dark basalt stone with brushed copper-bronze trim.',
+      role: 'Corporate Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Double-Sided Executive Card',
+        'Structured Procurement & Factory Contact Grid',
+        'Continuous Divider & QR Reverse Artwork',
+        'Dark Basalt & Copper Trim 3D Mockup',
+      ],
+      typographySpec: 'Clean Swiss Industrial Sans',
+      gridSpec: '90 × 55 mm · CMYK Offset · 350gsm',
+      palette: [
+        { name: 'Elsewedy Crimson', hex: '#C82333' },
+        { name: 'Industrial Charcoal', hex: '#231F20' },
+        { name: 'Steel Silver', hex: '#A6A8AB' },
+        { name: 'Coated White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+      imageAlt:
+        'Flat front and back offset press proof of the Elsewedy Cables executive business card for Essam Saleh Mansour with corporate QR code',
+      mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup displaying front and back faces of the Elsewedy Cables business card on dark matte basalt stone with copper accent strip',
+      liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
+    },
+    {
+      id: 'kandil-egypt-business-card',
+      indexNumber: '36',
+      title: 'KANDIL EGYPT — Industrial & Engineering Works Card',
+      subtitle: 'High-Contrast Sales Representative Card with Full-Bleed Crimson Reverse',
+      client: 'Kandil Egypt — Industrial & Engineering Works',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided business card for Kandil Egypt Industrial & Engineering Works (3rd Industrial Zone A4, 10th of Ramadan City), pairing a crisp white functional directory with QR code on the front and a full-bleed crimson brand showcase with white diamond emblem on the reverse.',
+      challenge:
+        'Balance fast field-sales scannability on the contact face with unmistakable industrial brand impact on the flip side.',
+      solution:
+        'Framed the front around a strict typographic hierarchy anchored by a crimson divider under "Industrial & Engineering Works" and a scannable QR lockup, contrasted by a flood-crimson #ED1C24 reverse.',
+      outcome:
+        'Durable, high-impact industrial stationery showcased on honed architectural gray concrete under crisp studio lighting.',
+      role: 'Industrial Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Sales Representative Double-Sided Card',
+        'White Functional Front & Full-Bleed Crimson Reverse',
+        'QR Code & Industrial Block Directory Lockup',
+        'Architectural Concrete Slab 3D Mockup',
+      ],
+      typographySpec: 'Bold Industrial Display + Clean Grotesque',
+      gridSpec: '90 × 55 mm · Full-Bleed Reverse · CMYK',
+      palette: [
+        { name: 'Kandil Crimson', hex: '#ED1C24' },
+        { name: 'Engineering Black', hex: '#231F20' },
+        { name: 'Steel Gray', hex: '#6B7280' },
+        { name: 'Stock White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/kandil_card_flat.png',
+      imageAlt:
+        'Flat front and back offset proof of the Kandil Egypt business card displaying Islam Mohamed sales contacts and flood-crimson reverse',
+      mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup showcasing front and back stacks of the Kandil Egypt industrial business card on honed gray concrete',
+      liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
+    },
+    {
+      id: 'mac-carpet-business-card',
+      indexNumber: '37',
+      title: 'MAC Carpet — Al-Madina Showroom Business Card',
+      subtitle: 'Oriental Weavers Group Showroom Card with Tri-Color Wave & Facebook QR',
+      client: 'MAC Carpet (Oriental Weavers Group) — Al-Madina Showroom',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided showroom card for MAC Carpet (member of Oriental Weavers Group) at Al-Madina Showroom in 10th of Ramadan City, flowing the brand four-color ribbon emblem into sweeping navy, crimson, and yellow waves paired with a Facebook-badged QR code on the back.',
+      challenge:
+        'Keep the Arabic branch title, First District Center address, and three customer service numbers inviting and legible while preserving Oriental Weavers group heritage.',
+      solution:
+        'Carved a smooth vertical color wave along the left margin of the front card to frame centered Arabic typography and color-coded location/phone badges, echoed across the bottom edge of the QR reverse.',
+      outcome:
+        'Approachable retail showroom stationery ready for customer handover and instant social follow-up, staged on warm European oak.',
+      role: 'Retail Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Double-Sided Showroom Card',
+        'Tri-Color Sweeping Wave System & Arabic Hierarchy',
+        'Centered Facebook-Badged QR Code Reverse',
+        'Warm European Oak Showroom 3D Mockup',
+      ],
+      typographySpec: 'Bold Retail Arabic + Bilingual MAC Emblem',
+      gridSpec: '90 × 55 mm · 4-Color Group Palette · CMYK',
+      palette: [
+        { name: 'MAC Royal Navy', hex: '#004B87' },
+        { name: 'Signal Crimson', hex: '#E31E24' },
+        { name: 'Showroom Gold', hex: '#F8D210' },
+        { name: 'Meadow Green', hex: '#007A3D' },
+      ],
+      imageUrl: 'assets/aistudio/mac_card_flat.png',
+      imageAlt:
+        'Flat front and back offset proof of the MAC Carpet Al-Madina Showroom card displaying 10th of Ramadan address and Facebook QR code',
+      mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+      mockupAlt:
+        '3D showroom mockup displaying front and back faces of the MAC Carpet Al-Madina Showroom card on warm European oak',
+      liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
+    },
+    {
+      id: 'pure-cosmetics-business-card',
+      indexNumber: '38',
+      title: "PURE Masr Cosmetics — Nature's Purity Card",
+      subtitle: 'Origami Emerald Fold Stationery for Procurement Manager Mohamed El Shafaey',
+      client: 'Pure Masr for Cosmetics (PURE Nature’s Purity)',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        "Double-sided corporate card for Pure Masr for Cosmetics (PURE — Nature's Purity), defined by layered emerald-green geometric folds that divide clean white brand panels from matte charcoal contact blocks for Procurement Manager Mohamed El Shafaey.",
+      challenge:
+        'Unite fresh botanical skincare purity with crisp B2B procurement authority on a compact double-sided layout.',
+      solution:
+        'Engineered diagonal layered green origami pleats with soft directional shading that flip asymmetrically between front and back, keeping the PURE wordmark prominent against both matte charcoal and crisp white.',
+      outcome:
+        'Distinctive high-contrast cosmetic stationery staged in a 3D studio mockup atop honed Carrara white marble with dark olive stone trim.',
+      role: 'Brand Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Double-Sided Cosmetics Stationery',
+        'Layered Emerald Origami Fold & Soft Depth Shading',
+        'Procurement Contact Directory & Asymmetric Reverse',
+        'Carrara White Marble 3D Studio Mockup',
+      ],
+      typographySpec: 'Dual-Weight Modern Sans + PURE Brand Mark',
+      gridSpec: '90 × 55 mm · Diagonal Origami Split · CMYK',
+      palette: [
+        { name: 'Pure Emerald', hex: '#2D9B45' },
+        { name: 'Botanical Leaf', hex: '#49A942' },
+        { name: 'Matte Charcoal', hex: '#1C1E1F' },
+        { name: 'Carrara White', hex: '#F5F6F7' },
+      ],
+      imageUrl: 'assets/aistudio/pure_card_flat.png',
+      imageAlt:
+        "Flat front and back offset press proof of the PURE Nature's Purity cosmetics card for Mohamed El Shafaey",
+      mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+      mockupAlt:
+        "3D studio mockup showcasing front and back stacks of the PURE Nature's Purity business card on honed white Carrara marble",
+      liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
+    },
+    {
+      id: 'sn-hire-hr-business-card',
+      indexNumber: '39',
+      title: 'SN HIRE — Recruitment & HR Solutions Card',
+      subtitle: 'Monochrome Editorial Stationery for Co-Founder Neven Yasser Saad',
+      client: 'SN HIRE — Recruitment & HR Solutions',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Minimalist monochrome double-sided business card for Cairo-based consultancy SN HIRE (Recruitment & HR Solutions), centering on an architectural inline SN monogram, crisp vertical rule dividing leadership contacts and LinkedIn handle, script tagline "People. Talent. Growth.", and Facebook QR reverse.',
+      challenge:
+        'Project executive advisory credibility and human warmth using strictly black-and-white typography without color accents.',
+      solution:
+        'Balanced an editorial two-column front layout anchored by an ultra-thin hairline divider with a monumental centered brand lockup and bottom-left Facebook QR code on the reverse.',
+      outcome:
+        'Timeless advisory stationery photographed in a 3D studio mockup over dark anthracite slate with a brushed chrome inlay.',
+      role: 'Corporate Identity & Print Designer',
+      tools: 'Adobe Illustrator · Typography Grid · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Monochrome Executive Card',
+        'Architectural Inline SN Monogram & Hairline Grid',
+        'LinkedIn Directory & Facebook QR Reverse',
+        'Anthracite Slate Executive Desk 3D Mockup',
+      ],
+      typographySpec: 'Light Geometric Sans + Signature Script',
+      gridSpec: '90 × 55 mm · Pure Monochrome · 400gsm Cotton Stock',
+      palette: [
+        { name: 'Ink Black', hex: '#1A1A1A' },
+        { name: 'Slate Graphite', hex: '#4B5563' },
+        { name: 'Hairline Gray', hex: '#D1D5DB' },
+        { name: 'Cotton White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/aistudio/snhire_card_flat.png',
+      imageAlt:
+        'Flat front and back offset press proof of the SN HIRE Recruitment & HR Solutions business card for Neven Yasser Saad',
+      mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup displaying front and back faces of the monochrome SN HIRE business card on a dark anthracite slate consulting desk',
+      liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
+    },
+    {
+      id: 'elshams-plastic-business-card',
+      indexNumber: '40',
+      title: 'Elshams International — Plastic & Import Card',
+      subtitle: 'Commercial Manager Stationery with Amber Arabic Calligraphic Sun Emblem',
+      client: 'Elshams International for Plastic and Import',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided industrial trade card for Elshams International for Plastic and Import (10th of Ramadan City Industrial Center), pairing a warm ivory stock and golden-amber calligraphic Shams sun emblem with bold navy typography and a clean scannable QR block for Eng. Mostafa Mohamed.',
+      challenge:
+        'Harmonize an intricate Arabic calligraphic brand mark with the long English corporate name, industrial zone coordinates, and QR lockup.',
+      solution:
+        'Anchored the full Elshams lockup top-left above a centered leadership name and golden horizontal rule that organizes phone, email, address, and QR code cleanly across the bottom, mirrored by a pure calligraphic reverse cover.',
+      outcome:
+        'Warm, unmistakable manufacturing trade stationery staged in a 3D mockup over matte midnight-navy stone trimmed with brushed warm brass.',
+      role: 'Industrial Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Industrial & Import Trade Card',
+        'Calligraphic Shams Emblem Front & Reverse Lockup',
+        '10th of Ramadan Industrial Directory & QR Layout',
+        'Midnight Navy Stone & Brushed Brass 3D Mockup',
+      ],
+      typographySpec: 'Arabic Calligraphic Mark + Heavy Corporate Sans',
+      gridSpec: '90 × 55 mm · Warm Ivory Stock · CMYK',
+      palette: [
+        { name: 'Shams Amber Gold', hex: '#FDB913' },
+        { name: 'Corporate Indigo', hex: '#181B43' },
+        { name: 'Warm Cream Ivory', hex: '#F7F3EA' },
+        { name: 'Deep Ochre', hex: '#C98A00' },
+      ],
+      imageUrl: 'assets/aistudio/elshams_card_flat.png',
+      imageAlt:
+        'Flat front and back offset proof of the Elshams International for Plastic and Import card for Eng. Mostafa Mohamed',
+      mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+      mockupAlt:
+        '3D studio mockup showcasing front and back stacks of the Elshams International business card on dark midnight-navy stone with warm brass trim',
+      liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
+    },
+    {
       id: 'wahib-sundus-ui-web-design',
-      indexNumber: '22',
+      indexNumber: '41',
       title: 'UI/UX Systems & Telemetry Dashboards',
       subtitle: 'Wahib Computer Profile 2026 & Sundus Production Reporting UI',
       client: 'Wahib Center · Sundus Carpet Factory',
@@ -2813,7 +5410,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
     },
     {
       id: 'youssef-vector-grid-specimen',
-      indexNumber: '23',
+      indexNumber: '42',
       title: 'Youssef Studio — Calibration Vector Plate',
       subtitle: 'Interactive Geometric Brand Grid & Live Coordinate Specimen',
       client: 'Personal Design System · Youssef El-Sayed',
