@@ -40,6 +40,7 @@ import { ProjectInquiryDrawer } from './components/ProjectInquiryDrawer';
 import { SwissSpecimenVisual } from './components/SwissSpecimenVisual';
 import { OrbitalHeroBackdrop } from './components/OrbitalHeroBackdrop';
 import { SpaceEngineeringStage, type SculptureMode } from './components/SpaceEngineeringStage';
+import { prefetchImage, toGridThumbUrl } from './utils/imageUrl';
 
 export default function App() {
   const [lang, setLang] = useState<LanguageCode>(() => {
@@ -625,20 +626,20 @@ export default function App() {
 
           {/* Asymmetric Bento Grid OR Split Index Table with Live Plate Preview */}
           {viewMode === 'grid' ? (
-            <motion.div
-              layout
+            <div
               className={`pt-8 grid gap-6 ${
                 activeCategory === 'all'
                   ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[270px] grid-flow-dense'
                   : 'grid-cols-1 md:grid-cols-2 auto-rows-[340px]'
               }`}
             >
-              {filteredProjects.map((project) => (
+              {filteredProjects.map((project, index) => (
                 <ProjectCard
                   key={project.id}
                   project={project}
                   lang={lang}
                   isFiltered={activeCategory !== 'all'}
+                  priority={index < 4}
                   caseStudyLabel={t.work.caseStudyAction}
                   artworkMode={getArtworkMode(project.id)}
                   mockupLabel={t.work.mockupView}
@@ -647,7 +648,7 @@ export default function App() {
                   onSelect={handleSelectProject}
                 />
               ))}
-            </motion.div>
+            </div>
           ) : (
             <div className="pt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-8 overflow-x-auto">
@@ -670,7 +671,15 @@ export default function App() {
                       return (
                         <tr
                           key={project.id}
-                          onMouseEnter={() => setHoveredProjectId(project.id)}
+                          onMouseEnter={() => {
+                            setHoveredProjectId(project.id);
+                            const mode = getArtworkMode(project.id);
+                            const url =
+                              project.mockupUrl && mode === 'mockup'
+                                ? project.mockupUrl
+                                : project.imageUrl;
+                            prefetchImage(url);
+                          }}
                           onFocus={() => setHoveredProjectId(project.id)}
                           onClick={() => handleSelectProject(project)}
                           className={`group transition-colors cursor-pointer ${
@@ -722,9 +731,11 @@ export default function App() {
                 const previewHasMockup = Boolean(activePreviewProject.mockupUrl);
                 const previewShowingMockup =
                   previewHasMockup && getArtworkMode(activePreviewProject.id) === 'mockup';
-                const previewSrc = previewShowingMockup
-                  ? activePreviewProject.mockupUrl
-                  : activePreviewProject.imageUrl;
+                const previewSrc = toGridThumbUrl(
+                  previewShowingMockup
+                    ? activePreviewProject.mockupUrl
+                    : activePreviewProject.imageUrl
+                );
                 const previewAlt =
                   previewShowingMockup && activePreviewProject.mockupAlt
                     ? activePreviewProject.mockupAlt
@@ -739,6 +750,8 @@ export default function App() {
                         <img
                           src={previewSrc}
                           alt={previewAlt}
+                          loading="lazy"
+                          decoding="async"
                           referrerPolicy="no-referrer"
                           className={
                             activePreviewProject.containArtwork

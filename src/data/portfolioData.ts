@@ -182,10 +182,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'إضاءة سيان', hex: '#38BDF8' },
           { name: 'أبيض ناصع', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/4_9c67152b.png',
+        imageUrl: 'assets/opt/4_9c67152b.webp',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب بعنوان المستقبل قيد البناء لدورات الذكاء الاصطناعي والبرمجة للناشئين',
-        mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+        mockupUrl: 'assets/opt/social_mockup_01_wahib_ai_juniors.webp',
         mockupAlt:
           'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر حملة الذكاء الاصطناعي للناشئين على خلفية استوديو داكنة',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -225,10 +225,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أزرق وهيب', hex: '#0057A8' },
           { name: 'أبيض ورق أوفست', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/9_b249ceaf.png',
+        imageUrl: 'assets/opt/9_b249ceaf.webp',
         imageAlt:
           'تصميم إعلان سوشيال ميديا لمركز وهيب لعرض خاص على الكروت الأوفست مع موكب كروت شخصية',
-        mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+        mockupUrl: 'assets/opt/social_mockup_02_wahib_offset_cards.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض عرض طباعة الكروت الأوفست على خلفية استوديو هادئة',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -268,10 +268,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'ماجنتا حيوي', hex: '#EC008C' },
           { name: 'برتقالي وهيب', hex: '#F59E0B' },
         ],
-        imageUrl: 'assets/aistudio/2_ef998940.png',
+        imageUrl: 'assets/opt/2_ef998940.webp',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب بعنوان مش مجرد تصميم دي بصمتك مع موجة ألوان CMYK ومطبوعات طائرة',
-        mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+        mockupUrl: 'assets/opt/social_mockup_03_wahib_cmyk_vision.webp',
         mockupAlt:
           'موك أب منشور إنستجرام لحساب مركز وهيب يعرض حملة البصمة الإبداعية وموجة ألوان CMYK',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -311,10 +311,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أزرق بترولي', hex: '#0F4C81' },
           { name: 'ورق كريمي', hex: '#F1EDE6' },
         ],
-        imageUrl: 'assets/aistudio/3_e9949e8c.png',
+        imageUrl: 'assets/opt/3_e9949e8c.webp',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب يعرض باقة مطبوعات داكنة بفويل نحاسي ومظروف مبطن برسوم هندسية',
-        mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+        mockupUrl: 'assets/opt/social_mockup_04_wahib_copper_foil.webp',
         mockupAlt:
           'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر مطبوعات الفويل النحاسي والأظرف الهندسية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -354,10 +354,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'عنبر دافئ', hex: '#E08B1B' },
           { name: 'أبيض ورقي', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/5_7e5c4878.png',
+        imageUrl: 'assets/opt/5_7e5c4878.webp',
         imageAlt:
           'بوستر مركز وهيب لعرض باقة المطبوعات المؤسسية الزرقاء من مجلدات وأظرف وكروت عمل',
-        mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+        mockupUrl: 'assets/opt/social_mockup_05_wahib_royal_blue.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض باقة المطبوعات المؤسسية باللون الأزرق الملكي',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -397,10 +397,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'رملي دافئ', hex: '#D6B87A' },
           { name: 'أبيض الورق', hex: '#F1F5F9' },
         ],
-        imageUrl: 'assets/aistudio/1_d585e56e.jpg',
+        imageUrl: 'assets/opt/1_d585e56e.webp',
         imageAlt:
           'تصميم إعلان سوشيال ميديا لمركز وهيب بعنوان قبل ما تفكر تكون خلصت بدمج صور تعبيري',
-        mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+        mockupUrl: 'assets/opt/social_mockup_06_wahib_express.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض إعلان سرعة التنفيذ والطباعة الفورية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -440,10 +440,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أزرق سماوي', hex: '#38BDF8' },
           { name: 'أبيض واجهات', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/8_be2bff9e.png',
+        imageUrl: 'assets/opt/8_be2bff9e.webp',
         imageAlt:
           'تصميم بوستر سوشيال ميديا لمركز وهيب لكورس تصميم وتطوير المواقع بالبرمجة والذكاء الاصطناعي',
-        mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+        mockupUrl: 'assets/opt/social_mockup_07_wahib_web_dev.webp',
         mockupAlt:
           'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر كورس تصميم وتطوير المواقع بالذكاء الاصطناعي',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -483,10 +483,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي داكن', hex: '#1E293B' },
           { name: 'أبيض صافي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/6_6c985d69.png',
+        imageUrl: 'assets/opt/6_6c985d69.webp',
         imageAlt:
           'تصميم سوشيال ميديا لمركز وهيب يعرض شبكة من 4 كورسات: ICDL واللغة الإنجليزية وبرمجة الأطفال ومونتاج Premiere',
-        mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+        mockupUrl: 'assets/opt/social_mockup_08_wahib_courses_grid.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة مركز وهيب يعرض دليل الدورات التدريبية المتكاملة في شبكة رباعية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -526,10 +526,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كهرماني التحفيز', hex: '#F59E0B' },
           { name: 'أبيض ناصع', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/7_a6e9c624.png',
+        imageUrl: 'assets/opt/7_a6e9c624.webp',
         imageAlt:
           'بوستر سوشيال ميديا لمركز وهيب بعنوان مش محتاج خبرة محتاج قرار تبدأ بس لتدريب البرمجة من 18 سنة فأكثر',
-        mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+        mockupUrl: 'assets/opt/social_mockup_09_wahib_adult_coding.webp',
         mockupAlt:
           'موك أب منشور إنستجرام لحساب مركز وهيب يعرض بوستر مسار احتراف البرمجة لفئة 18 سنة فأكثر',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -569,10 +569,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي ليلي', hex: '#06101E' },
           { name: 'سيان الإضاءة', hex: '#38BDF8' },
         ],
-        imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
+        imageUrl: 'assets/opt/____________43a2c39e.webp',
         imageAlt:
           'بوستر سوشيال ميديا لسنتر المستقبل التعليمي للأستاذة صباح سليمان مادة العلوم الشرعية',
-        mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+        mockupUrl: 'assets/opt/social_mockup_10_mostaqbal_sabah.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض بوستر أ/ صباح سليمان للعلوم الشرعية',
       },
@@ -611,10 +611,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أزرق الشعار', hex: '#0057A8' },
           { name: 'كحلي الشريط', hex: '#06101E' },
         ],
-        imageUrl: 'assets/aistudio/___________db816175.png',
+        imageUrl: 'assets/opt/___________db816175.webp',
         imageAlt:
           'بوستر سوشيال ميديا لسنتر المستقبل التعليمي للأستاذ طارق داود لغة إنجليزية وحصص مجانية للإعدادي',
-        mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+        mockupUrl: 'assets/opt/social_mockup_11_mostaqbal_tarek.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض بوستر أ/ طارق داود للغة الإنجليزية',
       },
@@ -653,10 +653,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي ليلي', hex: '#06101E' },
           { name: 'سيان الإبراز', hex: '#38BDF8' },
         ],
-        imageUrl: 'assets/aistudio/7_8883257f.png',
+        imageUrl: 'assets/opt/7_8883257f.webp',
         imageAlt:
           'بوستر جماعي لسنتر المستقبل التعليمي يضم الأساتذة عبد الله قنديل وجمعة عبد الرحيم وسليمان الصلاحي وصلاح العوضي',
-        mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+        mockupUrl: 'assets/opt/social_mockup_12_mostaqbal_quartet_1.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض البوستر الجماعي الأول لنخبة المدرسين',
       },
@@ -695,10 +695,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي الشريط', hex: '#06101E' },
           { name: 'أبيض ناصع', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/6_261eb10b.png',
+        imageUrl: 'assets/opt/6_261eb10b.webp',
         imageAlt:
           'بوستر جماعي لسنتر المستقبل التعليمي يضم الأساتذة أحمد عبد الله وعبد الله النجار وكيرلس مليك ومصطفى سري',
-        mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+        mockupUrl: 'assets/opt/social_mockup_13_mostaqbal_quartet_2.webp',
         mockupAlt:
           'موك أب منشور فيسبوك لصفحة سنتر المستقبل التعليمي يعرض البوستر الجماعي الثاني لنخبة المدرسين',
       },
@@ -736,7 +736,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'فضة معدنية', hex: '#CBD5E1' },
           { name: 'أسود طباعي', hex: '#07090E' },
         ],
-        imageUrl: 'src/assets/images/bento_identity_orbital_1796497806870.jpg',
+        imageUrl: 'assets/opt/bento_identity_orbital_1796497806870.webp',
         imageAlt: 'حزمة هوية بصرية داكنة بشعار معدني وشبكة إحداثيات زرقاء',
       },
       {
@@ -774,10 +774,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أبيض ناصع', hex: '#FFFFFF' },
           { name: 'برونز إضاءة', hex: '#C85A32' },
         ],
-        imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
+        imageUrl: 'assets/opt/one_gym_banner_preview.webp',
         imageAlt:
           'بانر خارجي لصالة ONE GYM للرجال والسيدات باللونين الأحمر والفحمي مع كابتن عبدالله حمدي ورقم التواصل',
-        mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+        mockupUrl: 'assets/opt/one_gym_banner_mockup.webp',
         mockupAlt:
           'موك أب واقعي لبانر ONE GYM مثبتاً على واجهة صالة ألعاب رياضية حديثة ذات واجهة زجاجية داكنة',
         liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
@@ -817,10 +817,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'رملي ناعم', hex: '#DEC1A3' },
           { name: 'ضباب عشبي', hex: '#C8D0C5' },
         ],
-        imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
+        imageUrl: 'assets/opt/soul_flow_banner_preview.webp',
         imageAlt:
           'بانر فعالية Soul Flow Wellness Day بألوان مائية خضراء وكريمية وأزهار بابونج ورمز QR',
-        mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+        mockupUrl: 'assets/opt/soul_flow_banner_mockup.webp',
         mockupAlt:
           'موك أب واقعي لبانر فعالية Soul Flow Wellness Day على مسرح حديقة مفتوحة محاط بأحواض الزيتون والإضاءة الصباحية',
         liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
@@ -860,10 +860,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'خشب بلوط', hex: '#7A5A3A' },
           { name: 'وردي فاتح هادئ', hex: '#EFE0D5' },
         ],
-        imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
+        imageUrl: 'assets/opt/modern_islamic_board_preview.webp',
         imageAlt:
           'لوحة عرض معمارية بتصميم إسلامي حديث تضم قطاعات A-A وB-B ومساقط أفقية ولوحة ألوان ومقالة الخطاط عثمان طه',
-        mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+        mockupUrl: 'assets/opt/modern_islamic_board_mockup.webp',
         mockupAlt:
           'موك أب واقعي للوحة العرض المعمارية Modern Islamic Style موضوعة على حامل عرض خشبي داخل معرض معماري مضاء',
         liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
@@ -903,10 +903,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'زجاج سماوي', hex: '#5893B0' },
           { name: 'أبيض معماري', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+        imageUrl: 'assets/opt/almohandes_engineering_banner_preview.webp',
         imageAlt:
           'بانر خارجي عريض لمكتب المهندس للاستشارات الهندسية والمقاولات العمومية بتصميم موجي بنفسجي وصورة برج زجاجي',
-        mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+        mockupUrl: 'assets/opt/almohandes_engineering_banner_mockup.webp',
         mockupAlt:
           'موك أب واقعي للافتة مكتب المهندس للاستشارات الهندسية مثبتة فوق واجهة حجرية لمبنى مكاتب على شارع رئيسي',
         liveUrl: 'assets/aistudio/______________0e113b37.pdf',
@@ -946,10 +946,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أسود خطي', hex: '#111827' },
           { name: 'كريمي دافئ', hex: '#FFFDF5' },
         ],
-        imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+        imageUrl: 'assets/opt/tama_language_day_banner_preview.webp',
         imageAlt:
           'بانر الاحتفال السنوي باليوم العالمي للغة التاما بمدينة العاشر من رمضان بتاريخ 28 أكتوبر 2026 مع علم التاما وكتب ومئذنة ونخيل',
-        mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+        mockupUrl: 'assets/opt/tama_language_day_banner_mockup.webp',
         mockupAlt:
           'موك أب واقعي لبوستر الاحتفال باليوم العالمي للغة التاما معروضاً على ستاند معدني في ساحة ثقافية مفتوحة',
         liveUrl: 'assets/aistudio/_______42141a9c.pdf',
@@ -989,10 +989,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'ذهب بحري', hex: '#D4AF37' },
           { name: 'أبيض لؤلؤي', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+        imageUrl: 'assets/opt/morgana_seafood_banner_preview.webp',
         imageAlt:
           'بانر واجهة مطعم مرجانة بحرية مقاس 2.5 في 3.5 متر باللون الأزرق البحري والذهب مع شعار السمكة وصور أطباق الأسماك',
-        mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+        mockupUrl: 'assets/opt/morgana_seafood_banner_mockup.webp',
         mockupAlt:
           'موك أب واقعي لبنر واجهة مطعم مرجانة بحرية العملاق مثبتاً فوق مدخل المطعم المضاء بشارع حيوي في المساء',
         liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
@@ -1031,7 +1031,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'فضة أرشيفية', hex: '#E2E8F0' },
           { name: 'رمادي خرساني', hex: '#475569' },
         ],
-        imageUrl: 'src/assets/images/bento_poster_telemetry_1796497806194.jpg',
+        imageUrl: 'assets/opt/bento_poster_telemetry_1796497806194.webp',
         imageAlt: 'بوستر معرض جرافيكي مطبوع برسوم مدارية وخطوط عرض كبيرة',
       },
       {
@@ -1068,7 +1068,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'ورق كربوني', hex: '#27272A' },
           { name: 'فضي ناصع', hex: '#F1F5F9' },
         ],
-        imageUrl: 'src/assets/images/bento_textile_geometry_1796497807770.jpg',
+        imageUrl: 'assets/opt/bento_textile_geometry_1796497807770.webp',
         imageAlt: 'نسيج هندسي داكن داخل كتيب مواصفات بقطع معدنية ومقياس فيرنييه',
       },
       {
@@ -1105,7 +1105,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'حبر داكن', hex: '#27272A' },
           { name: 'فضي محايد', hex: '#CBD5E1' },
         ],
-        imageUrl: 'src/assets/images/bento_editorial_monograph_1796497806527.jpg',
+        imageUrl: 'assets/opt/bento_editorial_monograph_1796497806527.webp',
         imageAlt: 'كتاب مفتوح يعرض تنسيق صفحات معمارية وفضائية على طاولة معدنية',
       },
       {
@@ -1142,7 +1142,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أكريليك مصنفر', hex: '#94A3B8' },
           { name: 'أبيض إضاءة', hex: '#E0F2FE' },
         ],
-        imageUrl: 'src/assets/images/bento_packaging_acrylic_1796497807285.jpg',
+        imageUrl: 'assets/opt/bento_packaging_acrylic_1796497807285.webp',
         imageAlt: 'عبوة تغليف سوداء وأكريليك بجانب لافتة مضيئة بإضاءة سيان',
       },
       {
@@ -1180,10 +1180,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي بيانات', hex: '#1E293B' },
           { name: 'أبيض سحابي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+        imageUrl: 'assets/opt/baby_vit_pro_dieline_preview.webp',
         imageAlt:
           'مخطط الداي لاين المسطح الكامل لعبوة دواء Baby vit Pro بمقاس 27 × 27 سم يوضح خطوط القص والطي والواجهات العربية والإنجليزية',
-        mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+        mockupUrl: 'assets/opt/baby_vit_pro_pharmacy_mockup.webp',
         mockupAlt:
           'موك أب 3D واقعي لعلب دواء Baby vit Pro وهي مغلقة بالواجهتين العربية والإنجليزية موضوعة على كونتر صيدلية رخامي',
         liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
@@ -1223,10 +1223,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'صدأ متوهج', hex: '#9A3412' },
           { name: 'أبيض تقني', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+        imageUrl: 'assets/opt/protrac_brochure_dark_spread.webp',
         imageAlt:
           'صفحتا بروشور شركة PROTRAC Engineering النسخة الداكنة النحاسية لعرض خدمات المعدات الثقيلة وضواغط الهواء والأوناش',
-        mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+        mockupUrl: 'assets/opt/protrac_brochure_dark_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد بزاوية منظورية لبروشور PROTRAC النسخة الداكنة مفتوحاً ومطوياً فوق مكتب أردوازي داكن يُظهر الغلاف والصفحات الداخلية',
         liveUrl: 'assets/aistudio/broch______6d592288.pdf',
@@ -1266,10 +1266,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أحمر معدات', hex: '#DC2626' },
           { name: 'أسود حبر', hex: '#111827' },
         ],
-        imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+        imageUrl: 'assets/opt/protrac_brochure_light_spread.webp',
         imageAlt:
           'صفحتا بروشور شركة PROTRAC Engineering النسخة البيضاء الفاتحة مع صورة حفارات غروب الشمس وونش شوكي أحمر',
-        mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+        mockupUrl: 'assets/opt/protrac_brochure_light_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد لبروشور PROTRAC النسخة الفاتحة مفتوحاً ومطوياً فوق مكتب خشب بلوط طبيعي يُظهر الغلاف والداخل معاً',
         liveUrl: 'assets/aistudio/broch______618859be.pdf',
@@ -1309,10 +1309,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أبيض معقم', hex: '#FFFFFF' },
           { name: 'رمادي تقني', hex: '#334155' },
         ],
-        imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+        imageUrl: 'assets/opt/red_sea_medical_brochure_spread.webp',
         imageAlt:
           'صفحتا بروشور شركة البحر الأحمر لتوريد وصيانة الأجهزة الطبية شامل شعارات المستشفيات و10 أقسام للأجهزة الطبية',
-        mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+        mockupUrl: 'assets/opt/red_sea_medical_brochure_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد لبروشور شركة البحر الأحمر الطبية معروضاً بصورة مطوية ومفتوحة فوق سطح معماري فاتح يُظهر الغلاف والكتالوج الداخلي',
         liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
@@ -1352,10 +1352,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'مرجاني STEAM', hex: '#E76F51' },
           { name: 'أبيض ورق ناصع', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+        imageUrl: 'assets/opt/ucan_academy_brochure_spread.webp',
         imageAlt:
           'صفحتا بروشور أكاديمية UCAN وUCMAS فرع العاشر من رمضان شامل البرامج التعليمية وبطاقات QR والخط الساخن 16145',
-        mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+        mockupUrl: 'assets/opt/ucan_academy_brochure_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد لبروشور أكاديمية UCAN مفتوحاً ومستنداً بزاوية منظورية على طاولة خشبية دافئة يُظهر الواجهتين وخريطة QR',
         liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
@@ -1395,10 +1395,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أزرق تيار', hex: '#0EA5E9' },
           { name: 'أبيض تقني', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+        imageUrl: 'assets/opt/electric_fast_brochure_spread.webp',
         imageAlt:
           'صفحتا بروشور شركة إلكتريك فاست الهندسية لأعمال الكهرباء والتيار الخفيف وسجل المشروعات الحكومية والصناعية',
-        mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+        mockupUrl: 'assets/opt/electric_fast_brochure_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد لبروشور Electric Fast الهندسي في عرض منظوري مائل على سطح خرساني داكن يبرز الغلاف وجداول المشروعات',
         liveUrl: 'assets/aistudio/______________9661c80d.pdf',
@@ -1438,10 +1438,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'قرمزي قلب الرعاية', hex: '#E11D48' },
           { name: 'أبيض سريري', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+        imageUrl: 'assets/opt/requir_med_brochure_spread.webp',
         imageAlt:
           'صفحتا بروشور ريكوير ميد ثلاثي الطي لكارت الرعاية الصحية شامل جدول المستشفيات وفهرس المراكز والمعامل والصيدليات',
-        mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+        mockupUrl: 'assets/opt/requir_med_brochure_mockup.webp',
         mockupAlt:
           'موك أب ثلاثي الأبعاد لبروشور Requir Med ثلاثي الطي بزاوية منظورية تُظهر الغلاف الخارجي المطوي واللوحات الثلاث الداخلية معاً',
         liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
@@ -1481,10 +1481,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أردوازي داكن', hex: '#4B5563' },
           { name: 'ورق كوشيه أبيض', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/algawda_card_flat.png',
+        imageUrl: 'assets/opt/algawda_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت شركة الجودة للنقل ALGAWDA مع بيانات د. أحمد العطاء وباركود QR ومقر العاشر من رمضان',
-        mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+        mockupUrl: 'assets/opt/algawda_card_mockup.webp',
         mockupAlt:
           'موك أب 3D واقعي لكارت الجودة للنقل ALGAWDA يعرض الوجه والظهر فوق سطح أردواز ومعدن مصقول يعكس قطاع اللوجستيات',
         liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
@@ -1524,10 +1524,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'كحلي الشعار', hex: '#1C2434' },
           { name: 'ورق أبيض نقي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+        imageUrl: 'assets/opt/wallstreet_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت أشرف جمال الحداد مدير عام شركة Wall Street Egypt للشحن البحري وشعار المرساة',
-        mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+        mockupUrl: 'assets/opt/wallstreet_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت Wall Street Egypt يعرض الوجه والظهر فوق سطح خشب البلوط والحجر الجيري بإضاءة طبيعية',
         liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
@@ -1567,10 +1567,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أحمر الأعلام', hex: '#D9222A' },
           { name: 'أبيض صافي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+        imageUrl: 'assets/opt/bahayatex_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت بهايا تكس للسجاد والموكيت شامل بيانات فرعي حلب والعاشر من رمضان ولفائف السجاد',
-        mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+        mockupUrl: 'assets/opt/bahayatex_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت بهايا تكس يعرض الوجهين العربي والإنجليزي فوق طاولة ترافرتين مع قماش صوفي كحلي في الاستوديو',
         liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
@@ -1610,10 +1610,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'فضي معدني', hex: '#A6A8AB' },
           { name: 'أبيض مطفي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+        imageUrl: 'assets/opt/elsewedyelectric_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت السويدي للكابلات متضمناً بيانات عصام صالح منصور وباركود الموقع الإلكتروني',
-        mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+        mockupUrl: 'assets/opt/elsewedyelectric_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت السويدي للكابلات يعرض الوجهين على سطح بازلت داكن بتطعيم نحاسي في إضاءة استوديو احترافية',
         liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
@@ -1653,10 +1653,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'رمادي فولاذي', hex: '#6B7280' },
           { name: 'أبيض صافي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/kandil_card_flat.png',
+        imageUrl: 'assets/opt/kandil_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت قنديل مصر يظهر بيانات المبيعات إسلام محمد والظهر القرمزي بالشعار الأبيض',
-        mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+        mockupUrl: 'assets/opt/kandil_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت قنديل مصر يبرز الوجه الأبيض والظهر القرمزي على لوح خرسانة معمارية رمادية',
         liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
@@ -1696,10 +1696,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'أصفر المعرض', hex: '#F8D210' },
           { name: 'أخضر المروج', hex: '#007A3D' },
         ],
-        imageUrl: 'assets/aistudio/mac_card_flat.png',
+        imageUrl: 'assets/opt/mac_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت شركة ماك معرض المدينة مع بيانات العاشر من رمضان وباركود صفحة فيسبوك',
-        mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+        mockupUrl: 'assets/opt/mac_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت شركة ماك معرض المدينة يعرض الوجهين على طاولة عرض خشب بلوط دافئة في الاستوديو',
         liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
@@ -1739,10 +1739,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'فحمي مطفي', hex: '#1C1E1F' },
           { name: 'أبيض رخامي', hex: '#F5F6F7' },
         ],
-        imageUrl: 'assets/aistudio/pure_card_flat.png',
+        imageUrl: 'assets/opt/pure_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت بيور مصر لمستحضرات التجميل شاملاً بيانات محمد الشافعي والطيّات الخضراء الهندسية',
-        mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+        mockupUrl: 'assets/opt/pure_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت بيور مصر PURE يعرض الوجهين على سطح رخام كارارا أبيض في إضاءة استوديو ناعمة',
         liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
@@ -1782,10 +1782,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'رمادي خطي ناعم', hex: '#D1D5DB' },
           { name: 'أبيض قطني صافي', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/snhire_card_flat.png',
+        imageUrl: 'assets/opt/snhire_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت SN HIRE لنيفين ياسر سعد شاملاً المونوجرام المعماري وباركود فيسبوك',
-        mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+        mockupUrl: 'assets/opt/snhire_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت SN HIRE يعرض الوجهين على مكتب حجر أنثراسيت داكن في مكتب استشارات موارد بشرية',
         liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
@@ -1825,17 +1825,146 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'عاجي دافئ', hex: '#F7F3EA' },
           { name: 'أوكريه داكن', hex: '#C98A00' },
         ],
-        imageUrl: 'assets/aistudio/elshams_card_flat.png',
+        imageUrl: 'assets/opt/elshams_card_flat.webp',
         imageAlt:
           'التصميم المسطح لوجهي كارت الشمس الدولية للبلاستيك والاستيراد للمدير التجاري م. مصطفى محمد والظهر بالشعار الخطي',
-        mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+        mockupUrl: 'assets/opt/elshams_card_mockup.webp',
         mockupAlt:
           'موك أب 3D لكارت الشمس الدولية للبلاستيك والاستيراد يعرض الوجهين على طاولة حجر كحلي داكن بتطعيم نحاسي',
         liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
       },
       {
-        id: 'wahib-sundus-ui-web-design',
+        id: 'al-shabrawy-restaurant-business-card',
         indexNumber: '41',
+        title: 'كارت مطعم الشبراوي Sh Shabrawy — مدير التسويق',
+        subtitle: 'تصميم ضيافة بزخارف نباتية قرمزية وشعار بارز — شاهر أبو رستم',
+        client: 'مطاعم الشبراوي (Al Shabrawy Restaurant)',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال مزدوجة الوجهين لسلسلة مطاعم الشبراوي موجّهة لإدارة التسويق، تجمع بين خلفية زخرفية دافئة تتدرج من الوردي الفاتح على الأبيض إلى القرمزي العميق، وتتوسط الفاصل شارة دائرية بيضاء بارزة تحمل رمز الشعلات الثلاث، مع ظهر قرمزي كامل بكتلة Sh shabrawy المحاطة بخطوط بيضاء مزدوجة.',
+        challenge:
+          'الموازنة بين الزخارف العربية الكلاسيكية الوفيرة في الخلفية وبين وضوح أرقام الهاتف وواتساب والبريد الإلكتروني لمدير التسويق.',
+        solution:
+          'تخفيف شفافية الزخارف النباتية على الجهة البيضاء لصالح تباين الخط الكلاسيكي وتوسيط أيقونات الاتصال الحمراء، وربط الجهتين عبر الشريط الأبيض المزدوج المستمر إلى الغلاف القرمزي.',
+        outcome:
+          'بطاقة ضيافة ومطاعم غنية بالتفاصيل والدفء التراثي، معروضة في موك أب 3D فوق طاولة حجر ترافرتين كريمي مع شريط خشب جوز داكن.',
+        role: 'مصمم هوية مطاعم ومطبوعات',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت ضيافة 9 × 5.5 سم وجهين',
+          'بناء خلفية زخرفية متصلة بين الوجهين',
+          'إبراز الشارة الدائرية البيضاء بظل ناعم',
+          'موك أب 3D على رخام ترافرتين دافئ وخشب جوز',
+        ],
+        typographySpec: 'Serif كلاسيكي قرمزي + تباعد حروف واسع',
+        gridSpec: '90 × 55 مم · زخرفة متصلة · CMYK',
+        palette: [
+          { name: 'قرمزي الشبراوي', hex: '#B91C22' },
+          { name: 'مرجاني زخرفي', hex: '#DF5A5E' },
+          { name: 'وردي باستيل ناعم', hex: '#F4D5D6' },
+          { name: 'فحمي نصي', hex: '#1F2937' },
+        ],
+        imageUrl: 'assets/opt/shabrawy_card_flat.webp',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت مطعم الشبراوي لمدير التسويق شاهر أبو رستم والظهر القرمزي المزخرف',
+        mockupUrl: 'assets/opt/shabrawy_card_mockup.webp',
+        mockupAlt:
+          'موك أب 3D لكارت مطعم الشبراوي يعرض الوجهين على طاولة حجر ترافرتين كريمي بإضاءة ضيافة دافئة',
+        liveUrl: 'assets/aistudio/_________0caeab44.pdf',
+      },
+      {
+        id: 'require-med-medical-business-card',
+        indexNumber: '42',
+        title: 'كارت ريكواير ميد Require Med — التوريدات والخدمات الطبية',
+        subtitle: 'تصميم قطاع طبي بوجه أمامي للمبيعات وظهر تفصيلي للخدمات — أ/ محمد السيد',
+        client: 'شركة ريكواير ميد للتوريدات والخدمات الطبية (Require Med)',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'بطاقة أعمال طبية مزدوجة الوجهين لشركة ريكواير ميد للتوريدات والخدمات الطبية، تعتمد على موجتين متداخلتين بالأزرق الطبي والقرمزي وشعار القلب الحاضن، مع توثيق بيانات مدير التسويق أ/ محمد السيد في الأمام وسرد خدمات التأمين الطبي والأجهزة والتمريض المنزلي في الخلف.',
+        challenge:
+          'توصيل أربعة مجالات خدمات طبية دقيقة باللغة العربية إلى جانب المسمى الإنجليزي والشعار ثنائي الألوان دون ازدحام بصري.',
+        solution:
+          'تخصيص نصف الكارت الخلفي الأزرق لقائمة الخدمات الطبية بخط أبيض مريح ومشدود العرض، بينما يتركز الوجه الأمامي على التباين الطبي النظيف لرقم الهاتف وواتساب مدير التسويق.',
+        outcome:
+          'كارت أعمال طبي موثوق وسهل التذكر للأطباء والمستشفيات، معروض في موك أب 3D على كاونتر استقبال كوريان رمادي بلاتيني بإطار ستانلس ستيل.',
+        role: 'مصمم هوية طبية ومطبوعات',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'تصميم كارت خدمات طبية 9 × 5.5 سم وجهين',
+          'بناء الأمواج المتداخلة بالأزرق الطبي والأحمر',
+          'تنسيق قائمة الخدمات الطبية باللغة العربية',
+          'موك أب 3D على كاونتر كوريان عيادي بإطار فولاذي',
+        ],
+        typographySpec: 'عربي طبي واضح ممتد + Sans نظيف',
+        gridSpec: '90 × 55 مم · موجات متقابلة · CMYK',
+        palette: [
+          { name: 'أزرق طبي مشرق', hex: '#2A93D5' },
+          { name: 'تركواز عميق', hex: '#0A6998' },
+          { name: 'أحمر إسعاف', hex: '#E12630' },
+          { name: 'أبيض معقم', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/opt/requiremed_card_flat.webp',
+        imageAlt:
+          'التصميم المسطح لوجهي كارت ريكواير ميد للتوريدات والخدمات الطبية لمدير التسويق محمد السيد وقائمة الخدمات العربية',
+        mockupUrl: 'assets/opt/requiremed_card_mockup.webp',
+        mockupAlt:
+          'موك أب 3D لكارت ريكواير ميد يعرض الوجهين على كاونتر استقبال طبي من الكوريان الرمادي والستانلس ستيل',
+        liveUrl: 'assets/aistudio/__________________________ae117436.pdf',
+      },
+      {
+        id: 'wahib-center-management-business-card',
+        indexNumber: '43',
+        title: 'كروت إدارة مركز وهيب Wahib Center — الكمبيوتر والطباعة والترجمة',
+        subtitle: 'سلسلة كروت الإدارة الثلاثية (فادي وهيب · جورج وهيب · مايكل وهيب) مع ظهر كحلي',
+        client: 'مركز وهيب للكمبيوتر والطباعة والدعاية والترجمة المعتمدة',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'نظام بطاقات أعمال موحد لإدارة مركز وهيب بمدينة العاشر من رمضان (عمارة 13 مجمع عبد المقصود بالأردنية) يشمل ثلاثة قوالب للقيادة (فادي وهيب، جورج وهيب، مايكل وهيب) بنفس الهيكل المعماري الذي يجمع بين شعار الفأرة الخطي لـ «وهيب» وباركود فيسبوك وظهر كحلي داكن بشرائط برتقالية وزرقاء مائلة.',
+        challenge:
+          'توحيد ثلاث بطاقات قيادية بأرقام هواتف مختلفة ضمن قالب طباعي واحد يختصر كافة التخصصات (الكمبيوتر، الطباعة، الدعاية والإعلان، الترجمة المعتمدة) مع باركود فيسبوك مباشر.',
+        solution:
+          'تصميم قاعدة داكنة متموجة أسفل الوجه الأمامي تحتضن باركود فيسبوك وشريط العنوان الأزرق المائل، مع الحفاظ على ثبات المساحة البيضاء العليا للاسم والاتصال والوجه الخلفي الموحد داكن اللوحة.',
+        outcome:
+          'ملف طباعة احترافي متكامل من 6 صفحات جاهز للإنتاج الأوفست لثلاث شخصيات إدارية، معروض في موك أب 3D فوق مكتب استوديو خشب دافئ بقضيب صلب كحلي.',
+        role: 'مصمم هوية وهندسة ما قبل الطباعة',
+        tools: 'Adobe Illustrator · Prepress 6-Page PDF · Photoshop',
+        deliverables: [
+          'نظام كارت إدارة 9 × 5.5 سم لـ 3 مديرين (فادي، جورج، مايكل وهيب)',
+          'شعار مركز وهيب الخطي المدمج برمز الفأرة',
+          'باركود فيسبوك وشريط العنوان المائل في الأردنية',
+          'موك أب 3D على طاولة استوديو طباعة خشبية',
+        ],
+        typographySpec: 'خط وهيب المخصص + Sans هندسي للأرقام',
+        gridSpec: '90 × 55 مم · 6 صفحات متقابلة (3 أسماء) · CMYK',
+        palette: [
+          { name: 'كحلي ليلي عميق', hex: '#1E2638' },
+          { name: 'أزرق وهيب', hex: '#0D5CAB' },
+          { name: 'برتقالي كهرماني', hex: '#F59E0B' },
+          { name: 'أبيض ورق طباعة', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/opt/wahib_card_flat.webp',
+        imageAlt:
+          'التصميم المسطح لكارت إدارة مركز وهيب (فادي وجورج ومايكل وهيب) شاملاً باركود فيسبوك والظهر الكحلي للخدمات',
+        mockupUrl: 'assets/opt/wahib_card_mockup.webp',
+        mockupAlt:
+          'موك أب 3D لكارت إدارة مركز وهيب يعرض الوجهين على طاولة استوديو طباعة من الخشب الدافئ والفولاذ الكحلي',
+        liveUrl: 'assets/aistudio/wahib_card_7b570725.pdf',
+      },
+      {
+        id: 'wahib-sundus-ui-web-design',
+        indexNumber: '44',
         title: 'واجهات UI/UX وأنظمة العرض الرقمية',
         subtitle: 'موقع مركز وهيب 2026 ونظام تقارير الإنتاج لمصنع سندس',
         client: 'مركز وهيب · مصنع سندس للسجاد',
@@ -1867,13 +1996,13 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'إطار كربوني', hex: '#131B29' },
           { name: 'أبيض عرض', hex: '#F8FAFC' },
         ],
-        imageUrl: 'src/assets/images/bento_digital_hud_1796497807113.jpg',
+        imageUrl: 'assets/opt/bento_digital_hud_1796497807113.webp',
         imageAlt: 'شاشة مكتبية عريضة تعرض واجهة نظام بيانات ورسوم هندسية رقمية',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
         id: 'youssef-vector-grid-specimen',
-        indexNumber: '42',
+        indexNumber: '45',
         title: 'لوحة المعايرة الهندسية — استوديو يوسف',
         subtitle: 'نموذج فيكتور تفاعلي مستلهم من المدارات الفضائية والشبكات التصميمية',
         client: 'النظام الشخصي · يوسف السيد',
@@ -1948,10 +2077,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Светящийся циан', hex: '#38BDF8' },
           { name: 'Чистый белый', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/4_9c67152b.png',
+        imageUrl: 'assets/opt/4_9c67152b.webp',
         imageAlt:
           'Постер для соцсетей Wahib Center о курсах программирования и ИИ для подростков 8-16 лет',
-        mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+        mockupUrl: 'assets/opt/social_mockup_01_wahib_ai_juniors.webp',
         mockupAlt:
           'Мокап поста Instagram аккаунта Wahib Center с кампанией курсов ИИ для подростков на тёмном студийном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -1991,10 +2120,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Фирменный синий', hex: '#0057A8' },
           { name: 'Белая мелованная', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/9_b249ceaf.png',
+        imageUrl: 'assets/opt/9_b249ceaf.webp',
         imageAlt:
           'Рекламный постер Wahib Center со спецпредложением на офсетные визитки и мокапом карточек',
-        mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+        mockupUrl: 'assets/opt/social_mockup_02_wahib_offset_cards.webp',
         mockupAlt:
           'Мокап публикации Facebook страницы Wahib Center с промо-акцией на офсетные визитки на светлом студийном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2034,10 +2163,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'CMYK Маджента', hex: '#EC008C' },
           { name: 'Янтарный Wahib', hex: '#F59E0B' },
         ],
-        imageUrl: 'assets/aistudio/2_ef998940.png',
+        imageUrl: 'assets/opt/2_ef998940.webp',
         imageAlt:
           'Рекламный постер Wahib Center со всплеском красок CMYK и летящей полиграфией',
-        mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+        mockupUrl: 'assets/opt/social_mockup_03_wahib_cmyk_vision.webp',
         mockupAlt:
           'Мокап поста Instagram для Wahib Center с визуалом CMYK-печати и дизайна на тёмном фоне',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2077,10 +2206,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Синий бензин', hex: '#0F4C81' },
           { name: 'Кремовая бумага', hex: '#F1EDE6' },
         ],
-        imageUrl: 'assets/aistudio/3_e9949e8c.png',
+        imageUrl: 'assets/opt/3_e9949e8c.webp',
         imageAlt:
           'Постер Wahib Center с тёмной полиграфией, медным тиснением и геометрическими конвертами',
-        mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+        mockupUrl: 'assets/opt/social_mockup_04_wahib_copper_foil.webp',
         mockupAlt:
           'Мокап поста Instagram аккаунта Wahib Center с премиальной полиграфией и медным тиснением',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2120,10 +2249,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Янтарный акцент', hex: '#E08B1B' },
           { name: 'Белая бумага', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/5_7e5c4878.png',
+        imageUrl: 'assets/opt/5_7e5c4878.webp',
         imageAlt:
           'Постер Wahib Center с комплектом синей деловой полиграфии, папок и визиток',
-        mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+        mockupUrl: 'assets/opt/social_mockup_05_wahib_royal_blue.webp',
         mockupAlt:
           'Мокап поста Facebook для Wahib Center с корпоративным пакетом синей деловой полиграфии',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2163,10 +2292,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Тёплая охра', hex: '#D6B87A' },
           { name: 'Белый лист', hex: '#F1F5F9' },
         ],
-        imageUrl: 'assets/aistudio/1_d585e56e.jpg',
+        imageUrl: 'assets/opt/1_d585e56e.webp',
         imageAlt:
           'Рекламный постер Wahib Center с выразительным фотомонтажом о скорости печати',
-        mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+        mockupUrl: 'assets/opt/social_mockup_06_wahib_express.webp',
         mockupAlt:
           'Мокап публикации Facebook страницы Wahib Center с креативом о скорости полиграфии',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2206,10 +2335,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Голубой неон', hex: '#38BDF8' },
           { name: 'Белый интерфейс', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/8_be2bff9e.png',
+        imageUrl: 'assets/opt/8_be2bff9e.webp',
         imageAlt:
           'Постер Wahib Center для курса веб-дизайна и разработки с ноутбуком и интерфейсом дашборда',
-        mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+        mockupUrl: 'assets/opt/social_mockup_07_wahib_web_dev.webp',
         mockupAlt:
           'Мокап поста Instagram аккаунта Wahib Center для курса веб-разработки и ИИ',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2249,10 +2378,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Графитовый футер', hex: '#1E293B' },
           { name: 'Чистый белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/6_6c985d69.png',
+        imageUrl: 'assets/opt/6_6c985d69.webp',
         imageAlt:
           'Постер Wahib Center с сеткой из 4 курсов: ICDL, английский, программирование для детей и монтаж Premiere',
-        mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+        mockupUrl: 'assets/opt/social_mockup_08_wahib_courses_grid.webp',
         mockupAlt:
           'Мокап публикации Facebook страницы Wahib Center с комплексной сеткой учебных курсов',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2292,10 +2421,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Янтарный CTA', hex: '#F59E0B' },
           { name: 'Яркий белый', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/7_a6e9c624.png',
+        imageUrl: 'assets/opt/7_a6e9c624.webp',
         imageAlt:
           'Рекламный постер Wahib Center с диагональным сплитом для курсов программирования 18+',
-        mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+        mockupUrl: 'assets/opt/social_mockup_09_wahib_adult_coding.webp',
         mockupAlt:
           'Мокап поста Instagram аккаунта Wahib Center с кампанией программирования для взрослых 18+',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -2335,10 +2464,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Ночной флот', hex: '#06101E' },
           { name: 'Светящийся циан', hex: '#38BDF8' },
         ],
-        imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
+        imageUrl: 'assets/opt/____________43a2c39e.webp',
         imageAlt:
           'Рекламный постер образовательного центра Al-Mostaqbal для преподавателя Сабах Солиман',
-        mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+        mockupUrl: 'assets/opt/social_mockup_10_mostaqbal_sabah.webp',
         mockupAlt:
           'Мокап поста Facebook образовательного центра Al-Mostaqbal для преподавателя Сабах Солиман',
       },
@@ -2377,10 +2506,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Синий логотип', hex: '#0057A8' },
           { name: 'Футер ночной', hex: '#06101E' },
         ],
-        imageUrl: 'assets/aistudio/___________db816175.png',
+        imageUrl: 'assets/opt/___________db816175.webp',
         imageAlt:
           'Рекламный постер центра Al-Mostaqbal для преподавателя английского языка Тарека Дауда',
-        mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+        mockupUrl: 'assets/opt/social_mockup_11_mostaqbal_tarek.webp',
         mockupAlt:
           'Мокап поста Facebook центра Al-Mostaqbal для преподавателя английского Тарека Дауда',
       },
@@ -2419,10 +2548,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Ночной футер', hex: '#06101E' },
           { name: 'Неон циан', hex: '#38BDF8' },
         ],
-        imageUrl: 'assets/aistudio/7_8883257f.png',
+        imageUrl: 'assets/opt/7_8883257f.webp',
         imageAlt:
           'Групповой постер центра Al-Mostaqbal с четырьмя преподавателями физики, арабского, шариата и философии',
-        mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+        mockupUrl: 'assets/opt/social_mockup_12_mostaqbal_quartet_1.webp',
         mockupAlt:
           'Мокап публикации Facebook центра Al-Mostaqbal с первым групповым постером преподавателей',
       },
@@ -2461,10 +2590,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Тёмный футер', hex: '#06101E' },
           { name: 'Чистый белый', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/6_261eb10b.png',
+        imageUrl: 'assets/opt/6_261eb10b.webp',
         imageAlt:
           'Второй групповой постер центра Al-Mostaqbal с преподавателями арабского, физики, психологии и биологии',
-        mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+        mockupUrl: 'assets/opt/social_mockup_13_mostaqbal_quartet_2.webp',
         mockupAlt:
           'Мокап публикации Facebook центра Al-Mostaqbal со вторым групповым постером преподавателей',
       },
@@ -2502,7 +2631,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Серебро фольги', hex: '#CBD5E1' },
           { name: 'Глубокий чёрный', hex: '#07090E' },
         ],
-        imageUrl: 'src/assets/images/bento_identity_orbital_1796497806870.jpg',
+        imageUrl: 'assets/opt/bento_identity_orbital_1796497806870.webp',
         imageAlt: 'Фирменный стиль на тёмном сланце с серебряным тиснением и циановой сеткой',
       },
       {
@@ -2540,10 +2669,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Чистый белый', hex: '#FFFFFF' },
           { name: 'Тёплый контур', hex: '#C85A32' },
         ],
-        imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
+        imageUrl: 'assets/opt/one_gym_banner_preview.webp',
         imageAlt:
           'Широкоформатный наружный баннер ONE GYM в красно-чёрной палитре с двумя атлетами и телефоном тренера',
-        mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+        mockupUrl: 'assets/opt/one_gym_banner_mockup.webp',
         mockupAlt:
           'Реалистичный фасадный мокап баннера ONE GYM, закреплённого над входом в современный фитнес-клуб',
         liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
@@ -2583,10 +2712,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Песочный румянец', hex: '#DEC1A3' },
           { name: 'Ботанический туман', hex: '#C8D0C5' },
         ],
-        imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
+        imageUrl: 'assets/opt/soul_flow_banner_preview.webp',
         imageAlt:
           'Баннер мероприятия Soul Flow Wellness Day с акварельными цветами, символикой йоги и QR-кодом Instagram',
-        mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+        mockupUrl: 'assets/opt/soul_flow_banner_mockup.webp',
         mockupAlt:
           'Реалистичный мокап пресс-волла Soul Flow Wellness Day на уличной ферменной сцене среди оливковых деревьев',
         liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
@@ -2626,10 +2755,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Тёплый дуб', hex: '#7A5A3A' },
           { name: 'Светлая терракота', hex: '#EFE0D5' },
         ],
-        imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
+        imageUrl: 'assets/opt/modern_islamic_board_preview.webp',
         imageAlt:
           'Архитектурный презентационный планшет Modern Islamic Style с разрезами, планами и цветовой палитрой',
-        mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+        mockupUrl: 'assets/opt/modern_islamic_board_mockup.webp',
         mockupAlt:
           'Реалистичный мокап архитектурного планшета Modern Islamic Style на деревянном мольберте в освещённой галерее',
         liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
@@ -2669,10 +2798,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Стеклянный голубой', hex: '#5893B0' },
           { name: 'Архитектурный белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+        imageUrl: 'assets/opt/almohandes_engineering_banner_preview.webp',
         imageAlt:
           'Широкоформатный баннер Al-Mohandes Engineering с волновой сливовой графикой и стеклянным небоскрёбом',
-        mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+        mockupUrl: 'assets/opt/almohandes_engineering_banner_mockup.webp',
         mockupAlt:
           'Реалистичный уличный мокап фасадной вывески Al-Mohandes Engineering над входом в современное офисное здание',
         liveUrl: 'assets/aistudio/______________0e113b37.pdf',
@@ -2712,10 +2841,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Графитовый текст', hex: '#111827' },
           { name: 'Тёплый кремовый', hex: '#FFFDF5' },
         ],
-        imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+        imageUrl: 'assets/opt/tama_language_day_banner_preview.webp',
         imageAlt:
           'Вертикальный баннер Международного дня языка тама 28 октября 2026 с флагом, книгами и городским пейзажем',
-        mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+        mockupUrl: 'assets/opt/tama_language_day_banner_mockup.webp',
         mockupAlt:
           'Реалистичный мокап вертикального баннера Дня языка тама на уличной стойке на солнечной городской площади',
         liveUrl: 'assets/aistudio/_______42141a9c.pdf',
@@ -2755,10 +2884,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Морское золото', hex: '#D4AF37' },
           { name: 'Жемчужный белый', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+        imageUrl: 'assets/opt/morgana_seafood_banner_preview.webp',
         imageAlt:
           'Фасадный баннер 2.5 на 3.5 м ресторана Morgana Bahariya с логотипом-рыбой, золотым мрамором и блюдами из морепродуктов',
-        mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+        mockupUrl: 'assets/opt/morgana_seafood_banner_mockup.webp',
         mockupAlt:
           'Реалистичный вечерний фасадный мокап гигантского баннера ресторана Morgana Bahariya над входом с подсветкой',
         liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
@@ -2797,7 +2926,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Архивное серебро', hex: '#E2E8F0' },
           { name: 'Бетонный серый', hex: '#475569' },
         ],
-        imageUrl: 'src/assets/images/bento_poster_telemetry_1796497806194.jpg',
+        imageUrl: 'assets/opt/bento_poster_telemetry_1796497806194.webp',
         imageAlt: 'Выставочный графический постер на бетонной стене с орбитальными кругами',
       },
       {
@@ -2834,7 +2963,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Карбон', hex: '#27272A' },
           { name: 'Чистый белый', hex: '#F1F5F9' },
         ],
-        imageUrl: 'src/assets/images/bento_textile_geometry_1796497807770.jpg',
+        imageUrl: 'assets/opt/bento_textile_geometry_1796497807770.webp',
         imageAlt: 'Тёмный геометрический текстиль в буклете с титановой планкой и штангенциркулем',
       },
       {
@@ -2871,7 +3000,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Графитовый', hex: '#27272A' },
           { name: 'Светлый металл', hex: '#CBD5E1' },
         ],
-        imageUrl: 'src/assets/images/bento_editorial_monograph_1796497806527.jpg',
+        imageUrl: 'assets/opt/bento_editorial_monograph_1796497806527.webp',
         imageAlt: 'Открытая книга с архитектурными чертежами на металлическом столе',
       },
       {
@@ -2908,7 +3037,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Матовый акрил', hex: '#94A3B8' },
           { name: 'Холодный свет', hex: '#E0F2FE' },
         ],
-        imageUrl: 'src/assets/images/bento_packaging_acrylic_1796497807285.jpg',
+        imageUrl: 'assets/opt/bento_packaging_acrylic_1796497807285.webp',
         imageAlt: 'Чёрная и акриловая упаковка рядом со световым коробом с циановой подсветкой',
       },
       {
@@ -2946,10 +3075,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Фарм-графит', hex: '#1E293B' },
           { name: 'Облачный белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+        imageUrl: 'assets/opt/baby_vit_pro_dieline_preview.webp',
         imageAlt:
           'Плоская развёртка Die-Line упаковки Baby vit Pro 27 × 27 см с линиями резки, биговки и макетом на двух языках',
-        mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+        mockupUrl: 'assets/opt/baby_vit_pro_pharmacy_mockup.webp',
         mockupAlt:
           'Реалистичный 3D-мокап закрытых коробок Baby vit Pro с арабской и английской сторон на мраморной стойке аптеки',
         liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
@@ -2989,10 +3118,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Янтарный отлив', hex: '#9A3412' },
           { name: 'Технический белый', hex: '#F8FAFC' },
         ],
-        imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+        imageUrl: 'assets/opt/protrac_brochure_dark_spread.webp',
         imageAlt:
           'Обе страницы тёмной индустриальной брошюры PROTRAC Engineering с компрессором, списком услуг и погрузчиком',
-        mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+        mockupUrl: 'assets/opt/protrac_brochure_dark_mockup.webp',
         mockupAlt:
           '3D-мокап в перспективе тёмной брошюры PROTRAC на сланцевом столе с согнутой обложкой и раскрытым разворотом',
         liveUrl: 'assets/aistudio/broch______6d592288.pdf',
@@ -3032,10 +3161,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Красный погрузчик', hex: '#DC2626' },
           { name: 'Графитовый чёрный', hex: '#111827' },
         ],
-        imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+        imageUrl: 'assets/opt/protrac_brochure_light_spread.webp',
         imageAlt:
           'Обе страницы светлой белой брошюры PROTRAC Engineering с техникой на закате и красным вилочным погрузчиком',
-        mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+        mockupUrl: 'assets/opt/protrac_brochure_light_mockup.webp',
         mockupAlt:
           '3D-мокап светлой брошюры PROTRAC на дубовом столе, показывающий одновременно согнутую обложку и внутренний разворот',
         liveUrl: 'assets/aistudio/broch______618859be.pdf',
@@ -3075,10 +3204,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Стерильный белый', hex: '#FFFFFF' },
           { name: 'Технический сланец', hex: '#334155' },
         ],
-        imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+        imageUrl: 'assets/opt/red_sea_medical_brochure_spread.webp',
         imageAlt:
           'Обе страницы брошюры Red Sea Medical со списком больниц, мировых брендов и 10 категориями медицинского оборудования',
-        mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+        mockupUrl: 'assets/opt/red_sea_medical_brochure_mockup.webp',
         mockupAlt:
           '3D-мокап брошюры Red Sea Medical на светлой каменной столешнице со стоящей обложкой и раскрытым каталогом техники',
         liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
@@ -3118,10 +3247,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Коралловый STEAM', hex: '#E76F51' },
           { name: 'Бумажный белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+        imageUrl: 'assets/opt/ucan_academy_brochure_spread.webp',
         imageAlt:
           'Обе полосы брошюры UCAN Academy и UCMAS с описанием 11 учебных курсов, сеткой QR-кодов и номером 16145',
-        mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+        mockupUrl: 'assets/opt/ucan_academy_brochure_mockup.webp',
         mockupAlt:
           '3D-мокап брошюры UCAN Academy в перспективе на тёплом дубовом столе с одновременным видом лицевой и оборотной полос',
         liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
@@ -3161,10 +3290,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Электрический голубой', hex: '#0EA5E9' },
           { name: 'Технический белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+        imageUrl: 'assets/opt/electric_fast_brochure_spread.webp',
         imageAlt:
           'Две полосы брошюры инженерной компании Electric Fast с перечнем электроработ, слаботочных систем и портфелем заводов',
-        mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+        mockupUrl: 'assets/opt/electric_fast_brochure_mockup.webp',
         mockupAlt:
           '3D-мокап брошюры Electric Fast в ракурсе на тёмной бетонной поверхности с видом обложки и списка проектов',
         liveUrl: 'assets/aistudio/______________9661c80d.pdf',
@@ -3204,10 +3333,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Кардио-кармин', hex: '#E11D48' },
           { name: 'Клинический белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+        imageUrl: 'assets/opt/requir_med_brochure_spread.webp',
         imageAlt:
           'Разворот трёхстворчатой брошюры Requir Med со списком 7 больниц, макетом карты и каталогом клиник, лабораторий и аптек',
-        mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+        mockupUrl: 'assets/opt/requir_med_brochure_mockup.webp',
         mockupAlt:
           '3D-мокап трёхстворчатого лифлета Requir Med, демонстрирующий сложенную обложку и раскрытый 3-колоночный разворот',
         liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
@@ -3247,10 +3376,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Логистический серый', hex: '#4B5563' },
           { name: 'Белый картон', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/algawda_card_flat.png',
+        imageUrl: 'assets/opt/algawda_card_flat.webp',
         imageAlt:
           'Плоская развёртка лицевой и оборотной сторон визитки ALGAWDA Transportation Services с контактами CEO и QR-кодом',
-        mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+        mockupUrl: 'assets/opt/algawda_card_mockup.webp',
         mockupAlt:
           'Реалистичный 3D-мокап двусторонней визитки ALGAWDA на тёмном сланце и шлифованном металле',
         liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
@@ -3290,10 +3419,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Тёмный флот', hex: '#1C2434' },
           { name: 'Чистый белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+        imageUrl: 'assets/opt/wallstreet_card_flat.webp',
         imageAlt:
           'Плоская развёртка двух сторон визитки Wall Street Egypt для Ашрафа Гамаля Эль-Хаддада с морским якорем WSE',
-        mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+        mockupUrl: 'assets/opt/wallstreet_card_mockup.webp',
         mockupAlt:
           'Реалистичный 3D-мокап визитки Wall Street Egypt с обеих сторон на тёплой дубовой поверхности',
         liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
@@ -3333,10 +3462,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Акцент флага', hex: '#D9222A' },
           { name: 'Белый матовый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+        imageUrl: 'assets/opt/bahayatex_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки BAHAYATEX с адресами фабрик в Сирии и Египте и рулонами ковров',
-        mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+        mockupUrl: 'assets/opt/bahayatex_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки BAHAYATEX на травертиновом столе шоурума рядом со сложенной синей тканью',
         liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
@@ -3376,10 +3505,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Серебристая сталь', hex: '#A6A8AB' },
           { name: 'Мелованный белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+        imageUrl: 'assets/opt/elsewedyelectric_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки Elsewedy Cables с контактами Эссама Салеха Мансура и QR-кодом сайта',
-        mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+        mockupUrl: 'assets/opt/elsewedyelectric_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки Elsewedy Cables на тёмной базальтовой поверхности с медным акцентом',
         liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
@@ -3419,10 +3548,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Стальной серый', hex: '#6B7280' },
           { name: 'Чистый белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/kandil_card_flat.png',
+        imageUrl: 'assets/opt/kandil_card_flat.webp',
         imageAlt:
           'Развёртка визитки Kandil Egypt: лицевая сторона с данными Ислама Мохамеда и сплошной алый оборот с логотипом',
-        mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+        mockupUrl: 'assets/opt/kandil_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки Kandil Egypt с белой лицевой и алой оборотной сторонами на архитектурном бетоне',
         liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
@@ -3462,10 +3591,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Золотой акцент', hex: '#F8D210' },
           { name: 'Изумрудный штрих', hex: '#007A3D' },
         ],
-        imageUrl: 'assets/aistudio/mac_card_flat.png',
+        imageUrl: 'assets/opt/mac_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки MAC Carpet с адресом шоурума в 10th of Ramadan и QR-кодом Facebook',
-        mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+        mockupUrl: 'assets/opt/mac_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки шоурума MAC Carpet на светлой дубовой столешнице шоурума',
         liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
@@ -3505,10 +3634,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Матовый уголь', hex: '#1C1E1F' },
           { name: 'Белый мрамор', hex: '#F5F6F7' },
         ],
-        imageUrl: 'assets/aistudio/pure_card_flat.png',
+        imageUrl: 'assets/opt/pure_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки PURE Masr Cosmetics с контактами Мохамеда Эль-Шафаея и зелёными гранями',
-        mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+        mockupUrl: 'assets/opt/pure_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки PURE Masr Cosmetics на матовом белом мраморе Каррара в мягком студийном свете',
         liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
@@ -3548,10 +3677,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Хромовая линия', hex: '#D1D5DB' },
           { name: 'Чистый белый', hex: '#FFFFFF' },
         ],
-        imageUrl: 'assets/aistudio/snhire_card_flat.png',
+        imageUrl: 'assets/opt/snhire_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки SN HIRE для Невен Яссер Саад с монограммой и QR-кодом',
-        mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+        mockupUrl: 'assets/opt/snhire_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки SN HIRE на тёмном антрацитовом сланцевом столе консалтингового офиса',
         liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
@@ -3591,17 +3720,146 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Тёплый кремовый', hex: '#F7F3EA' },
           { name: 'Тёмная охра', hex: '#C98A00' },
         ],
-        imageUrl: 'assets/aistudio/elshams_card_flat.png',
+        imageUrl: 'assets/opt/elshams_card_flat.webp',
         imageAlt:
           'Развёртка лицевой и оборотной сторон визитки Elshams International для инж. Мостафы Мохамеда и каллиграфическим оборотом',
-        mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+        mockupUrl: 'assets/opt/elshams_card_mockup.webp',
         mockupAlt:
           '3D-мокап визитки Elshams International for Plastic and Import на тёмно-синем камне с латунной планкой',
         liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
       },
       {
-        id: 'wahib-sundus-ui-web-design',
+        id: 'al-shabrawy-restaurant-business-card',
         indexNumber: '41',
+        title: 'Визитка ресторана Al Shabrawy — Маркетинг-директор',
+        subtitle: 'Ресторанная айдентика с бордовым орнаментом и рельефной эмблемой (Шахер Абу Ростом)',
+        client: 'Al Shabrawy Restaurant',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя ресторанная визитка сети Al Shabrawy для директора по маркетингу: деликатный растительный орнамент переходит из светлого кремово-розового поля в глубокий кармин через круглый медальон с эмблемой пламени, а оборот полностью решён в насыщенном бордовом цвете с надписью Sh shabrawy.',
+        challenge:
+          'Совместить богатый декоративный орнамент гостеприимства с безупречной читаемостью телефонов, WhatsApp и электронной почты.',
+        solution:
+          'Приглушённая пастельная подложка на белой части сохраняет высокий контраст антиквенной типографики и красных пиктограмм, а двойные белые линии связывают обе стороны.',
+        outcome:
+          'Выразительная тёплая визитка для сферы HoReCa, поданная в 3D-мокапе на плите из кремового травертина с ореховой планкой.',
+        role: 'Дизайнер ресторанной полиграфии',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя визитка ресторана 90 × 55 мм',
+          'Бесшовный орнамент и двойная рамка стыка',
+          'Объёмная тень под круглой эмблемой пламени',
+          '3D-мокап на тёплом травертине с ореховой вставкой',
+        ],
+        typographySpec: 'Классическая антиква + разрежённый капс',
+        gridSpec: '90 × 55 мм · Сквозной орнамент · CMYK',
+        palette: [
+          { name: 'Бордовый Shabrawy', hex: '#B91C22' },
+          { name: 'Коралловый орнамент', hex: '#DF5A5E' },
+          { name: 'Нежный розовый', hex: '#F4D5D6' },
+          { name: 'Глубокий графит', hex: '#1F2937' },
+        ],
+        imageUrl: 'assets/opt/shabrawy_card_flat.webp',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки ресторана Al Shabrawy для Шахера Абу Ростома и бордовый оборот',
+        mockupUrl: 'assets/opt/shabrawy_card_mockup.webp',
+        mockupAlt:
+          '3D-мокап визитки Al Shabrawy на тёплой травертиновой столешнице ресторанного зала',
+        liveUrl: 'assets/aistudio/_________0caeab44.pdf',
+      },
+      {
+        id: 'require-med-medical-business-card',
+        indexNumber: '42',
+        title: 'Визитка Require Med — Медицинское оборудование и услуги',
+        subtitle: 'Медицинский дизайн с волнами и перечнем услуг на обороте (Мохамед Эль-Сайед)',
+        client: 'Require Med for Medical Services',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Двусторонняя визитка медицинской компании Require Med (поставка оборудования, страхование и патронаж на дому): символ сердца RM в заботливых руках, динамичные голубые и алые волны, контакты директора по маркетингу спереди и структурированный список услуг на арабском языке на обороте.',
+        challenge:
+          'Разместить перечень из четырёх медицинских направлений на арабском языке рядом с двуязычной эмблемой, сохранив ощущение стерильной чистоты.',
+        solution:
+          'Отделение правой синей зоны под чёткий белый перечень услуг на обороте и чистая белая вёрстка телефона и WhatsApp на лицевой стороне.',
+        outcome:
+          'Доверительная медицинская визитка для работы с клиниками и врачами, поданная в 3D-мокапе на стойке из платинового кориана со стальным кантом.',
+        role: 'Дизайнер медицинской айдентики',
+        tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+        deliverables: [
+          'Двусторонняя медицинская визитка 90 × 55 мм',
+          'Пересекающиеся волны в сине-алой палитре',
+          'Арабский блок медицинских направлений на обороте',
+          '3D-мокап на стойке ресепшена из матового кориана',
+        ],
+        typographySpec: 'Вытянутый арабский гротеск + чистый Sans',
+        gridSpec: '90 × 55 мм · Волновое зонирование · CMYK',
+        palette: [
+          { name: 'Медицинский голубой', hex: '#2A93D5' },
+          { name: 'Глубокий петроль', hex: '#0A6998' },
+          { name: 'Акцент скорой помощи', hex: '#E12630' },
+          { name: 'Стерильный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/opt/requiremed_card_flat.webp',
+        imageAlt:
+          'Развёртка лицевой и оборотной сторон визитки Require Med с контактами Мохамеда Эль-Сайеда и перечнем услуг',
+        mockupUrl: 'assets/opt/requiremed_card_mockup.webp',
+        mockupAlt:
+          '3D-мокап визитки Require Med на серой матовой стойке клиники с металлической окантовкой',
+        liveUrl: 'assets/aistudio/__________________________ae117436.pdf',
+      },
+      {
+        id: 'wahib-center-management-business-card',
+        indexNumber: '43',
+        title: 'Визитки руководства Wahib Center — Печать, IT и перевод',
+        subtitle: 'Серия из 3 именных карт руководителей (Фади, Джордж, Майкл Вахиб) с тёмным оборотом',
+        client: 'Wahib Center — Computers, Printing, Advertising & Translation',
+        year: '2026',
+        category: 'brand-identity',
+        categoryLabel: catLabel('brand-identity'),
+        bentoSlot: 'panoramic',
+        containArtwork: true,
+        summary:
+          'Многоименная серия корпоративных визиток руководства центра Wahib (10th of Ramadan City, комплекс Абдель Максуд, д. 13), объединяющая карты Фади, Джорджа и Майкла Вахиб: фирменная каллиграфия с компьютерной мышью, QR-код Facebook, плашка адреса и глубокий графитовый оборот с перечнем услуг.',
+        challenge:
+          'Собрать три персональные карты руководства в единый допечатный макет, отражающий четыре направления центра: IT, полиграфию, рекламу и заверенный перевод.',
+        solution:
+          'Обтекаемый нижний тёмно-синий блок держит QR-код и скошенную плашку адреса, освобождая верхнее белое поле для имени и логотипа, а оборот закреплён общим макетом услуг.',
+        outcome:
+          'Готовый 6-страничный тиражный PDF для офсетной печати трёх комплектов визиток, представленный в 3D-мокапе на дубовом столе дизайн-студии.',
+        role: 'Дизайнер айдентики и допечатной подготовки',
+        tools: 'Adobe Illustrator · Prepress 6-Page PDF · Photoshop',
+        deliverables: [
+          'Серийная система визиток 90 × 55 мм для 3 руководителей',
+          'Фирменная каллиграфия Wahib с компьютерной мышью',
+          'Интеграция Facebook QR и плашки адреса филиала',
+          '3D-мокап на светлом дубовом столе полиграфической студии',
+        ],
+        typographySpec: 'Авторская каллиграфия Wahib + технический Sans',
+        gridSpec: '90 × 55 мм · 6-страничный тираж (3 имени) · CMYK',
+        palette: [
+          { name: 'Ночной индиго', hex: '#1E2638' },
+          { name: 'Фирменный синий', hex: '#0D5CAB' },
+          { name: 'Янтарный акцент', hex: '#F59E0B' },
+          { name: 'Офсетный белый', hex: '#FFFFFF' },
+        ],
+        imageUrl: 'assets/opt/wahib_card_flat.webp',
+        imageAlt:
+          'Развёртка визитки руководства Wahib Center (Фади, Джордж, Майкл Вахиб) с QR-кодом и тёмным оборотом услуг',
+        mockupUrl: 'assets/opt/wahib_card_mockup.webp',
+        mockupAlt:
+          '3D-мокап визитки Wahib Center на деревянном столе студии печати с синей стальной планкой',
+        liveUrl: 'assets/aistudio/wahib_card_7b570725.pdf',
+      },
+      {
+        id: 'wahib-sundus-ui-web-design',
+        indexNumber: '44',
         title: 'UI/UX и цифровые системы бренда',
         subtitle: 'Профиль Wahib 2026 и система отчётности Sundus',
         client: 'Wahib Center · Sundus Carpet Factory',
@@ -3633,13 +3891,13 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
           { name: 'Карбоновая панель', hex: '#131B29' },
           { name: 'Белый экран', hex: '#F8FAFC' },
         ],
-        imageUrl: 'src/assets/images/bento_digital_hud_1796497807113.jpg',
+        imageUrl: 'assets/opt/bento_digital_hud_1796497807113.webp',
         imageAlt: 'Широкоформатный монитор с интерфейсом космической телеметрии и векторными схемами',
         liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
       },
       {
         id: 'youssef-vector-grid-specimen',
-        indexNumber: '42',
+        indexNumber: '45',
         title: 'Студия Юссефа — Векторная сетка',
         subtitle: 'Интерактивный чертёж в эстетике космоса и инженерии',
         client: 'Авторская система · Юссеф Эль-Сайед',
@@ -3713,10 +3971,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Circuit Cyan', hex: '#38BDF8' },
         { name: 'Headline White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/4_9c67152b.png',
+      imageUrl: 'assets/opt/4_9c67152b.webp',
       imageAlt:
         'Social media poster designed for Wahib Computer Center promoting Juniors AI and Programming courses',
-      mockupUrl: 'assets/aistudio/social_mockup_01_wahib_ai_juniors.png',
+      mockupUrl: 'assets/opt/social_mockup_01_wahib_ai_juniors.webp',
       mockupAlt:
         'Instagram feed post mockup for @wahib.center showcasing the Juniors AI & Programming poster on a matte slate surface',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3756,10 +4014,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Wahib Royal Blue', hex: '#0057A8' },
         { name: 'Coated Stock White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/9_b249ceaf.png',
+      imageUrl: 'assets/opt/9_b249ceaf.webp',
       imageAlt:
         'Social media promotional poster for Wahib Computer Center featuring offset business card print mockups',
-      mockupUrl: 'assets/aistudio/social_mockup_02_wahib_offset_cards.png',
+      mockupUrl: 'assets/opt/social_mockup_02_wahib_offset_cards.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Wahib Computer Center showcasing the offset business card promo on a calm limestone surface',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3799,10 +4057,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Process Magenta', hex: '#EC008C' },
         { name: 'Wahib Amber', hex: '#F59E0B' },
       ],
-      imageUrl: 'assets/aistudio/2_ef998940.png',
+      imageUrl: 'assets/opt/2_ef998940.webp',
       imageAlt:
         'Social media campaign poster for Wahib Computer Center with explosive CMYK ink splashes and flying print collateral',
-      mockupUrl: 'assets/aistudio/social_mockup_03_wahib_cmyk_vision.png',
+      mockupUrl: 'assets/opt/social_mockup_03_wahib_cmyk_vision.webp',
       mockupAlt:
         'Instagram feed post mockup for @wahib.center presenting the CMYK brand vision poster in a realistic social card',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3842,10 +4100,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Petrol Cobalt', hex: '#0F4C81' },
         { name: 'Textured Cream Paper', hex: '#F1EDE6' },
       ],
-      imageUrl: 'assets/aistudio/3_e9949e8c.png',
+      imageUrl: 'assets/opt/3_e9949e8c.webp',
       imageAlt:
         'Wahib Computer Center social poster showcasing matte-black copper-foil business cards, lined envelopes, and printed folders',
-      mockupUrl: 'assets/aistudio/social_mockup_04_wahib_copper_foil.png',
+      mockupUrl: 'assets/opt/social_mockup_04_wahib_copper_foil.webp',
       mockupAlt:
         'Instagram feed post mockup for @wahib.center displaying the copper-foil luxury stationery poster on a dark studio backdrop',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3885,10 +4143,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Warm Amber Trim', hex: '#E08B1B' },
         { name: 'Crisp Stock White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/5_7e5c4878.png',
+      imageUrl: 'assets/opt/5_7e5c4878.webp',
       imageAlt:
         'Wahib Computer Center social media poster displaying royal blue corporate stationery, hardcover folder, and envelopes',
-      mockupUrl: 'assets/aistudio/social_mockup_05_wahib_royal_blue.png',
+      mockupUrl: 'assets/opt/social_mockup_05_wahib_royal_blue.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Wahib Computer Center presenting the royal blue corporate stationery suite',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3928,10 +4186,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Folder Ochre', hex: '#D6B87A' },
         { name: 'Document White', hex: '#F1F5F9' },
       ],
-      imageUrl: 'assets/aistudio/1_d585e56e.jpg',
+      imageUrl: 'assets/opt/1_d585e56e.webp',
       imageAlt:
         'Expressive photo-manipulation social media ad for Wahib Computer Center highlighting fast turnaround service',
-      mockupUrl: 'assets/aistudio/social_mockup_06_wahib_express.png',
+      mockupUrl: 'assets/opt/social_mockup_06_wahib_express.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Wahib Computer Center showcasing the express turnaround print campaign',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -3971,10 +4229,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Sky Neon Blue', hex: '#38BDF8' },
         { name: 'Crisp UI White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/8_be2bff9e.png',
+      imageUrl: 'assets/opt/8_be2bff9e.webp',
       imageAlt:
         'Social media poster for Wahib Computer Center promoting web design and AI development courses with a glowing UI laptop',
-      mockupUrl: 'assets/aistudio/social_mockup_07_wahib_web_dev.png',
+      mockupUrl: 'assets/opt/social_mockup_07_wahib_web_dev.webp',
       mockupAlt:
         'Instagram feed post mockup for @wahib.center showcasing the web & AI development course campaign',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -4014,10 +4272,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Footer Slate', hex: '#1E293B' },
         { name: 'Clean Paper White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/6_6c985d69.png',
+      imageUrl: 'assets/opt/6_6c985d69.webp',
       imageAlt:
         'Wahib Computer Center 4-card course grid poster featuring ICDL, English fluency, kids coding, and Adobe Premiere editing',
-      mockupUrl: 'assets/aistudio/social_mockup_08_wahib_courses_grid.png',
+      mockupUrl: 'assets/opt/social_mockup_08_wahib_courses_grid.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Wahib Computer Center featuring the 4-track integrated courses grid',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -4057,10 +4315,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Amber CTA Border', hex: '#F59E0B' },
         { name: 'Headline White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/7_a6e9c624.png',
+      imageUrl: 'assets/opt/7_a6e9c624.webp',
       imageAlt:
         'Diagonal split-screen social campaign ad for Wahib Computer Center encouraging 18+ learners to start programming',
-      mockupUrl: 'assets/aistudio/social_mockup_09_wahib_adult_coding.png',
+      mockupUrl: 'assets/opt/social_mockup_09_wahib_adult_coding.webp',
       mockupAlt:
         'Instagram feed post mockup for @wahib.center showcasing the 18+ adult coding transformation creative',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
@@ -4100,10 +4358,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Midnight Navy', hex: '#06101E' },
         { name: 'Glow Cyan', hex: '#38BDF8' },
       ],
-      imageUrl: 'assets/aistudio/____________43a2c39e.jpg',
+      imageUrl: 'assets/opt/____________43a2c39e.webp',
       imageAlt:
         'Social media poster for Al-Mostaqbal Educational Center featuring Sharia studies instructor Sabah Soliman',
-      mockupUrl: 'assets/aistudio/social_mockup_10_mostaqbal_sabah.png',
+      mockupUrl: 'assets/opt/social_mockup_10_mostaqbal_sabah.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center presenting Sharia studies instructor Sabah Soliman',
     },
@@ -4142,10 +4400,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Emblem Cobalt', hex: '#0057A8' },
         { name: 'Midnight Footer', hex: '#06101E' },
       ],
-      imageUrl: 'assets/aistudio/___________db816175.png',
+      imageUrl: 'assets/opt/___________db816175.webp',
       imageAlt:
         'Social media poster for Al-Mostaqbal Educational Center featuring English teacher Tarek Dawoud and free prep classes',
-      mockupUrl: 'assets/aistudio/social_mockup_11_mostaqbal_tarek.png',
+      mockupUrl: 'assets/opt/social_mockup_11_mostaqbal_tarek.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center featuring English instructor Tarek Dawoud',
     },
@@ -4184,10 +4442,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Midnight Footer', hex: '#06101E' },
         { name: 'Highlight Cyan', hex: '#38BDF8' },
       ],
-      imageUrl: 'assets/aistudio/7_8883257f.png',
+      imageUrl: 'assets/opt/7_8883257f.webp',
       imageAlt:
         'Group social poster for Al-Mostaqbal Educational Center presenting four instructors in Physics, Arabic, Sharia, and Philosophy',
-      mockupUrl: 'assets/aistudio/social_mockup_12_mostaqbal_quartet_1.png',
+      mockupUrl: 'assets/opt/social_mockup_12_mostaqbal_quartet_1.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center displaying the first senior faculty quartet poster',
     },
@@ -4226,10 +4484,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Deep Navy Strip', hex: '#06101E' },
         { name: 'Display White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/6_261eb10b.png',
+      imageUrl: 'assets/opt/6_261eb10b.webp',
       imageAlt:
         'Second group faculty social media poster for Al-Mostaqbal Educational Center covering Arabic, Physics, Psychology, and Biology',
-      mockupUrl: 'assets/aistudio/social_mockup_13_mostaqbal_quartet_2.png',
+      mockupUrl: 'assets/opt/social_mockup_13_mostaqbal_quartet_2.webp',
       mockupAlt:
         'Arabic Facebook feed post mockup for Al-Mostaqbal Educational Center displaying the second faculty quartet poster',
     },
@@ -4267,7 +4525,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Brushed Silver', hex: '#CBD5E1' },
         { name: 'Deep Obsidian', hex: '#07090E' },
       ],
-      imageUrl: 'src/assets/images/bento_identity_orbital_1796497806870.jpg',
+      imageUrl: 'assets/opt/bento_identity_orbital_1796497806870.webp',
       imageAlt:
         'Dark matte slate brand identity stationery system with brushed silver foil mark and cyan blueprint coordinates',
     },
@@ -4306,10 +4564,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Stark White', hex: '#FFFFFF' },
         { name: 'Rim Highlight', hex: '#C85A32' },
       ],
-      imageUrl: 'assets/aistudio/one_gym_banner_preview.png',
+      imageUrl: 'assets/opt/one_gym_banner_preview.webp',
       imageAlt:
         'ONE GYM wide outdoor banner in crimson red and charcoal featuring athletes, stencil lettering, and coach phone number',
-      mockupUrl: 'assets/aistudio/one_gym_banner_mockup.png',
+      mockupUrl: 'assets/opt/one_gym_banner_mockup.webp',
       mockupAlt:
         'Realistic outdoor storefront mockup of the ONE GYM banner mounted above a dark glass fitness studio entrance',
       liveUrl: 'assets/aistudio/ONE_GYM_9d81b8d9.pdf',
@@ -4349,10 +4607,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Soft Sand Peach', hex: '#DEC1A3' },
         { name: 'Watercolor Mist', hex: '#C8D0C5' },
       ],
-      imageUrl: 'assets/aistudio/soul_flow_banner_preview.png',
+      imageUrl: 'assets/opt/soul_flow_banner_preview.webp',
       imageAlt:
         'Soul Flow Wellness Day 300x200 cm banner with sage watercolor washes, daisy florals, yoga emblem, and QR code',
-      mockupUrl: 'assets/aistudio/soul_flow_banner_mockup.png',
+      mockupUrl: 'assets/opt/soul_flow_banner_mockup.webp',
       mockupAlt:
         'Realistic outdoor wellness event stage mockup showing the Soul Flow backdrop rigged on aluminum trussing with olive planters',
       liveUrl: 'assets/aistudio/Soul_Flow_BANNER_d85f4e2b.pdf',
@@ -4392,10 +4650,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Medium Oak', hex: '#7A5A3A' },
         { name: 'Soft Parchment', hex: '#EFE0D5' },
       ],
-      imageUrl: 'assets/aistudio/modern_islamic_board_preview.png',
+      imageUrl: 'assets/opt/modern_islamic_board_preview.webp',
       imageAlt:
         'Modern Islamic Style 140x100 cm architectural presentation board showing Section A-A, B-B, plans, and color palette',
-      mockupUrl: 'assets/aistudio/modern_islamic_board_mockup.png',
+      mockupUrl: 'assets/opt/modern_islamic_board_mockup.webp',
       mockupAlt:
         'Realistic architectural gallery easel mockup displaying the Modern Islamic Style board under museum track lighting',
       liveUrl: 'assets/aistudio/Sana_01f8c75c.pdf',
@@ -4435,10 +4693,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Curtain-Wall Blue', hex: '#5893B0' },
         { name: 'Architectural White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/almohandes_engineering_banner_preview.png',
+      imageUrl: 'assets/opt/almohandes_engineering_banner_preview.webp',
       imageAlt:
         'Al-Mohandes Engineering Consultancy & Contracting 300x100 cm wide-format outdoor banner with plum waves and glass tower',
-      mockupUrl: 'assets/aistudio/almohandes_engineering_banner_mockup.png',
+      mockupUrl: 'assets/opt/almohandes_engineering_banner_mockup.webp',
       mockupAlt:
         'Realistic commercial street fascia mockup showing the Al-Mohandes Engineering banner mounted over a limestone office storefront',
       liveUrl: 'assets/aistudio/______________0e113b37.pdf',
@@ -4478,10 +4736,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Display Ink', hex: '#111827' },
         { name: 'Warm Cream', hex: '#FFFDF5' },
       ],
-      imageUrl: 'assets/aistudio/tama_language_day_banner_preview.png',
+      imageUrl: 'assets/opt/tama_language_day_banner_preview.webp',
       imageAlt:
         'International Tama Language Day portrait banner for October 28, 2026 featuring Tama flag, books, quill, and city skyline',
-      mockupUrl: 'assets/aistudio/tama_language_day_banner_mockup.png',
+      mockupUrl: 'assets/opt/tama_language_day_banner_mockup.webp',
       mockupAlt:
         'Realistic outdoor cultural plaza standee mockup showcasing the vertical Tama Language Day event banner',
       liveUrl: 'assets/aistudio/_______42141a9c.pdf',
@@ -4521,10 +4779,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Marine Gold', hex: '#D4AF37' },
         { name: 'Pearl White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/morgana_seafood_banner_preview.png',
+      imageUrl: 'assets/opt/morgana_seafood_banner_preview.webp',
       imageAlt:
         'Morgana Bahariya 2.5x3.5 m seafood restaurant facade banner with custom fish calligraphy logo, ocean marble, and grilled fish plates',
-      mockupUrl: 'assets/aistudio/morgana_seafood_banner_mockup.png',
+      mockupUrl: 'assets/opt/morgana_seafood_banner_mockup.webp',
       mockupAlt:
         'Realistic twilight storefront facade mockup showing the giant Morgana Bahariya banner illuminated above the restaurant entrance',
       liveUrl: 'assets/aistudio/_____2.5_3.5________8c355255.pdf',
@@ -4563,7 +4821,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Archival Silver', hex: '#E2E8F0' },
         { name: 'Gallery Concrete', hex: '#475569' },
       ],
-      imageUrl: 'src/assets/images/bento_poster_telemetry_1796497806194.jpg',
+      imageUrl: 'assets/opt/bento_poster_telemetry_1796497806194.webp',
       imageAlt:
         'Swiss brutalist graphic design exhibition poster on concrete column with cyan orbital diagrams',
     },
@@ -4601,7 +4859,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Archive Charcoal', hex: '#27272A' },
         { name: 'Spec White', hex: '#F1F5F9' },
       ],
-      imageUrl: 'src/assets/images/bento_textile_geometry_1796497807770.jpg',
+      imageUrl: 'assets/opt/bento_textile_geometry_1796497807770.webp',
       imageAlt:
         'Macro view of dark geometric woven textile sample inside a titanium-bound spec booklet',
     },
@@ -4639,7 +4897,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Halftone Ink', hex: '#27272A' },
         { name: 'Silver Plate', hex: '#CBD5E1' },
       ],
-      imageUrl: 'src/assets/images/bento_editorial_monograph_1796497806527.jpg',
+      imageUrl: 'assets/opt/bento_editorial_monograph_1796497806527.webp',
       imageAlt:
         'Open hardcover space-technology and architecture book spread on anodized dark metal desk',
     },
@@ -4677,7 +4935,7 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Frosted Acrylic', hex: '#94A3B8' },
         { name: 'Ice LED White', hex: '#E0F2FE' },
       ],
-      imageUrl: 'src/assets/images/bento_packaging_acrylic_1796497807285.jpg',
+      imageUrl: 'assets/opt/bento_packaging_acrylic_1796497807285.webp',
       imageAlt:
         'Matte-black and frosted acrylic rigid packaging box beside an illuminated cyan lightbox sign',
     },
@@ -4716,10 +4974,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Regulatory Navy', hex: '#1E293B' },
         { name: 'Cloud White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/baby_vit_pro_dieline_preview.png',
+      imageUrl: 'assets/opt/baby_vit_pro_dieline_preview.webp',
       imageAlt:
         'Flat 27 × 27 cm press-ready packaging die-line for Baby vit Pro showing cut marks, crease lines, and bilingual panels',
-      mockupUrl: 'assets/aistudio/baby_vit_pro_pharmacy_mockup.png',
+      mockupUrl: 'assets/opt/baby_vit_pro_pharmacy_mockup.webp',
       mockupAlt:
         'Photorealistic 3D closed-carton mockup of Baby vit Pro Arabic and English fronts standing on a marble pharmacy countertop',
       liveUrl: 'assets/aistudio/D3_box_10_bc5b608f.pdf',
@@ -4759,10 +5017,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Radial Ember', hex: '#9A3412' },
         { name: 'Signal White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'assets/aistudio/protrac_brochure_dark_spread.png',
+      imageUrl: 'assets/opt/protrac_brochure_dark_spread.webp',
       imageAlt:
         'Both pages of the PROTRAC Engineering dark copper brochure displaying air compressor cover, services list, and forklift spread',
-      mockupUrl: 'assets/aistudio/protrac_brochure_dark_mockup.png',
+      mockupUrl: 'assets/opt/protrac_brochure_dark_mockup.webp',
       mockupAlt:
         '3D perspective tabletop mockup on dark slate showing the standing folded cover and curved open spread of the dark PROTRAC brochure',
       liveUrl: 'assets/aistudio/broch______6d592288.pdf',
@@ -4802,10 +5060,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Machinery Red', hex: '#DC2626' },
         { name: 'Ink Charcoal', hex: '#111827' },
       ],
-      imageUrl: 'assets/aistudio/protrac_brochure_light_spread.png',
+      imageUrl: 'assets/opt/protrac_brochure_light_spread.webp',
       imageAlt:
         'Both pages of the PROTRAC Engineering white light brochure featuring sunset construction machinery and red forklift',
-      mockupUrl: 'assets/aistudio/protrac_brochure_light_mockup.png',
+      mockupUrl: 'assets/opt/protrac_brochure_light_mockup.webp',
       mockupAlt:
         '3D perspective tabletop mockup on warm oak displaying both the standing folded cover and open spread of the light PROTRAC brochure',
       liveUrl: 'assets/aistudio/broch______618859be.pdf',
@@ -4845,10 +5103,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Sterile White', hex: '#FFFFFF' },
         { name: 'Technical Slate', hex: '#334155' },
       ],
-      imageUrl: 'assets/aistudio/red_sea_medical_brochure_spread.png',
+      imageUrl: 'assets/opt/red_sea_medical_brochure_spread.webp',
       imageAlt:
         'Both pages of the Red Sea Medical bilingual brochure showing hospital clients, 16 global brands, and 10 medical device categories',
-      mockupUrl: 'assets/aistudio/red_sea_medical_brochure_mockup.png',
+      mockupUrl: 'assets/opt/red_sea_medical_brochure_mockup.webp',
       mockupAlt:
         '3D angled tabletop mockup on light architectural stone showing the folded Red Sea Medical cover and 10-section interior catalog',
       liveUrl: 'assets/aistudio/___________________93286e6c.pdf',
@@ -4888,10 +5146,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'STEAM Coral', hex: '#E76F51' },
         { name: 'Crisp Paper White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/ucan_academy_brochure_spread.png',
+      imageUrl: 'assets/opt/ucan_academy_brochure_spread.webp',
       imageAlt:
         'Two-page spread of the UCAN Academy and UCMAS brochure showing 11 curriculum tracks, course QR codes, and hotline 16145',
-      mockupUrl: 'assets/aistudio/ucan_academy_brochure_mockup.png',
+      mockupUrl: 'assets/opt/ucan_academy_brochure_mockup.webp',
       mockupAlt:
         '3D perspective tabletop mockup on warm oak desk displaying both stacked sheets and QR hub of the UCAN Academy brochure',
       liveUrl: 'assets/aistudio/UCAN_1535d2dd.pdf',
@@ -4931,10 +5189,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Current Sky', hex: '#0EA5E9' },
         { name: 'Blueprint White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/electric_fast_brochure_spread.png',
+      imageUrl: 'assets/opt/electric_fast_brochure_spread.webp',
       imageAlt:
         'Two-page corporate brochure for Electric Fast Engineering showcasing LV electrical services, light-current systems, and industrial projects',
-      mockupUrl: 'assets/aistudio/electric_fast_brochure_mockup.png',
+      mockupUrl: 'assets/opt/electric_fast_brochure_mockup.webp',
       mockupAlt:
         '3D perspective studio mockup on dark concrete displaying both cover and industrial track-record sheets of the Electric Fast brochure',
       liveUrl: 'assets/aistudio/______________9661c80d.pdf',
@@ -4974,10 +5232,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Care Heart Crimson', hex: '#E11D48' },
         { name: 'Clinical White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/requir_med_brochure_spread.png',
+      imageUrl: 'assets/opt/requir_med_brochure_spread.webp',
       imageAlt:
         'Tri-fold brochure spread for Requir Med Healthcare Card showing hospital discount table, card preview, and 29 clinics, labs, and pharmacies',
-      mockupUrl: 'assets/aistudio/requir_med_brochure_mockup.png',
+      mockupUrl: 'assets/opt/requir_med_brochure_mockup.webp',
       mockupAlt:
         '3D perspective tri-fold tabletop mockup displaying the standing folded cover alongside the open 3-column healthcare directory',
       liveUrl: 'assets/aistudio/_________________a715ebd2.pdf',
@@ -5017,10 +5275,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Logistics Slate', hex: '#4B5563' },
         { name: 'Coated White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/algawda_card_flat.png',
+      imageUrl: 'assets/opt/algawda_card_flat.webp',
       imageAlt:
         'Flat front and back offset press proof of the ALGAWDA Transportation business card for CEO Dr. Ahmed Abdel Hamed Elataa',
-      mockupUrl: 'assets/aistudio/algawda_card_mockup.png',
+      mockupUrl: 'assets/opt/algawda_card_mockup.webp',
       mockupAlt:
         '3D studio mockup showcasing stacked front and fanned back faces of the ALGAWDA Transportation business card on dark slate and steel',
       liveUrl: 'assets/aistudio/Algawda_ae1510a1.pdf',
@@ -5060,10 +5318,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Deep Navy Ink', hex: '#1C2434' },
         { name: 'Matte Stock White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/wallstreet_card_flat.png',
+      imageUrl: 'assets/opt/wallstreet_card_flat.webp',
       imageAlt:
         'Flat front and back offset proof of the Wall Street Egypt Freight Forwarder business card for Ashraf Gamal El-Haddad',
-      mockupUrl: 'assets/aistudio/wallstreet_card_mockup.png',
+      mockupUrl: 'assets/opt/wallstreet_card_mockup.webp',
       mockupAlt:
         '3D studio mockup displaying front and back of the Wall Street Egypt Freight Forwarder business card resting on smoked oak wood',
       liveUrl: 'assets/aistudio/Ashraf_Gamal_ff0af105.pdf',
@@ -5103,10 +5361,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Flag Crimson', hex: '#D9222A' },
         { name: 'Clean White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/bahayatex_card_flat.png',
+      imageUrl: 'assets/opt/bahayatex_card_flat.webp',
       imageAlt:
         'Flat front and back offset proof of the BAHAYATEX Carpet & Area Rug Industry card displaying Syria and Egypt branch directories',
-      mockupUrl: 'assets/aistudio/bahayatex_card_mockup.png',
+      mockupUrl: 'assets/opt/bahayatex_card_mockup.webp',
       mockupAlt:
         '3D showroom studio mockup displaying front and back faces of the BAHAYATEX carpet business card on travertine stone beside folded navy fabric',
       liveUrl: 'assets/aistudio/BAHAY_TEX_ee0bc2c2.pdf',
@@ -5146,10 +5404,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Steel Silver', hex: '#A6A8AB' },
         { name: 'Coated White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/elsewedyelectric_card_flat.png',
+      imageUrl: 'assets/opt/elsewedyelectric_card_flat.webp',
       imageAlt:
         'Flat front and back offset press proof of the Elsewedy Cables executive business card for Essam Saleh Mansour with corporate QR code',
-      mockupUrl: 'assets/aistudio/elsewedyelectric_card_mockup.png',
+      mockupUrl: 'assets/opt/elsewedyelectric_card_mockup.webp',
       mockupAlt:
         '3D studio mockup displaying front and back faces of the Elsewedy Cables business card on dark matte basalt stone with copper accent strip',
       liveUrl: 'assets/aistudio/elsewedyelectric_7ad2c475.pdf',
@@ -5189,10 +5447,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Steel Gray', hex: '#6B7280' },
         { name: 'Stock White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/kandil_card_flat.png',
+      imageUrl: 'assets/opt/kandil_card_flat.webp',
       imageAlt:
         'Flat front and back offset proof of the Kandil Egypt business card displaying Islam Mohamed sales contacts and flood-crimson reverse',
-      mockupUrl: 'assets/aistudio/kandil_card_mockup.png',
+      mockupUrl: 'assets/opt/kandil_card_mockup.webp',
       mockupAlt:
         '3D studio mockup showcasing front and back stacks of the Kandil Egypt industrial business card on honed gray concrete',
       liveUrl: 'assets/aistudio/Kandil-_Islam_Mohamed_b758ccd9.pdf',
@@ -5232,10 +5490,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Showroom Gold', hex: '#F8D210' },
         { name: 'Meadow Green', hex: '#007A3D' },
       ],
-      imageUrl: 'assets/aistudio/mac_card_flat.png',
+      imageUrl: 'assets/opt/mac_card_flat.webp',
       imageAlt:
         'Flat front and back offset proof of the MAC Carpet Al-Madina Showroom card displaying 10th of Ramadan address and Facebook QR code',
-      mockupUrl: 'assets/aistudio/mac_card_mockup.png',
+      mockupUrl: 'assets/opt/mac_card_mockup.webp',
       mockupAlt:
         '3D showroom mockup displaying front and back faces of the MAC Carpet Al-Madina Showroom card on warm European oak',
       liveUrl: 'assets/aistudio/Mac_card_90d5d7f4.pdf',
@@ -5275,10 +5533,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Matte Charcoal', hex: '#1C1E1F' },
         { name: 'Carrara White', hex: '#F5F6F7' },
       ],
-      imageUrl: 'assets/aistudio/pure_card_flat.png',
+      imageUrl: 'assets/opt/pure_card_flat.webp',
       imageAlt:
         "Flat front and back offset press proof of the PURE Nature's Purity cosmetics card for Mohamed El Shafaey",
-      mockupUrl: 'assets/aistudio/pure_card_mockup.png',
+      mockupUrl: 'assets/opt/pure_card_mockup.webp',
       mockupAlt:
         "3D studio mockup showcasing front and back stacks of the PURE Nature's Purity business card on honed white Carrara marble",
       liveUrl: 'assets/aistudio/Pure_card_75756e1e.pdf',
@@ -5318,10 +5576,10 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Hairline Gray', hex: '#D1D5DB' },
         { name: 'Cotton White', hex: '#FFFFFF' },
       ],
-      imageUrl: 'assets/aistudio/snhire_card_flat.png',
+      imageUrl: 'assets/opt/snhire_card_flat.webp',
       imageAlt:
         'Flat front and back offset press proof of the SN HIRE Recruitment & HR Solutions business card for Neven Yasser Saad',
-      mockupUrl: 'assets/aistudio/snhire_card_mockup.png',
+      mockupUrl: 'assets/opt/snhire_card_mockup.webp',
       mockupAlt:
         '3D studio mockup displaying front and back faces of the monochrome SN HIRE business card on a dark anthracite slate consulting desk',
       liveUrl: 'assets/aistudio/SN_HIRE_Neven_29b4e9b6.pdf',
@@ -5361,17 +5619,146 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Warm Cream Ivory', hex: '#F7F3EA' },
         { name: 'Deep Ochre', hex: '#C98A00' },
       ],
-      imageUrl: 'assets/aistudio/elshams_card_flat.png',
+      imageUrl: 'assets/opt/elshams_card_flat.webp',
       imageAlt:
         'Flat front and back offset proof of the Elshams International for Plastic and Import card for Eng. Mostafa Mohamed',
-      mockupUrl: 'assets/aistudio/elshams_card_mockup.png',
+      mockupUrl: 'assets/opt/elshams_card_mockup.webp',
       mockupAlt:
         '3D studio mockup showcasing front and back stacks of the Elshams International business card on dark midnight-navy stone with warm brass trim',
       liveUrl: 'assets/aistudio/shams2_36bd890d.pdf',
     },
     {
-      id: 'wahib-sundus-ui-web-design',
+      id: 'al-shabrawy-restaurant-business-card',
       indexNumber: '41',
+      title: 'Al Shabrawy Restaurant — Marketing Executive Card',
+      subtitle: 'Ornamental Crimson Hospitality Stationery for Marketing Manager Shaher Abo Rowstom',
+      client: 'Al Shabrawy Restaurant',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided hospitality card for Al Shabrawy Restaurant Marketing Manager Shaher Abo Rowstom, weaving pastel rose arabesque flourishes across clean white into a deep ornamental crimson side separated by an elevated white triple-flame medallion emblem, backed by a flood-crimson Sh shabrawy cover.',
+      challenge:
+        'Unite ornate traditional hospitality patternwork with crisp scannability for marketing phone lines, WhatsApp, and email.',
+      solution:
+        'Softened the blush floral motif beneath classic crimson serif typography and circular contact badges, linking front to back via continuous twin horizontal white bars.',
+      outcome:
+        'Warm, unmistakable culinary brand stationery showcased in a 3D mockup on cream travertine limestone trimmed with dark walnut wood.',
+      role: 'Hospitality Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Double-Sided Restaurant Stationery',
+        'Seamless Floral Flourish & Twin-Rule Split System',
+        'Drop-Shadowed Circular Flame Medallion Lockup',
+        'Warm Travertine & Walnut Trim 3D Mockup',
+      ],
+      typographySpec: 'Classic Crimson Serif + Wide-Tracked All-Caps',
+      gridSpec: '90 × 55 mm · Continuous Pattern · CMYK',
+      palette: [
+        { name: 'Shabrawy Crimson', hex: '#B91C22' },
+        { name: 'Ornamental Coral', hex: '#DF5A5E' },
+        { name: 'Soft Blush Motif', hex: '#F4D5D6' },
+        { name: 'Editorial Charcoal', hex: '#1F2937' },
+      ],
+      imageUrl: 'assets/opt/shabrawy_card_flat.webp',
+      imageAlt:
+        'Flat front and back offset proof of the Al Shabrawy Restaurant business card for Shaher Abo Rowstom with ornamental crimson reverse',
+      mockupUrl: 'assets/opt/shabrawy_card_mockup.webp',
+      mockupAlt:
+        '3D studio mockup showcasing front and back stacks of the Al Shabrawy Restaurant business card on cream travertine limestone',
+      liveUrl: 'assets/aistudio/_________0caeab44.pdf',
+    },
+    {
+      id: 'require-med-medical-business-card',
+      indexNumber: '42',
+      title: 'Require Med — Medical Supplies & Services Card',
+      subtitle: 'Dual-Wave Healthcare Card with Marketing Contacts & Arabic Service Scope',
+      client: 'Require Med for Medical Services',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Double-sided healthcare business card for Require Med for Medical Services, combining the RM heart-in-hands medical emblem, overlapping sky-blue and emergency-crimson arcs, marketing leadership contact lines for Mr. Mohamed El Sayed on the front, and an Arabic breakdown covering medical insurance, equipment supply, and home nursing on the reverse.',
+      challenge:
+        'Present four distinct Arabic healthcare service lines alongside bilingual branding while preserving sterile clinical clarity.',
+      solution:
+        'Allocated the calm sky-blue reverse arc to justified crisp white Arabic service rows, keeping the white contact front open and fast to dial.',
+      outcome:
+        'Trustworthy medical B2B stationery staged in a 3D studio mockup on matte platinum-gray Corian clinic counter with brushed steel edging.',
+      role: 'Healthcare Identity & Print Designer',
+      tools: 'Adobe Illustrator · Photoshop · Prepress PDF',
+      deliverables: [
+        '90 × 55 mm Healthcare Services Card',
+        'Overlapping Sky-Blue & Crimson Arc Geometry',
+        'Bilingual Contact Front & Arabic Services Reverse',
+        'Platinum Corian Clinic Counter 3D Mockup',
+      ],
+      typographySpec: 'Stretched Clinical Arabic + Clean Sans',
+      gridSpec: '90 × 55 mm · Mirrored Wave Layout · CMYK',
+      palette: [
+        { name: 'Medical Sky Blue', hex: '#2A93D5' },
+        { name: 'Clinical Teal', hex: '#0A6998' },
+        { name: 'Care Crimson', hex: '#E12630' },
+        { name: 'Sterile White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/opt/requiremed_card_flat.webp',
+      imageAlt:
+        'Flat front and back offset press proof of the Require Med card displaying Mohamed El Sayed contacts and Arabic medical services',
+      mockupUrl: 'assets/opt/requiremed_card_mockup.webp',
+      mockupAlt:
+        '3D clinic reception mockup showcasing front and back stacks of the Require Med medical card on matte platinum Corian with chrome trim',
+      liveUrl: 'assets/aistudio/__________________________ae117436.pdf',
+    },
+    {
+      id: 'wahib-center-management-business-card',
+      indexNumber: '43',
+      title: 'Wahib Center — Management Stationery Series',
+      subtitle: 'Unified 3-Manager System (Fady, George & Maykel Wahib) for Print, IT & Translation',
+      client: 'Wahib Center — Computers, Printing, Advertising & Translation',
+      year: '2026',
+      category: 'brand-identity',
+      categoryLabel: catLabel('brand-identity'),
+      bentoSlot: 'panoramic',
+      containArtwork: true,
+      summary:
+        'Unified 6-page leadership stationery series for Wahib Center in 10th of Ramadan City (Al-Ordonia, Abdel Maksoud Complex), spanning cards for Fady Wahib, George Wahib, and Maykel Wahib with the bespoke mouse-calligraphy Arabic logo, Facebook QR block, angled branch bar, and dark slate service reverse.',
+      challenge:
+        'Standardize three manager profiles across one cohesive offset press sheet while spotlighting all four pillars: computer services, printing, advertising, and certified translation.',
+      solution:
+        'Anchored a sweeping dark-slate base holding the Facebook QR badge and angled royal-blue location strip while keeping top whitespace crisp for names and numbers, paired with a bold dark-navy reverse cover.',
+      outcome:
+        'Complete 6-page print-ready stationery suite staged on an ash-wood print studio drafting table trimmed with a cobalt slate rail.',
+      role: 'Identity Designer & Prepress Architect',
+      tools: 'Adobe Illustrator · Prepress 6-Page PDF · Photoshop',
+      deliverables: [
+        '90 × 55 mm Multi-Manager Card System (3 Leadership Names)',
+        'Bespoke Arabic Mouse-Calligraphy Wahib Emblem',
+        'Facebook QR Code & Angled Al-Ordonia Location Bar',
+        'Ash Wood Print Studio Drafting Table 3D Mockup',
+      ],
+      typographySpec: 'Custom Wahib Arabic Wordmark + Industrial Sans',
+      gridSpec: '90 × 55 mm · 6-Page Offset Suite · CMYK',
+      palette: [
+        { name: 'Midnight Slate', hex: '#1E2638' },
+        { name: 'Wahib Royal Blue', hex: '#0D5CAB' },
+        { name: 'Signal Amber', hex: '#F59E0B' },
+        { name: 'Press White', hex: '#FFFFFF' },
+      ],
+      imageUrl: 'assets/opt/wahib_card_flat.webp',
+      imageAlt:
+        'Flat front and back offset press proof of the Wahib Center management business card series displaying Fady Wahib contacts and dark navy service reverse',
+      mockupUrl: 'assets/opt/wahib_card_mockup.webp',
+      mockupAlt:
+        '3D print-studio mockup displaying front and back stacks of the Wahib Center management business card on light ash wood with cobalt steel rail',
+      liveUrl: 'assets/aistudio/wahib_card_7b570725.pdf',
+    },
+    {
+      id: 'wahib-sundus-ui-web-design',
+      indexNumber: '44',
       title: 'UI/UX Systems & Telemetry Dashboards',
       subtitle: 'Wahib Computer Profile 2026 & Sundus Production Reporting UI',
       client: 'Wahib Center · Sundus Carpet Factory',
@@ -5403,14 +5790,14 @@ export function getPortfolioProjects(lang: LanguageCode): ProjectCaseStudy[] {
         { name: 'Carbon Surface', hex: '#131B29' },
         { name: 'Signal White', hex: '#F8FAFC' },
       ],
-      imageUrl: 'src/assets/images/bento_digital_hud_1796497807113.jpg',
+      imageUrl: 'assets/opt/bento_digital_hud_1796497807113.webp',
       imageAlt:
         'Ultrawide studio display presenting a dark-mode space-engineering UI design system and schematics',
       liveUrl: 'https://alucarderor-cpu.github.io/Wahib-computer-profile-2026/',
     },
     {
       id: 'youssef-vector-grid-specimen',
-      indexNumber: '42',
+      indexNumber: '45',
       title: 'Youssef Studio — Calibration Vector Plate',
       subtitle: 'Interactive Geometric Brand Grid & Live Coordinate Specimen',
       client: 'Personal Design System · Youssef El-Sayed',

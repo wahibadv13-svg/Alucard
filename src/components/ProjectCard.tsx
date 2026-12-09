@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react';
-import { motion } from 'motion/react';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import type { BentoLayoutSlot, ProjectCaseStudy } from '../data/portfolioData';
 import type { LanguageCode } from '../data/translations';
+import { prefetchImage, toGridThumbUrl } from '../utils/imageUrl';
 import { SwissSpecimenVisual } from './SwissSpecimenVisual';
 
 interface ProjectCardProps {
@@ -14,6 +14,7 @@ interface ProjectCardProps {
   flatLabel: string;
   onChangeArtworkMode: (mode: 'mockup' | 'flat') => void;
   isFiltered: boolean;
+  priority?: boolean;
   onSelect: (project: ProjectCaseStudy) => void;
 }
 
@@ -34,19 +35,32 @@ export function ProjectCard({
   flatLabel,
   onChangeArtworkMode,
   isFiltered,
+  priority = false,
   onSelect,
 }: ProjectCardProps) {
   const [imageError, setImageError] = useState(false);
+  const [imageLoaded, setImageLoaded] = useState(false);
+  const imgRef = useRef<HTMLImageElement | null>(null);
 
   const hasMockup = Boolean(project.mockupUrl);
   const showingMockup = hasMockup && artworkMode === 'mockup';
   const displayedImageUrl = showingMockup ? project.mockupUrl : project.imageUrl;
+  const alternateThumbUrl = hasMockup
+    ? toGridThumbUrl(showingMockup ? project.imageUrl : project.mockupUrl)
+    : undefined;
+  const thumbImageUrl = toGridThumbUrl(displayedImageUrl);
   const displayedImageAlt =
     showingMockup && project.mockupAlt ? project.mockupAlt : project.imageAlt;
 
   useEffect(() => {
     setImageError(false);
-  }, [displayedImageUrl]);
+    setImageLoaded(Boolean(imgRef.current?.complete && imgRef.current?.naturalWidth > 0));
+  }, [thumbImageUrl]);
+
+  const warmAssets = () => {
+    prefetchImage(displayedImageUrl);
+    if (alternateThumbUrl) prefetchImage(alternateThumbUrl);
+  };
 
   const gridSpanClass = isFiltered
     ? project.bentoSlot === 'panoramic'
@@ -57,11 +71,9 @@ export function ProjectCard({
   const isTallOrHero = !isFiltered && (project.bentoSlot === 'hero' || project.bentoSlot === 'tall');
 
   return (
-    <motion.article
-      layout
-      initial={{ opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+    <article
+      onMouseEnter={warmAssets}
+      onFocus={warmAssets}
       className={`group relative flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B] transition-all duration-200 hover:-translate-y-1 hover:border-[#0284C7] dark:hover:border-[#06B6D4]/80 ${gridSpanClass}`}
     >
       <div
@@ -77,15 +89,28 @@ export function ProjectCard({
         className="relative flex flex-col h-full w-full text-start focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#06B6D4] cursor-pointer"
         aria-label={`${caseStudyLabel}: ${project.title}`}
       >
-        {project.containArtwork && displayedImageUrl && !imageError ? (
+        {project.containArtwork && thumbImageUrl && !imageError ? (
           <>
             <div className="relative flex-1 w-full bg-[#ECEFF4] dark:bg-[#0B1019] pt-13 pb-3 px-3 sm:px-4 flex items-center justify-center min-h-[280px]">
+              {!imageLoaded && (
+                <div
+                  className="absolute inset-x-4 top-13 bottom-3 rounded-lg bg-slate-200/70 dark:bg-[#131B29] animate-pulse"
+                  aria-hidden="true"
+                />
+              )}
               <img
-                src={displayedImageUrl}
+                ref={imgRef}
+                src={thumbImageUrl}
                 alt={displayedImageAlt}
+                loading={priority ? 'eager' : 'lazy'}
+                decoding="async"
+                fetchPriority={priority ? 'high' : 'low'}
                 referrerPolicy="no-referrer"
+                onLoad={() => setImageLoaded(true)}
                 onError={() => setImageError(true)}
-                className={`w-full h-full object-contain rounded-lg transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
+                className={`relative z-0 w-full h-full object-contain rounded-lg transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
+                  imageLoaded ? 'opacity-100' : 'opacity-0'
+                } ${
                   project.bentoSlot === 'panoramic'
                     ? 'max-h-[460px]'
                     : project.bentoSlot === 'tall'
@@ -202,14 +227,29 @@ export function ProjectCard({
               <div className="w-full h-full transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.015]">
                 <SwissSpecimenVisual compact lang={lang} />
               </div>
-            ) : displayedImageUrl && !imageError ? (
-              <img
-                src={displayedImageUrl}
-                alt={displayedImageAlt}
-                referrerPolicy="no-referrer"
-                onError={() => setImageError(true)}
-                className="w-full h-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]"
-              />
+            ) : thumbImageUrl && !imageError ? (
+              <>
+                {!imageLoaded && (
+                  <div
+                    className="absolute inset-0 bg-slate-200/70 dark:bg-[#131B29] animate-pulse"
+                    aria-hidden="true"
+                  />
+                )}
+                <img
+                  ref={imgRef}
+                  src={thumbImageUrl}
+                  alt={displayedImageAlt}
+                  loading={priority ? 'eager' : 'lazy'}
+                  decoding="async"
+                  fetchPriority={priority ? 'high' : 'low'}
+                  referrerPolicy="no-referrer"
+                  onLoad={() => setImageLoaded(true)}
+                  onError={() => setImageError(true)}
+                  className={`w-full h-full object-cover transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035] ${
+                    imageLoaded ? 'opacity-100' : 'opacity-0'
+                  }`}
+                />
+              </>
             ) : (
               <div className="w-full h-full flex flex-col items-start justify-end p-6 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-[#131B29] dark:to-[#07090E]">
                 <span className="font-mono text-xs text-slate-600 dark:text-[#94A3B8]">
@@ -281,7 +321,7 @@ export function ProjectCard({
           </div>
         )}
       </div>
-    </motion.article>
+    </article>
   );
 }
 
