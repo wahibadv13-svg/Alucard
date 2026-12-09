@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import {
   ArrowUpRight,
@@ -35,12 +35,50 @@ import {
 } from './data/portfolioData';
 import { TRANSLATIONS, type LanguageCode } from './data/translations';
 import { ProjectCard } from './components/ProjectCard';
-import { CaseStudyModal } from './components/CaseStudyModal';
-import { ProjectInquiryDrawer } from './components/ProjectInquiryDrawer';
 import { SwissSpecimenVisual } from './components/SwissSpecimenVisual';
 import { OrbitalHeroBackdrop } from './components/OrbitalHeroBackdrop';
-import { SpaceEngineeringStage, type SculptureMode } from './components/SpaceEngineeringStage';
+import type { SculptureMode } from './components/SpaceEngineeringStage';
 import { prefetchImage, toGridThumbUrl } from './utils/imageUrl';
+
+const SpaceEngineeringStage = lazy(() =>
+  import('./components/SpaceEngineeringStage').then((m) => ({
+    default: m.SpaceEngineeringStage,
+  })),
+);
+const CaseStudyModal = lazy(() =>
+  import('./components/CaseStudyModal').then((m) => ({
+    default: m.CaseStudyModal,
+  })),
+);
+const ProjectInquiryDrawer = lazy(() =>
+  import('./components/ProjectInquiryDrawer').then((m) => ({
+    default: m.ProjectInquiryDrawer,
+  })),
+);
+
+const INITIAL_VISIBLE_BATCH = 12;
+const BATCH_INCREMENT = 12;
+
+const BATCH_CONTROLS_TEXT: Record<
+  LanguageCode,
+  { showing: (shown: number, total: number) => string; loadMore: string; showAll: (total: number) => string }
+> = {
+  en: {
+    showing: (shown, total) => `Showing ${shown} of ${total} works`,
+    loadMore: 'Load More (+12)',
+    showAll: (total) => `Show All (${total})`,
+  },
+  ar: {
+    showing: (shown, total) => `عرض ${shown} من أصل ${total} عمل`,
+    loadMore: 'عرض المزيد (+12)',
+    showAll: (total) => `عرض الكل (${total})`,
+  },
+  ru: {
+    showing: (shown, total) => `Показано ${shown} из ${total}`,
+    loadMore: 'Показать ещё (+12)',
+    showAll: (total) => `Показать все (${total})`,
+  },
+};
 
 export default function App() {
   const [lang, setLang] = useState<LanguageCode>(() => {
@@ -57,6 +95,7 @@ export default function App() {
   const [resetTrigger, setResetTrigger] = useState<number>(0);
 
   const [activeCategory, setActiveCategory] = useState<DisciplineCategory>('all');
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE_BATCH);
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
   const [artworkViewModes, setArtworkViewModes] = useState<Record<string, 'mockup' | 'flat'>>({});
   const [selectedProjectId, setSelectedProjectId] = useState<string | null>(null);
@@ -65,6 +104,7 @@ export default function App() {
   const [inquiryDiscipline, setInquiryDiscipline] = useState<string | undefined>(undefined);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
+  const loadMoreSentinelRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -96,6 +136,56 @@ export default function App() {
     if (activeCategory === 'all') return portfolioProjects;
     return portfolioProjects.filter((project) => project.category === activeCategory);
   }, [activeCategory, portfolioProjects]);
+
+  const displayedProjects = useMemo(() => {
+    if (activeCategory !== 'all' || viewMode !== 'grid') return filteredProjects;
+    return filteredProjects.slice(0, visibleCount);
+  }, [activeCategory, viewMode, filteredProjects, visibleCount]);
+
+  const hasMoreInBatch =
+    activeCategory === 'all' && viewMode === 'grid' && visibleCount < filteredProjects.length;
+
+  useEffect(() => {
+    if (activeCategory === 'all') {
+      setVisibleCount(INITIAL_VISIBLE_BATCH);
+    }
+  }, [activeCategory]);
+
+  useEffect(() => {
+    if (!hasMoreInBatch) return;
+    const sentinel = loadMoreSentinelRef.current;
+    if (!sentinel) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setVisibleCount((prev) => Math.min(prev + BATCH_INCREMENT, filteredProjects.length));
+        }
+      },
+      { rootMargin: '500px 0px' },
+    );
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, [hasMoreInBatch, filteredProjects.length]);
+
+  useEffect(() => {
+    const win = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    const warmInitialThumbnails = () => {
+      for (const project of portfolioProjects.slice(0, 18)) {
+        const primaryUrl = project.mockupUrl || project.imageUrl;
+        const thumb = toGridThumbUrl(primaryUrl);
+        if (thumb) prefetchImage(thumb);
+      }
+    };
+    if (typeof win.requestIdleCallback === 'function') {
+      const idleId = win.requestIdleCallback(warmInitialThumbnails, { timeout: 1500 });
+      return () => win.cancelIdleCallback?.(idleId);
+    }
+    const timer = window.setTimeout(warmInitialThumbnails, 800);
+    return () => window.clearTimeout(timer);
+  }, [portfolioProjects]);
 
   const selectedProject = useMemo(
     () => portfolioProjects.find((p) => p.id === selectedProjectId) ?? null,
@@ -356,13 +446,23 @@ export default function App() {
               {/* Right 7 Columns: Unobstructed 3D Sculpture Stage + Collapsible Bottom Studio Dock */}
               <div className="lg:col-span-7 flex flex-col">
                 <div className="relative flex-1 min-h-[430px] sm:min-h-[520px] lg:min-h-[560px] rounded-2xl border border-slate-200 dark:border-[#1E293B] bg-[#EEF2F8] dark:bg-[#07090E] overflow-hidden">
-                  <SpaceEngineeringStage
-                    isDark={isDark}
-                    mode={sculptureMode}
-                    blueprintGrid={blueprintMode}
-                    resetTrigger={resetTrigger}
-                    dragPrompt={t.controls.dragPrompt}
-                  />
+                  <Suspense
+                    fallback={
+                      <div className="w-full h-full flex items-center justify-center bg-[#EEF2F8] dark:bg-[#07090E]">
+                        <span className="font-mono text-[11px] text-[#0284C7] dark:text-[#06B6D4]">
+                          3D STAGE · YOUSSEF STUDIO
+                        </span>
+                      </div>
+                    }
+                  >
+                    <SpaceEngineeringStage
+                      isDark={isDark}
+                      mode={sculptureMode}
+                      blueprintGrid={blueprintMode}
+                      resetTrigger={resetTrigger}
+                      dragPrompt={t.controls.dragPrompt}
+                    />
+                  </Suspense>
 
                   {/* Collapsible Bottom Control Dock (Zero floating side panels, solid surface over WebGL) */}
                   <div className="absolute bottom-4 inset-x-4 flex flex-col items-center pointer-events-none z-20">
@@ -626,29 +726,65 @@ export default function App() {
 
           {/* Asymmetric Bento Grid OR Split Index Table with Live Plate Preview */}
           {viewMode === 'grid' ? (
-            <div
-              className={`pt-8 grid gap-6 ${
-                activeCategory === 'all'
-                  ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[270px] grid-flow-dense'
-                  : 'grid-cols-1 md:grid-cols-2 auto-rows-[340px]'
-              }`}
-            >
-              {filteredProjects.map((project, index) => (
-                <ProjectCard
-                  key={project.id}
-                  project={project}
-                  lang={lang}
-                  isFiltered={activeCategory !== 'all'}
-                  priority={index < 4}
-                  caseStudyLabel={t.work.caseStudyAction}
-                  artworkMode={getArtworkMode(project.id)}
-                  mockupLabel={t.work.mockupView}
-                  flatLabel={t.work.flatView}
-                  onChangeArtworkMode={(mode) => handleChangeArtworkMode(project.id, mode)}
-                  onSelect={handleSelectProject}
-                />
-              ))}
-            </div>
+            <>
+              <div
+                className={`pt-8 grid gap-6 ${
+                  activeCategory === 'all'
+                    ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:auto-rows-[270px] grid-flow-dense'
+                    : 'grid-cols-1 md:grid-cols-2 auto-rows-[340px]'
+                }`}
+              >
+                {displayedProjects.map((project, index) => (
+                  <ProjectCard
+                    key={project.id}
+                    project={project}
+                    lang={lang}
+                    isFiltered={activeCategory !== 'all'}
+                    priority={index < 6}
+                    caseStudyLabel={t.work.caseStudyAction}
+                    artworkMode={getArtworkMode(project.id)}
+                    mockupLabel={t.work.mockupView}
+                    flatLabel={t.work.flatView}
+                    onChangeArtworkMode={(mode) => handleChangeArtworkMode(project.id, mode)}
+                    onSelect={handleSelectProject}
+                  />
+                ))}
+              </div>
+
+              {hasMoreInBatch && (
+                <div
+                  ref={loadMoreSentinelRef}
+                  className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-slate-200 dark:border-[#1E293B] mt-8"
+                >
+                  <span className="font-mono text-xs text-slate-600 dark:text-[#94A3B8] tabular-nums">
+                    {BATCH_CONTROLS_TEXT[lang].showing(
+                      displayedProjects.length,
+                      filteredProjects.length,
+                    )}
+                  </span>
+                  <div className="flex items-center gap-2.5">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setVisibleCount((prev) =>
+                          Math.min(prev + BATCH_INCREMENT, filteredProjects.length),
+                        )
+                      }
+                      className="px-4 py-2 rounded-lg text-xs font-medium bg-[#0284C7] dark:bg-[#06B6D4] text-white dark:text-[#07090E] hover:bg-[#0369A1] dark:hover:bg-[#0891B2] dark:hover:text-white transition-colors cursor-pointer whitespace-nowrap"
+                    >
+                      {BATCH_CONTROLS_TEXT[lang].loadMore}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setVisibleCount(filteredProjects.length)}
+                      className="px-4 py-2 rounded-lg text-xs font-medium border border-slate-200 dark:border-[#1E293B] bg-white dark:bg-[#0D121B] text-slate-700 dark:text-[#94A3B8] hover:border-[#0284C7] dark:hover:border-[#06B6D4] hover:text-slate-900 dark:hover:text-[#F1F5F9] transition-colors cursor-pointer whitespace-nowrap"
+                    >
+                      {BATCH_CONTROLS_TEXT[lang].showAll(filteredProjects.length)}
+                    </button>
+                  </div>
+                </div>
+              )}
+            </>
           ) : (
             <div className="pt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
               <div className="lg:col-span-8 overflow-x-auto">
@@ -1144,30 +1280,36 @@ export default function App() {
       </footer>
 
       {/* Interactive Full Case Study Viewer Modal */}
-      <CaseStudyModal
-        project={selectedProject}
-        projects={filteredProjects}
-        lang={lang}
-        t={t.modal}
-        artworkMode={selectedProject ? getArtworkMode(selectedProject.id) : 'mockup'}
-        mockupLabel={t.work.mockupView}
-        flatLabel={t.work.flatView}
-        onChangeArtworkMode={(mode) =>
-          selectedProject && handleChangeArtworkMode(selectedProject.id, mode)
-        }
-        onClose={() => setSelectedProjectId(null)}
-        onSelectProject={handleSelectProject}
-        onStartInquiry={handleOpenInquiry}
-      />
+      {selectedProject && (
+        <Suspense fallback={null}>
+          <CaseStudyModal
+            project={selectedProject}
+            projects={filteredProjects}
+            lang={lang}
+            t={t.modal}
+            artworkMode={getArtworkMode(selectedProject.id)}
+            mockupLabel={t.work.mockupView}
+            flatLabel={t.work.flatView}
+            onChangeArtworkMode={(mode) => handleChangeArtworkMode(selectedProject.id, mode)}
+            onClose={() => setSelectedProjectId(null)}
+            onSelectProject={handleSelectProject}
+            onStartInquiry={handleOpenInquiry}
+          />
+        </Suspense>
+      )}
 
       {/* Interactive Commission Inquiry Drawer */}
-      <ProjectInquiryDrawer
-        isOpen={inquiryOpen}
-        initialDiscipline={inquiryDiscipline}
-        lang={lang}
-        t={t.drawer}
-        onClose={() => setInquiryOpen(false)}
-      />
+      {inquiryOpen && (
+        <Suspense fallback={null}>
+          <ProjectInquiryDrawer
+            isOpen={inquiryOpen}
+            initialDiscipline={inquiryDiscipline}
+            lang={lang}
+            t={t.drawer}
+            onClose={() => setInquiryOpen(false)}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }

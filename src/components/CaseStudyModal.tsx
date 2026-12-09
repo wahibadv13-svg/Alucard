@@ -35,7 +35,6 @@ export function CaseStudyModal({
 }: CaseStudyModalProps) {
   const [copiedHex, setCopiedHex] = useState<string | null>(null);
   const [imageError, setImageError] = useState(false);
-  const [imageLoaded, setImageLoaded] = useState(false);
   const [showGridOverlay, setShowGridOverlay] = useState(false);
 
   const currentIndex = project ? projects.findIndex((item) => item.id === project.id) : -1;
@@ -50,7 +49,6 @@ export function CaseStudyModal({
 
   useEffect(() => {
     setImageError(false);
-    setImageLoaded(false);
     setCopiedHex(null);
     if (!project) return;
     if (hasMockup) {
@@ -228,19 +226,18 @@ export function CaseStudyModal({
                   <SwissSpecimenVisual lang={lang} />
                 </div>
               ) : displayedImageUrl && !imageError ? (
-                <img
+                  <img
                   src={displayedImageUrl}
                   alt={displayedImageAlt}
                   decoding="async"
                   fetchPriority="high"
                   referrerPolicy="no-referrer"
-                  onLoad={() => setImageLoaded(true)}
                   onError={() => setImageError(true)}
-                  className={`${
+                  className={
                     project.containArtwork
                       ? 'max-h-[580px] w-auto max-w-full object-contain p-4 sm:p-8'
                       : 'w-full max-h-[580px] object-cover'
-                  } transition-opacity duration-200 ${imageLoaded ? 'opacity-100' : 'opacity-0'}`}
+                  }
                 />
               ) : (
                 <div className="aspect-[16/9] flex items-center justify-center p-12 text-slate-500 dark:text-[#94A3B8] font-mono text-sm">

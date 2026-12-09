@@ -82,7 +82,7 @@ export function SpaceEngineeringStage({
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.15;
-    renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 2));
+    renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 1.5));
     renderer.setSize(width, height);
     renderer.shadowMap.enabled = !isSoftwareGl;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -146,7 +146,7 @@ export function SpaceEngineeringStage({
     const keyLight = new THREE.DirectionalLight(0xfff4e6, 2.35);
     keyLight.position.set(5.5, 6.5, 5.0);
     keyLight.castShadow = !isSoftwareGl;
-    keyLight.shadow.mapSize.set(1024, 1024);
+    keyLight.shadow.mapSize.set(512, 512);
     keyLight.shadow.camera.near = 1;
     keyLight.shadow.camera.far = 20;
     keyLight.shadow.camera.left = -4;
@@ -340,7 +340,7 @@ export function SpaceEngineeringStage({
     const starMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
     disposableMaterials.push(starMat);
 
-    const starCount = 140;
+    const starCount = 72;
     const stars = new THREE.InstancedMesh(starGeo, starMat, starCount);
     stars.frustumCulled = false;
     const starColorA = new THREE.Color(0x06b6d4);
@@ -431,6 +431,9 @@ export function SpaceEngineeringStage({
 
     let frameId = 0;
     let disposed = false;
+    let isInViewport = true;
+    let isPageVisible = !document.hidden;
+    let isRunning = false;
     let lastTime = performance.now();
     let explodeFactor = 0;
     let smoothedPointerX = 0;
@@ -442,8 +445,9 @@ export function SpaceEngineeringStage({
         const sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
         gl.flush();
         const poll = () => {
-          if (disposed) {
+          if (disposed || !isInViewport || !isPageVisible) {
             if (sync) gl.deleteSync(sync);
+            isRunning = false;
             return;
           }
           const state = sync && gl.getSyncParameter(sync, gl.SYNC_STATUS);
@@ -461,7 +465,11 @@ export function SpaceEngineeringStage({
     }
 
     const tick = (now = performance.now()) => {
-      if (disposed) return;
+      if (disposed || !isInViewport || !isPageVisible) {
+        isRunning = false;
+        return;
+      }
+      isRunning = true;
       const dt = Math.min((now - lastTime) / 1000, 0.05);
       lastTime = now;
 
@@ -538,12 +546,44 @@ export function SpaceEngineeringStage({
       }
     };
 
+    const syncPlayback = () => {
+      if (disposed) return;
+      if (isInViewport && isPageVisible) {
+        if (!isRunning) {
+          lastTime = performance.now();
+          tick(lastTime);
+        }
+      } else {
+        isRunning = false;
+        cancelAnimationFrame(frameId);
+        clearTimeout(frameId);
+      }
+    };
+
+    const visibilityObserver = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        isInViewport = entry ? entry.isIntersecting : true;
+        syncPlayback();
+      },
+      { threshold: 0.02 },
+    );
+    visibilityObserver.observe(container);
+
+    const onVisibilityChange = () => {
+      isPageVisible = !document.hidden;
+      syncPlayback();
+    };
+    document.addEventListener('visibilitychange', onVisibilityChange);
+
     tick();
 
     return () => {
       disposed = true;
       cancelAnimationFrame(frameId);
       clearTimeout(frameId);
+      visibilityObserver.disconnect();
+      document.removeEventListener('visibilitychange', onVisibilityChange);
       resizeObserver.disconnect();
       window.removeEventListener('pointermove', onPointerMove);
       canvasEl.removeEventListener('pointerleave', onPointerLeave);

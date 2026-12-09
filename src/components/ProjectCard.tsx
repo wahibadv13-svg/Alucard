@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import type { BentoLayoutSlot, ProjectCaseStudy } from '../data/portfolioData';
 import type { LanguageCode } from '../data/translations';
@@ -39,8 +39,6 @@ export function ProjectCard({
   onSelect,
 }: ProjectCardProps) {
   const [imageError, setImageError] = useState(false);
-  const [imageLoaded, setImageLoaded] = useState(false);
-  const imgRef = useRef<HTMLImageElement | null>(null);
 
   const hasMockup = Boolean(project.mockupUrl);
   const showingMockup = hasMockup && artworkMode === 'mockup';
@@ -54,7 +52,6 @@ export function ProjectCard({
 
   useEffect(() => {
     setImageError(false);
-    setImageLoaded(Boolean(imgRef.current?.complete && imgRef.current?.naturalWidth > 0));
   }, [thumbImageUrl]);
 
   const warmAssets = () => {
@@ -74,7 +71,9 @@ export function ProjectCard({
     <article
       onMouseEnter={warmAssets}
       onFocus={warmAssets}
-      className={`group relative flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B] transition-all duration-200 hover:-translate-y-1 hover:border-[#0284C7] dark:hover:border-[#06B6D4]/80 ${gridSpanClass}`}
+      className={`group relative flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-[#0D121B] border border-slate-200 dark:border-[#1E293B] transition-all duration-200 hover:-translate-y-1 hover:border-[#0284C7] dark:hover:border-[#06B6D4]/80 ${
+        !priority ? 'bento-card-lazy ' : ''
+      }${gridSpanClass}`}
     >
       <div
         role="button"
@@ -92,25 +91,15 @@ export function ProjectCard({
         {project.containArtwork && thumbImageUrl && !imageError ? (
           <>
             <div className="relative flex-1 w-full bg-[#ECEFF4] dark:bg-[#0B1019] pt-13 pb-3 px-3 sm:px-4 flex items-center justify-center min-h-[280px]">
-              {!imageLoaded && (
-                <div
-                  className="absolute inset-x-4 top-13 bottom-3 rounded-lg bg-slate-200/70 dark:bg-[#131B29] animate-pulse"
-                  aria-hidden="true"
-                />
-              )}
               <img
-                ref={imgRef}
                 src={thumbImageUrl}
                 alt={displayedImageAlt}
                 loading={priority ? 'eager' : 'lazy'}
                 decoding="async"
                 fetchPriority={priority ? 'high' : 'low'}
                 referrerPolicy="no-referrer"
-                onLoad={() => setImageLoaded(true)}
                 onError={() => setImageError(true)}
-                className={`relative z-0 w-full h-full object-contain rounded-lg transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
-                  imageLoaded ? 'opacity-100' : 'opacity-0'
-                } ${
+                className={`relative z-0 w-full h-full object-contain rounded-lg transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.025] ${
                   project.bentoSlot === 'panoramic'
                     ? 'max-h-[460px]'
                     : project.bentoSlot === 'tall'
@@ -228,28 +217,16 @@ export function ProjectCard({
                 <SwissSpecimenVisual compact lang={lang} />
               </div>
             ) : thumbImageUrl && !imageError ? (
-              <>
-                {!imageLoaded && (
-                  <div
-                    className="absolute inset-0 bg-slate-200/70 dark:bg-[#131B29] animate-pulse"
-                    aria-hidden="true"
-                  />
-                )}
-                <img
-                  ref={imgRef}
-                  src={thumbImageUrl}
-                  alt={displayedImageAlt}
-                  loading={priority ? 'eager' : 'lazy'}
-                  decoding="async"
-                  fetchPriority={priority ? 'high' : 'low'}
-                  referrerPolicy="no-referrer"
-                  onLoad={() => setImageLoaded(true)}
-                  onError={() => setImageError(true)}
-                  className={`w-full h-full object-cover transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035] ${
-                    imageLoaded ? 'opacity-100' : 'opacity-0'
-                  }`}
-                />
-              </>
+              <img
+                src={thumbImageUrl}
+                alt={displayedImageAlt}
+                loading={priority ? 'eager' : 'lazy'}
+                decoding="async"
+                fetchPriority={priority ? 'high' : 'low'}
+                referrerPolicy="no-referrer"
+                onError={() => setImageError(true)}
+                className="w-full h-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.035]"
+              />
             ) : (
               <div className="w-full h-full flex flex-col items-start justify-end p-6 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-[#131B29] dark:to-[#07090E]">
                 <span className="font-mono text-xs text-slate-600 dark:text-[#94A3B8]">

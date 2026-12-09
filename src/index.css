@@ -80,3 +80,8 @@
     animation: none;
   }
 }
+
+.bento-card-lazy {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 320px;
+}
