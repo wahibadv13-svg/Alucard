@@ -134,7 +134,39 @@ export default function App() {
 
   const filteredProjects = useMemo(() => {
     if (activeCategory === 'all') return portfolioProjects;
-    return portfolioProjects.filter((project) => project.category === activeCategory);
+    const matched = portfolioProjects.filter((project) => project.category === activeCategory);
+    if (activeCategory === 'editorial-print') {
+      const featuredCatalogOrder = [
+        'emite-industrial-racking-catalog',
+        'stars-metal-forming-catalog',
+        'wahib-print-profile-catalog',
+        'babcock-brown-poultry-catalog',
+        'alqatr-almalaki-food-catalog',
+        'zeina-behaviors-magazine',
+      ];
+      const featuredSet = new Set(featuredCatalogOrder);
+      const featured = featuredCatalogOrder
+        .map((id) => matched.find((item) => item.id === id))
+        .filter((item): item is (typeof matched)[number] => Boolean(item));
+      return [...featured, ...matched.filter((project) => !featuredSet.has(project.id))];
+    }
+    if (activeCategory === 'packaging') {
+      const featuredPackagingOrder = [
+        'yjf-best-chocolate-carton',
+        'yjf-best-crema-carton',
+        'nanoplast-fridge-jug-packaging',
+        'egybest-juice-label-series',
+        'lactoiron-supplement-bottle-label',
+        'baby-vit-pro-dropper-label',
+        'baby-vit-pro-pharma-packaging',
+      ];
+      const featuredSet = new Set(featuredPackagingOrder);
+      const featured = featuredPackagingOrder
+        .map((id) => matched.find((item) => item.id === id))
+        .filter((item): item is (typeof matched)[number] => Boolean(item));
+      return [...featured, ...matched.filter((project) => !featuredSet.has(project.id))];
+    }
+    return matched;
   }, [activeCategory, portfolioProjects]);
 
   const displayedProjects = useMemo(() => {

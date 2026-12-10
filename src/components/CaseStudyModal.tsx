@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'motion/react';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, Grid, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, FileText, Grid, X } from 'lucide-react';
 import type { ProjectCaseStudy } from '../data/portfolioData';
 import type { LanguageCode, UITranslations } from '../data/translations';
-import { prefetchImage } from '../utils/imageUrl';
+import { prefetchImage, toGridThumbUrl } from '../utils/imageUrl';
 import { SwissSpecimenVisual } from './SwissSpecimenVisual';
 
 interface CaseStudyModalProps {
@@ -36,16 +36,47 @@ export function CaseStudyModal({
   const [copiedHex, setCopiedHex] = useState<string | null>(null);
   const [imageError, setImageError] = useState(false);
   const [showGridOverlay, setShowGridOverlay] = useState(false);
+  const [activeGalleryIdx, setActiveGalleryIdx] = useState<number>(0);
 
   const currentIndex = project ? projects.findIndex((item) => item.id === project.id) : -1;
   const hasPrev = currentIndex > 0;
   const hasNext = currentIndex >= 0 && currentIndex < projects.length - 1;
 
+  const gallery = project?.galleryImages;
+  const hasGallery = Boolean(gallery && gallery.length > 0);
   const hasMockup = Boolean(project?.mockupUrl);
   const showingMockup = hasMockup && artworkMode === 'mockup';
-  const displayedImageUrl = showingMockup ? project?.mockupUrl : project?.imageUrl;
-  const displayedImageAlt =
-    showingMockup && project?.mockupAlt ? project.mockupAlt : project?.imageAlt;
+
+  useEffect(() => {
+    if (!project) return;
+    if (project.galleryImages && project.galleryImages.length > 0) {
+      const targetIdx = showingMockup
+        ? 0
+        : Math.max(
+            0,
+            project.galleryImages.findIndex((item) => !item.isMockup),
+          );
+      setActiveGalleryIdx(targetIdx);
+    } else {
+      setActiveGalleryIdx(0);
+    }
+  }, [project?.id, showingMockup, project]);
+
+  const activePlate =
+    hasGallery && gallery
+      ? gallery[Math.min(activeGalleryIdx, gallery.length - 1)]
+      : undefined;
+
+  const displayedImageUrl = activePlate
+    ? activePlate.url
+    : showingMockup
+      ? project?.mockupUrl
+      : project?.imageUrl;
+  const displayedImageAlt = activePlate
+    ? activePlate.alt
+    : showingMockup && project?.mockupAlt
+      ? project.mockupAlt
+      : project?.imageAlt;
 
   useEffect(() => {
     setImageError(false);
@@ -53,6 +84,11 @@ export function CaseStudyModal({
     if (!project) return;
     if (hasMockup) {
       prefetchImage(showingMockup ? project.imageUrl : project.mockupUrl);
+    }
+    if (project.galleryImages) {
+      for (const item of project.galleryImages) {
+        prefetchImage(item.url);
+      }
     }
     if (hasPrev) {
       const prev = projects[currentIndex - 1];
@@ -261,6 +297,69 @@ export function CaseStudyModal({
             )}
           </div>
 
+          {/* Selected Catalog Pages Strip */}
+          {hasGallery && gallery && (
+            <div className="px-5 sm:px-8 py-4 bg-white dark:bg-[#0D121B] border-b border-slate-200 dark:border-[#1E293B]">
+              <div className="flex items-center justify-between gap-4 mb-3">
+                <span className="font-mono text-[11px] text-slate-600 dark:text-[#94A3B8]">
+                  {t.selectedPagesLabel}
+                </span>
+                <span className="font-mono text-[11px] text-[#0284C7] dark:text-[#06B6D4] tabular-nums" dir="ltr">
+                  {String(activeGalleryIdx + 1).padStart(2, '0')} / {String(gallery.length).padStart(2, '0')}
+                </span>
+              </div>
+              <div
+                className="flex items-stretch gap-3 overflow-x-auto pb-1"
+                role="tablist"
+                aria-label={t.selectedPagesLabel}
+              >
+                {gallery.map((item, idx) => {
+                  const isActive = idx === activeGalleryIdx;
+                  const thumbSrc = toGridThumbUrl(item.url) ?? item.url;
+                  return (
+                    <button
+                      key={item.url}
+                      type="button"
+                      role="tab"
+                      aria-selected={isActive}
+                      onClick={() => {
+                        setActiveGalleryIdx(idx);
+                        if (hasMockup) {
+                          onChangeArtworkMode(item.isMockup ? 'mockup' : 'flat');
+                        }
+                      }}
+                      className={`group flex flex-col shrink-0 w-32 sm:w-36 rounded-lg overflow-hidden border text-start transition-colors cursor-pointer ${
+                        isActive
+                          ? 'border-[#0284C7] dark:border-[#06B6D4] bg-slate-50 dark:bg-[#131B29]'
+                          : 'border-slate-200 dark:border-[#1E293B] bg-white dark:bg-[#07090E] hover:border-slate-400 dark:hover:border-slate-600'
+                      }`}
+                    >
+                      <div className="aspect-[16/10] w-full bg-slate-100 dark:bg-[#0B1019] overflow-hidden">
+                        <img
+                          src={thumbSrc}
+                          alt={item.label}
+                          loading="lazy"
+                          decoding="async"
+                          referrerPolicy="no-referrer"
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                      <span
+                        className={`px-2.5 py-1.5 text-[11px] font-medium truncate w-full ${
+                          isActive
+                            ? 'text-[#0284C7] dark:text-[#06B6D4]'
+                            : 'text-slate-700 dark:text-[#94A3B8]'
+                        }`}
+                      >
+                        {item.label}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           {/* Title Header */}
           <div className="px-5 sm:px-8 py-8 sm:py-10 bg-white dark:bg-[#0D121B] border-b border-slate-200 dark:border-[#1E293B]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
@@ -387,17 +486,26 @@ export function CaseStudyModal({
               </div>
 
               <div className="space-y-2.5 pt-2">
-                {project.liveUrl && (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-xs font-medium border border-slate-200 dark:border-[#1E293B] bg-white dark:bg-[#0D121B] text-slate-900 dark:text-[#F1F5F9] hover:border-[#0284C7] dark:hover:border-[#06B6D4] transition-colors whitespace-nowrap"
-                  >
-                    <span>{t.openLive}</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
-                )}
+                {project.liveUrl && (() => {
+                  const isPdf = project.liveUrl.toLowerCase().endsWith('.pdf');
+                  const buttonLabel = isPdf
+                    ? hasGallery
+                      ? t.openCatalogPdf
+                      : t.openPrintPdf
+                    : t.openLive;
+                  return (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-xs font-medium border border-slate-200 dark:border-[#1E293B] bg-white dark:bg-[#0D121B] text-slate-900 dark:text-[#F1F5F9] hover:border-[#0284C7] dark:hover:border-[#06B6D4] transition-colors whitespace-nowrap"
+                    >
+                      {isPdf && <FileText className="w-3.5 h-3.5 text-[#0284C7] dark:text-[#06B6D4]" />}
+                      <span>{buttonLabel}</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  );
+                })()}
                 <button
                   type="button"
                   onClick={() => {

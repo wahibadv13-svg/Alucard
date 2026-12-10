@@ -90,6 +90,9 @@ export interface UITranslations {
     clickToCopy: string;
     copied: string;
     openLive: string;
+    openCatalogPdf: string;
+    openPrintPdf: string;
+    selectedPagesLabel: string;
     commissionSimilar: string;
   };
   drawer: {
@@ -210,6 +213,9 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       clickToCopy: 'Click to copy',
       copied: 'Copied',
       openLive: 'Open Live Project',
+      openCatalogPdf: 'Open Full Catalog (PDF)',
+      openPrintPdf: 'Open Print File (PDF)',
+      selectedPagesLabel: 'Selected Spreads & Cover Mockup',
       commissionSimilar: 'Commission a Similar Project',
     },
     drawer: {
@@ -328,6 +334,9 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       clickToCopy: 'اضغط للنسخ',
       copied: 'تم النسخ',
       openLive: 'فتح المشروع المباشر',
+      openCatalogPdf: 'فتح الكتالوج الكامل (PDF)',
+      openPrintPdf: 'فتح ملف الطباعة (PDF)',
+      selectedPagesLabel: 'موك أب الغلاف وصفحات مختارة',
       commissionSimilar: 'اطلب مشروعاً مشابهاً',
     },
     drawer: {
@@ -447,6 +456,9 @@ export const TRANSLATIONS: Record<LanguageCode, UITranslations> = {
       clickToCopy: 'Нажмите для копирования',
       copied: 'Скопировано',
       openLive: 'Открыть сайт',
+      openCatalogPdf: 'Открыть полный каталог (PDF)',
+      openPrintPdf: 'Открыть макет печати (PDF)',
+      selectedPagesLabel: 'Мокап обложки и избранные развороты',
       commissionSimilar: 'Заказать похожий проект',
     },
     drawer: {
